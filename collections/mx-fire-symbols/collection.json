@@ -1,0 +1,21 @@
+{
+  "id": "mx-fire-symbols",
+  "name": {
+    "en": "Mexican fire safety and civil protection plan symbols",
+    "es": "Símbolos de protección civil y contra incendio para planos",
+    "nl": "Mexicaanse brandveiligheids- en civiele-beschermingssymbolen"
+  },
+  "description": {
+    "en": "Fire protection and civil protection symbols as drawn on Mexican evacuation and fire safety plans.",
+    "es": "Símbolos de protección contra incendio y protección civil como se dibujan en planos de evacuación y seguridad en México."
+  },
+  "types": [
+    "symbols"
+  ],
+  "scope": "national",
+  "sector": "aec",
+  "license": "repository",
+  "status": "planned",
+  "version": "0.1.0",
+  "standard": "NOM-003-SEGOB-2011"
+}

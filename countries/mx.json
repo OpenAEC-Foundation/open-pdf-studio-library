@@ -1,0 +1,42 @@
+{
+  "id": "mx",
+  "name": {
+    "en": "Mexico",
+    "es": "México",
+    "nl": "Mexico"
+  },
+  "flag": "🇲🇽",
+  "region": "north-america",
+  "wave": 4,
+  "sectors": {
+    "aec": {
+      "collections": [
+        "mx-fire-symbols",
+        "iso7010-safety",
+        "mx-stamps",
+        "mx-steel-shapes",
+        "aisc-steel-shapes",
+        "common-material-hatches",
+        "common-north-arrows",
+        "iec60617-electrical",
+        "mx-electrical"
+      ]
+    },
+    "electrical": {
+      "collections": [
+        "mx-electrical",
+        "iec60617-electrical"
+      ]
+    },
+    "process": {
+      "collections": [
+        "iso10628-pid"
+      ]
+    },
+    "mep": {
+      "collections": [
+        "common-hvac-symbols"
+      ]
+    }
+  }
+}

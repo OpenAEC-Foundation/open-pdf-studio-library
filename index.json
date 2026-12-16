@@ -1242,6 +1242,47 @@
       "id": "north-america",
       "countries": [
         {
+          "id": "mx",
+          "name": {
+            "en": "Mexico",
+            "es": "México",
+            "nl": "Mexico"
+          },
+          "flag": "🇲🇽",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "mx-fire-symbols",
+                "iso7010-safety",
+                "mx-stamps",
+                "mx-steel-shapes",
+                "aisc-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical",
+                "mx-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "mx-electrical",
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
           "id": "us",
           "name": {
             "en": "United States",
@@ -3019,6 +3060,71 @@
       "files": [
         "stamps.json"
       ]
+    },
+    "mx-electrical": {
+      "name": {
+        "en": "Mexican electrical plan symbols",
+        "es": "Símbolos para planos de instalación eléctrica (México)",
+        "nl": "Mexicaanse elektrasymbolen"
+      },
+      "sector": "electrical",
+      "types": [
+        "symbols"
+      ],
+      "scope": "national",
+      "status": "planned",
+      "version": "0.1.0",
+      "path": "collections/mx-electrical/"
+    },
+    "mx-fire-symbols": {
+      "name": {
+        "en": "Mexican fire safety and civil protection plan symbols",
+        "es": "Símbolos de protección civil y contra incendio para planos",
+        "nl": "Mexicaanse brandveiligheids- en civiele-beschermingssymbolen"
+      },
+      "sector": "aec",
+      "types": [
+        "symbols"
+      ],
+      "scope": "national",
+      "status": "planned",
+      "version": "0.1.0",
+      "path": "collections/mx-fire-symbols/",
+      "standard": "NOM-003-SEGOB-2011"
+    },
+    "mx-stamps": {
+      "name": {
+        "en": "Mexican approval stamps",
+        "es": "Sellos de revisión y aprobación (México)",
+        "nl": "Mexicaanse stempels"
+      },
+      "sector": "aec",
+      "types": [
+        "stamps"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "path": "collections/mx-stamps/",
+      "files": [
+        "stamps.json"
+      ]
+    },
+    "mx-steel-shapes": {
+      "name": {
+        "en": "Mexican steel shapes (metric designations)",
+        "es": "Perfiles de acero (designación métrica mexicana)",
+        "nl": "Mexicaanse staalprofielen"
+      },
+      "sector": "aec",
+      "types": [
+        "symbols"
+      ],
+      "scope": "national",
+      "status": "planned",
+      "version": "0.1.0",
+      "path": "collections/mx-steel-shapes/",
+      "standard": "IMCA"
     },
     "nen1414-fire": {
       "name": {
