@@ -1,0 +1,109 @@
+{
+  "stamps": [
+    {
+      "id": "aprobado",
+      "text": "APROBADO",
+      "color": "#22c55e"
+    },
+    {
+      "id": "aprobado-con-comentarios",
+      "text": "APROBADO CON COMENTARIOS",
+      "color": "#22c55e"
+    },
+    {
+      "id": "vo-bo",
+      "text": "VO. BO.",
+      "color": "#22c55e"
+    },
+    {
+      "id": "rechazado",
+      "text": "RECHAZADO",
+      "color": "#ef4444"
+    },
+    {
+      "id": "corregir-y-reenviar",
+      "text": "CORREGIR Y REENVIAR",
+      "color": "#ef4444"
+    },
+    {
+      "id": "no-para-construccion",
+      "text": "NO PARA CONSTRUCCIÓN",
+      "color": "#ef4444"
+    },
+    {
+      "id": "revisado",
+      "text": "REVISADO",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "para-revision",
+      "text": "PARA REVISIÓN",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "para-aprobacion",
+      "text": "PARA APROBACIÓN",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "para-construccion",
+      "text": "PARA CONSTRUCCIÓN",
+      "color": "#22c55e"
+    },
+    {
+      "id": "para-licencia",
+      "text": "PARA LICENCIA",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "para-licitacion",
+      "text": "PARA LICITACIÓN",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "para-cotizacion",
+      "text": "PARA COTIZACIÓN",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "para-estimacion",
+      "text": "PARA ESTIMACIÓN",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "para-informacion",
+      "text": "PARA INFORMACIÓN",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "copia-controlada",
+      "text": "COPIA CONTROLADA",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "anteproyecto",
+      "text": "ANTEPROYECTO",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "preliminar",
+      "text": "PRELIMINAR",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "borrador",
+      "text": "BORRADOR",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "obra-terminada",
+      "text": "OBRA TERMINADA",
+      "color": "#6b7280"
+    },
+    {
+      "id": "cancelado",
+      "text": "CANCELADO",
+      "color": "#6b7280"
+    }
+  ]
+}
