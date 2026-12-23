@@ -1386,6 +1386,7 @@
                 "za-fire-symbols",
                 "za-stamps",
                 "iso7010-safety",
+                "za-steel-sections",
                 "en-steel-profiles",
                 "common-material-hatches",
                 "common-north-arrows",
@@ -1627,7 +1628,7 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "license": "repository",
       "path": "collections/aisc-steel-shapes/",
       "description": {
@@ -1635,6 +1636,60 @@
         "nl": "Doorsnede-symbolen voor AISC-profielen: W, S, HP, C, L, WT, HSS, buis, plaat. Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
       },
       "standard": "AISC",
+      "references": [
+        {
+          "title": "AISC Shapes Database v16.0 (August 2023), US customary block",
+          "url": "https://github.com/cslotboom/limitstates"
+        },
+        {
+          "title": "Structural long products: Product Catalog, 22 July 2025",
+          "url": "https://lpg.steeldynamics.com/pdf/Columbia-City/Literature/Product-Catalog.pdf"
+        },
+        {
+          "title": "Product Handbook v1.2, October 2025",
+          "url": "https://www2.gerdau.com/sites/gln_gerdau/files/downloadable_files/Gerdau_Product_Handbook_V1.2_Digital_Compressed.pdf"
+        },
+        {
+          "title": "Structural shapes catalogue K004en, ASTM W sections (imperial)",
+          "url": "https://www.nipponsteel.com/product/catalog_download/pdf/K004en.pdf"
+        },
+        {
+          "title": "Super Jumbo wide flange columns, 2016",
+          "url": "https://constructalia.arcelormittal.com/files/5_6_1_Super%20Jumbo--4cbcc1f093125856c5b3bbc8e1c0cc3f.pdf"
+        },
+        {
+          "title": "Beams & Channels brochure, 2024",
+          "url": "https://www.pasteel.com/wp-content/uploads/2024/04/Beams-Channels-Product-Brochure-002.pdf"
+        },
+        {
+          "title": "Metals Guide, structurals",
+          "url": "https://www.alro.com/Resources/WebResources/AlroCom/MetalsGuideCatalog/PDFs/002-Steel-Structural.pdf"
+        },
+        {
+          "title": "Tables d_1319 (W), d_1320 (S), d_1321 (C), d_1322/d_1323 (L), d_1478 (square HSS), d_1337 (pipe)",
+          "url": "https://www.engineeringtoolbox.com/american-wide-flange-steel-beams-d_1319.html"
+        },
+        {
+          "title": "Steel C channel sizes",
+          "url": "https://amesweb.info/Profiles/Steel-C-Channel-Sizes.aspx"
+        },
+        {
+          "title": "Geometric properties of standard beams (W and WT)",
+          "url": "https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Strength_of_Materials/16%3A_Appendices/16.01%3A_Geometric_Properties_of_Standard_Beams"
+        },
+        {
+          "title": "Data book: ship and car building channels",
+          "url": "https://coyotesteel.com/products_channel_ship.shtml"
+        },
+        {
+          "title": "HSS section properties ASTM A500: squares, rectangles, rounds",
+          "url": "https://www.atlastube.com/resource-library/"
+        },
+        {
+          "title": "HSS dimensions and section properties, ASTM A1085 (round tables)",
+          "url": "https://steeltubeinstitute.org/wp-content/uploads/2020/05/STI-Brochure-V3-ASTM-Dimensions-Section-Properties.pdf"
+        }
+      ],
       "symbolCount": 17,
       "files": [
         "parametric.json",
@@ -1657,23 +1712,23 @@
         "symbols/wt-tee.svg"
       ],
       "integrity": {
-        "parametric.json": "sha256-421746a7e148bc4dddaf4f26c3e0108326138353045fb1238e32b4c1a18be417",
-        "symbols/angle-elevation.svg": "sha256-74bc6c18674fe50caebc32a47787f4c419064186c16e7e6bc8b4628bf535621c",
-        "symbols/c-channel.svg": "sha256-f5d9a2444cee92976fc75f216ded80e5e569152d743d8539955443bd75cdeb7a",
+        "parametric.json": "sha256-91263df087a4322f14f49d6b53b02b3d734877e5b084e7d3c1864cc3ce0352a2",
+        "symbols/angle-elevation.svg": "sha256-162ceaeaea20507a81245e0636055f25ad6ceab8c2eb8ea20582e5f16b3ea82b",
+        "symbols/c-channel.svg": "sha256-37f3a94dc98c47af8a3b4c5d93979b45b0110f1638274aa77b47f5316b8ccb3e",
         "symbols/channel-elevation.svg": "sha256-d680f9fda95646912767f70a583a734fde886cd2caf05b9eeb19842c7db391d2",
-        "symbols/hollow-section-elevation.svg": "sha256-971890b589d71bf5df7dc1382d7db6a9e6814f4428a95ff4ccc4d5147a017f81",
-        "symbols/hp-shape.svg": "sha256-4e627ea8bb04497542aaada1f69c882160bf4534e8cf97531274f3593be27056",
+        "symbols/hollow-section-elevation.svg": "sha256-708a4b81e32f0778bb45c14bf3545a644f0011cf50758382a7ee3545cabf6fc2",
+        "symbols/hp-shape.svg": "sha256-fc628b4bc83e0536d7c69a5ccb5b2d44ee947eaffa3b81a4ab47b06a85a8d6da",
         "symbols/hss-rect.svg": "sha256-79f23129a193796e680fa1687d1a826b86bf499c084c4e06a72386bfe1977f26",
         "symbols/hss-round.svg": "sha256-6c0b1d552eaf7edc7340a94c3eea4b6d24c1e7394b4737d67cf7e9cce051103a",
-        "symbols/hss-square.svg": "sha256-0a0221db141bf48a15bdad8ee15a65529e2108811b627758ce9d80ffb28d1ebc",
+        "symbols/hss-square.svg": "sha256-9059c5bf44e2f87086c3baa23893ed673936c8cb9ab29b7ccfd02bfaead25827",
         "symbols/i-beam-elevation.svg": "sha256-d3a794583da5d1a159f3e2f0054f0c1641215b4feb35e02e476f1077dbe4a054",
-        "symbols/l-angle-equal.svg": "sha256-2d5a6f6f5a9e74674a5b27bc93b55301c9bab978495e53ec9960f38181400dd2",
+        "symbols/l-angle-equal.svg": "sha256-db7c36d27583414207b553091810c8cb1bf118f170de70b0c07945fe47336db6",
         "symbols/l-angle-unequal.svg": "sha256-ee15f0db8bb1768966b6d7d93096b1cf00c29cc2097df42fe9ea157d58dfa81b",
         "symbols/pipe.svg": "sha256-766158ced5b0e49c4548a5e56530ed15cd61d8557e01236db553d9c640a8712b",
         "symbols/plate.svg": "sha256-d756ae59227e49952ca84ad667a3a9422d57ef5ad0b368827cc63b9755325d98",
-        "symbols/s-shape.svg": "sha256-41d7171b649f4cc8823e846ae973c0b48ff4ba187af36e60c12d32642fe1accc",
+        "symbols/s-shape.svg": "sha256-ef5e2fd650a47df60ca3793961f2873910aed769859dfa5e35235977889fdfb2",
         "symbols/tee-elevation.svg": "sha256-8621519523732658b404d89cf40494b2c2f216fb9c933ce605e1c6fd05c5efd1",
-        "symbols/w-shape.svg": "sha256-75a9f11061acbe63f417d618fcadd215b754bc7a0c01ba8d3383e72b8eea20c4",
+        "symbols/w-shape.svg": "sha256-51acb0093a6c86dd1c96909b77da4cf0dba2fe3d86e28f8df59a0818461fe690",
         "symbols/wt-tee.svg": "sha256-58832f02a949689dd2fac3874a2753568a56d7350bff5b01509a466dfab63d4a"
       }
     },
@@ -1797,7 +1852,7 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "license": "repository",
       "path": "collections/au-steel-sections/",
       "description": {
@@ -1805,6 +1860,32 @@
         "nl": "Doorsnede- en aanzichtsymbolen op echte tabelmaten (fillets, hartlijnen). Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
       },
       "standard": "AS/NZS 3679",
+      "references": [
+        {
+          "title": "Hot Rolled and Structural Steel Products, 9th edition, October 2019 (welded sections: 7th edition, April 2014)",
+          "url": "https://www.infrabuild.com/wp-content/uploads/sites/8/2022/02/Hot20Rolled20Cat_Edition9_2019.pdf"
+        },
+        {
+          "title": "Design capacity tables for structural steel hollow sections, August 2013",
+          "url": "https://www.steel.org.au/getattachment/736e5877-5a2c-4eee-aeb8-2d127dc8700b/atm_dct_sshs_aug13_.pdf"
+        },
+        {
+          "title": "Structural steel size tables",
+          "url": "https://www.southernsteelqld.com.au/structural-steel/"
+        },
+        {
+          "title": "Open data set of Australian steel sections (csv)",
+          "url": "https://github.com/Folded-Structures-Lab/steel-as"
+        },
+        {
+          "title": "Steel product catalogue 2013 (size and mass)",
+          "url": "https://steelandtube.co.nz/sites/default/files/publications/S%26T_Steel_Catalogue_2013_2.pdf"
+        },
+        {
+          "title": "Carbon steel product guide 2024 (size and mass)",
+          "url": "https://vulcan.co/wp-content/uploads/Vulcan-Carbon-Steel-Catalogue-NZ.pdf"
+        }
+      ],
       "symbolCount": 15,
       "files": [
         "parametric.json",
@@ -1825,7 +1906,7 @@
         "symbols/uc.svg"
       ],
       "integrity": {
-        "parametric.json": "sha256-fb3473ea12a5b9b4a771f25a0e59409dc76374633f1486c8c1a06572fb12b8bd",
+        "parametric.json": "sha256-151ed7268a0533108c3f837540d5c52c4e833b99b74c4162c75a4bbaffc0e2a9",
         "symbols/angle-elevation.svg": "sha256-18150607026a56ea7c404d16747422ce28fb27ef8df38378668c4c584b2dc0f9",
         "symbols/bt-tee.svg": "sha256-e82a356befbbfb9f080ef6141d675f825414d89355804d598666aab757e0dae2",
         "symbols/channel-elevation.svg": "sha256-4947098d77ca299113fbc6d3d2a348239ce85a7210914ef37fa0d6788bf224c5",
@@ -1839,8 +1920,8 @@
         "symbols/shs.svg": "sha256-009f5447b444c7a9373a17267ddf903425a9037fd3f723e839d4cff741658d89",
         "symbols/tee-elevation.svg": "sha256-0fbd502891e267b7ffdde880e431be173cfd5d51893e00e350adf185aaa755cc",
         "symbols/ua-angle.svg": "sha256-3966dfa23bf2c1a965e1bcaa749b78f0c455ad095fa6999b241dd3f3a023d919",
-        "symbols/ub.svg": "sha256-37f7ccfdab6b089564dc4ef2eb146c1bc637938a73e3c49ba4301913d26fd182",
-        "symbols/uc.svg": "sha256-7e3d2959a926e6f8b5a581ce4a6e38d3f2d2d7df752c923db51068003c7ffe6c"
+        "symbols/ub.svg": "sha256-11a84b40d4bf8e2884cce31a889db38820b692dabbc55dd6652df679167fb6f0",
+        "symbols/uc.svg": "sha256-b2f1dc1848fea641ade39aeaa77f42bb16b2e6624ee099f11e1f001390f6b538"
       }
     },
     "be-stamps": {
@@ -2627,7 +2708,7 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "license": "repository",
       "path": "collections/gb-steel-shapes/",
       "description": {
@@ -2635,6 +2716,76 @@
         "nl": "Doorsnede- en aanzichtsymbolen op echte tabelmaten (fillets, hartlijnen). Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
       },
       "standard": "GB/T 706",
+      "references": [
+        {
+          "title": "Hot-rolled H and T sections (from GB/T 11263-2017), table 1 (handbook extract)",
+          "url": "https://www.mechtool.cn/metalmaterial/metalmaterial_hbeamandtbeam.html"
+        },
+        {
+          "title": "Hot-rolled H and T sections, table 2 (older edition values; same publisher as a, counted as one source)",
+          "url": "https://www.mechtool.cn/metalmaterial/metalmaterial_hotrolledhbeamsandsometbeams.html"
+        },
+        {
+          "title": "GB/T 11263-2017 table",
+          "url": "https://www.164580.com/info_421481.html?pc=1"
+        },
+        {
+          "title": "H-section size table with r",
+          "url": "https://www.scjinshu.com/news/industry/327.html"
+        },
+        {
+          "title": "H-section mass table GB/T 11263-2024 (h, b, tw, tf; no r)",
+          "url": "https://metric-converter.com/zh/calc/h-beam-weight/"
+        },
+        {
+          "title": "H-section table (dimensions only used; its r column is the superseded one)",
+          "url": "https://tools.jinengtisheng.com/h-beam-chart/"
+        },
+        {
+          "title": "GB/T 706-2016 I-beams / channels / equal / unequal angles (4 pages)",
+          "url": "https://www.mechtool.cn/metalmaterial/metalmaterial_Ibeametc2016.html"
+        },
+        {
+          "title": "GB/T 706-2016 I-beams / channels / equal / unequal angles (4 pages)",
+          "url": "https://www.cultoo.net/data-sheet/1373.html"
+        },
+        {
+          "title": "I-beam, channel, angle charts GB/T 706-2016",
+          "url": "https://tools.jinengtisheng.com/i-beam-chart/"
+        },
+        {
+          "title": "I-beam product table",
+          "url": "https://www.langzoholding.com/product/i-beam/"
+        },
+        {
+          "title": "SHS and RHS charts GB/T 6728-2017",
+          "url": "https://tools.jinengtisheng.com/square-pipe-chart/"
+        },
+        {
+          "title": "Cold-drawn square and rectangular tubes GB/T 3094-2012",
+          "url": "https://www.mechtool.cn/metalmaterial/metalmaterial_colddrawnspecial-shapedsteelpipe3094-2012.html"
+        },
+        {
+          "title": "Cold-formed hollow sections GB/T 6728-2017",
+          "url": "https://www.awhouse.art/cold-formed-hollow-section-steel"
+        },
+        {
+          "title": "Square tube mass table",
+          "url": "http://www.wxxsygg.com/shownews.asp?id=886"
+        },
+        {
+          "title": "Square / rectangular tube mass tables",
+          "url": "https://www.gangxiaosuan.com.cn/knowledge/square-tube-weight.html"
+        },
+        {
+          "title": "Seamless tubes GB/T 17395-2008 table 1",
+          "url": "https://www.mechtool.cn/metalmaterial/metalmaterial_steeltube.html"
+        },
+        {
+          "title": "Seamless tube theoretical mass table",
+          "url": "https://www.osgeo.cn/post/0057g"
+        }
+      ],
       "symbolCount": 16,
       "files": [
         "parametric.json",
@@ -2656,17 +2807,17 @@
         "symbols/tee-elevation.svg"
       ],
       "integrity": {
-        "parametric.json": "sha256-3bd4081b7498af4d4fdedcbe815dfcda31922262679fbc9ec601e135dcdd0042",
+        "parametric.json": "sha256-d78a02a02d07f628c14a9953c06943c2640f5bd41a6f325a85c31f273a112d81",
         "symbols/angle-elevation.svg": "sha256-9933878438ff4933872f267da6418f203e5980e14dadefefb1c05ed74b611b80",
         "symbols/angle-equal.svg": "sha256-0fdabd00b833ac1f9ae02c69782b949e8aff8ca847876726f8cdd73b00b55862",
         "symbols/angle-unequal.svg": "sha256-5617ef8ae42f671036df873815e30189875bf20a91b2ef2199d73d63dd39d85b",
         "symbols/channel-elevation.svg": "sha256-c23d14c7171357fdcfcb651e7d3085ec729a8701333b98fdec16c64a59592ec1",
         "symbols/channel.svg": "sha256-d4e33779f4fec66b39931bfd70546eaae502ebb67986f324198ff493781fb737",
         "symbols/chs.svg": "sha256-b37d26647db2cbb960fe9977642110fdc476dcf5785e8cde4975e61ffe03eb02",
-        "symbols/hm-shape.svg": "sha256-dda5be9cf7f1aa51d07fa173241cfbc5b59ad722694af378c899212c785a9491",
+        "symbols/hm-shape.svg": "sha256-4d659f7f725d3c5b012ef52cf383bd54bd917e12c3eef51d8b69c29f7ca8cfb3",
         "symbols/hn-shape.svg": "sha256-9b57bf5ceef2901243d31d4d238753a1cfb49f8d1fc0e878877948dbbdd21672",
         "symbols/hollow-section-elevation.svg": "sha256-b1738b52f3a9c062d892f22f9f2a05f792fab04c9b4c45f5245b4bdd8a8135e6",
-        "symbols/hw-shape.svg": "sha256-0faaf68ef9eeaa15782dc47cd6cb789670eb8ee1d55e8f3dcd32e10f104967b9",
+        "symbols/hw-shape.svg": "sha256-1653e9dcf8f8ee5cec5f5ca2dfebf7774ae6091cf83a42939ba23dba0a9a7278",
         "symbols/i-beam-elevation.svg": "sha256-25f6503921ff43bbc5dc13f49eb58b592548b14c12871cbb91aa971a657c366f",
         "symbols/i-beam.svg": "sha256-a7a7a6b329dea6f379176df2029daf68ce93f351a5a8d43085577d948f85592f",
         "symbols/plate.svg": "sha256-659a6123017ee42c61e3995ca03ddb74b4157fc867098d916f41c4a7866989b1",
@@ -2688,7 +2839,7 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "license": "repository",
       "path": "collections/gost-steel-shapes/",
       "description": {
@@ -2696,6 +2847,80 @@
         "nl": "Doorsnede- en aanzichtsymbolen op echte tabelmaten (fillets, hartlijnen). Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
       },
       "standard": "GOST 8239",
+      "references": [
+        {
+          "title": "GOST 35087-2024 Hot-rolled steel I-beams, table 1 (types B, Sh, K, U)",
+          "url": "https://meganorm.ru/mega_doc/norm_update_04112024/gost_gosudarstvennyj-standart/0/gost_35087-2024_mezhgosudarstvennyy_standart_dvutavry.html"
+        },
+        {
+          "title": "I-beam table GOST 35087-2024 (no r)",
+          "url": "https://romanfink.ru/reference/metalloprokat/dvutavr-gost-35087/"
+        },
+        {
+          "title": "STO ASChM 20-93 I-beam table",
+          "url": "https://engineerum.com/sortament/sto-aschm-20-93/"
+        },
+        {
+          "title": "GOST R 57837-2017 table 1 (same publisher as a, earlier edition)",
+          "url": "https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/2/gost_r_57837-2017_natsionalnyy_standart_rossiyskoy.html"
+        },
+        {
+          "title": "GOST 8239-89",
+          "url": "https://meganorm.ru/Data1/3/3961/index.htm"
+        },
+        {
+          "title": "I-beams GOST 8239-89 / channels GOST 8240-97 / angles GOST 8509-93, GOST 8510-86",
+          "url": "https://isopromat.ru/sopromat/kratkij-spravochnik/dvutavry-stalnye-goracekatanye-gost-8239-89"
+        },
+        {
+          "title": "GOST 8239-89 / 8240-97 / 8509-93 / 8510-86 / 30245 tables",
+          "url": "https://www.metalika.ua/books/spravochnik-po-metalloprokatu/balki-dvutavrovye-po-gost-8239-89-s-uklonom-vnutrennikh-granei-0"
+        },
+        {
+          "title": "GOST 8240-97, tables 2 and 3 (series U and P)",
+          "url": "https://meganorm.ru/Data2/1/4294847/4294847929.htm"
+        },
+        {
+          "title": "GOST 8509-93, table 1",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/5/gost_8509-93_ugolki_stalnye_goryachekatanye_ravnopolochnye.html"
+        },
+        {
+          "title": "Angles GOST 8509-93",
+          "url": "https://romanfink.ru/reference/metalloprokat/ugolok-ravnopolochny/"
+        },
+        {
+          "title": "GOST 8510-86, table 1",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/6/gost_8510-86_st_sev_255-76_gosudarstvennyy_standart_soyuza.html"
+        },
+        {
+          "title": "Angles GOST 8510-86",
+          "url": "https://romanfink.ru/reference/metalloprokat/ugolok-neravnopolochny/"
+        },
+        {
+          "title": "GOST 30245-2012, tables 1 and 2",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/9/gost_30245-2012_mezhgosudarstvennyy_standart_profili_stalnye.html"
+        },
+        {
+          "title": "Hollow section tables GOST 30245",
+          "url": "https://gk-sc.ru/baza-znanij/metalloprokat-spravochnik/sortament-trub/"
+        },
+        {
+          "title": "GOST 10704-91, table 1 (with amendments 1-3)",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_10704-91_mezhgosudarstvennyy_standart_truby_stalnye.html"
+        },
+        {
+          "title": "Round tubes GOST 10704-91, common sizes",
+          "url": "https://romanfink.ru/reference/metalloprokat/truba-kruglaya/"
+        },
+        {
+          "title": "Round tubes, common sizes",
+          "url": "https://gk-sc.ru/baza-znanij/metalloprokat-spravochnik/sortament-trub/"
+        },
+        {
+          "title": "Rolled section tables for students (I-beams GOST 8239-89, channels GOST 8240-89)",
+          "url": "https://www.kubsau.ru/upload/iblock/f56/f56d45200c93be63e57f37b18fe7a884.pdf"
+        }
+      ],
       "symbolCount": 15,
       "files": [
         "parametric.json",
@@ -2716,13 +2941,13 @@
         "symbols/ugolok-unequal.svg"
       ],
       "integrity": {
-        "parametric.json": "sha256-cd8e4fe243a8553d3da94c853072a131f0e4b0ee0e88db00cbfd068384c55b8a",
+        "parametric.json": "sha256-458df3f847f8a82b3445bc4888a98e0d3e7a0565fb6a5d8d27660af16a81c90d",
         "symbols/angle-elevation.svg": "sha256-010cb144450475c35e0cb9ff745d141e15062003aebbcee067b9d709c97bbd33",
         "symbols/channel-elevation.svg": "sha256-e1bbd98e8d19842b11f0d568592e90fc2deeb5de5bf6b8c47f2b8527ca4ef882",
         "symbols/chs.svg": "sha256-b3da989157bbdc065870e106dcc7489d9cf9fe48d58e8fd6397988ac4750695d",
-        "symbols/dvutavr-b.svg": "sha256-db361d0b1edbd78265d9290cfa36dbf9efc41606f7b7e3aa59a7255add898be1",
-        "symbols/dvutavr-k.svg": "sha256-81cf72a02cc6fdf8b7c5d0d5d3eba49f07b8833a34f5f6ebe9128ed8c4050e1f",
-        "symbols/dvutavr-sh.svg": "sha256-f2cbf0b2a5a09b2ca37ebc724a9b44d0a91ca8ddf5b127e495b05c3cdcaed10f",
+        "symbols/dvutavr-b.svg": "sha256-0a725c7913115ee48d8b205e3df8c4775dbe565cd5615d0dc3915e2db7793e13",
+        "symbols/dvutavr-k.svg": "sha256-7a078e5ad949e954a172a9ee20934340fa976ef08d73b403a2d5c6f8d7a105d5",
+        "symbols/dvutavr-sh.svg": "sha256-babcf19b607dfdb89e392bd37e7c004ae4f703d3d889abcebc5f1364f8ebb5d2",
         "symbols/hollow-section-elevation.svg": "sha256-b081753ac0dc3e7e7af02049b5dd751884ce50b5ac6f64a4f74b95057e9d2011",
         "symbols/i-beam-elevation.svg": "sha256-7cb67fd26b363c1e751c074e5033e45b50f47afe40050b2039389b74e3438eba",
         "symbols/plate.svg": "sha256-0f0aef69a1f7cb6031b28a09ec5fe768f71a27bb605d4b11d278d3da3d6d0733",
@@ -3042,7 +3267,7 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "license": "repository",
       "path": "collections/is-steel-shapes/",
       "description": {
@@ -3050,6 +3275,68 @@
         "nl": "Doorsnede- en aanzichtsymbolen op echte tabelmaten (fillets, hartlijnen). Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
       },
       "standard": "IS 808",
+      "references": [
+        {
+          "title": "IS 808:1989 (third revision) incl. Amendment 1 (1992), dimension tables",
+          "url": "https://law.resource.org/pub/in/bis/S03/is.808.1989.pdf"
+        },
+        {
+          "title": "Open steel section database (rows labelled IS808_Rev: fourth revision, with IS 12778 merged in)",
+          "url": "https://raw.githubusercontent.com/osdag-admin/Osdag/master/src/osdag/data/ResourceFiles/Database/Intg_osdag.sql"
+        },
+        {
+          "title": "RINL/Vizag mill tables: channels, equal angles",
+          "url": "https://www.steel-insdag.org/SteelSubsections/PDF/RINL/Channel.pdf"
+        },
+        {
+          "title": "JSPL product range beams, columns, channels",
+          "url": "https://www.steel-insdag.org/SteelSubsections/PDF/JSPL/range-hbeams.pdf"
+        },
+        {
+          "title": "IS 12778:2004 parallel flange sections, tables 1 and 2",
+          "url": "https://law.resource.org/pub/in/bis/S03/is.12778.2004.pdf"
+        },
+        {
+          "title": "SAIL parallel flange beams (NPB/WPB) sectional properties",
+          "url": "https://www.steel-insdag.org/InFocusDocs/SAIL-NPB-WPB.pdf"
+        },
+        {
+          "title": "European HE sections datasheet (WPB = HE equivalents)",
+          "url": "https://www.britishsteel.co.uk/wp-content/uploads/2026/02/british-steel-european-he-sections-datasheet.pdf"
+        },
+        {
+          "title": "SAIL equal angles (IISCO and DSP mills)",
+          "url": "https://www.steel-insdag.org/SteelSubsections/PDF/SAIL/IISCO/Equal_Angle.pdf"
+        },
+        {
+          "title": "IS 4923:1997 incl. Amendment 2 (2005), tables 1 and 2",
+          "url": "https://law.resource.org/pub/in/bis/S10/is.4923.1997.pdf"
+        },
+        {
+          "title": "Tata Structura brochure, SHS/RHS/CHS",
+          "url": "https://www.tatasteel.com/media/23759/tata-steel-structura-brochure.pdf"
+        },
+        {
+          "title": "APL Apollo structural product profile Dec 2020 (IS 4923:2017, IS 1161:2014)",
+          "url": "https://aplapollo.com/wp-content/uploads/2020/11/Structural_Product-Profile_Dec_2020.pdf"
+        },
+        {
+          "title": "IS 1161:1998 incl. Amendments 3 (2008) and 4 (2011), table 1",
+          "url": "https://law.resource.org/pub/in/bis/S10/is.1161.1998.pdf"
+        },
+        {
+          "title": "Open section database, tubes (rows labelled IS 1161:2014)",
+          "url": "https://raw.githubusercontent.com/osdag-admin/Osdag/master/src/osdag/data/ResourceFiles/Database/Intg_osdag.sql"
+        },
+        {
+          "title": "SP 6(1):1964 structural steel sections handbook (superseded values, used only to explain old library values and LB 500)",
+          "url": "https://law.resource.org/pub/in/bis/S03/is.sp.6.1.1964.pdf"
+        },
+        {
+          "title": "Tata Structura SHS table (later issue)",
+          "url": "https://www.steel-insdag.org/SteelSubsections/PDF/TATA/Tata_4923.pdf"
+        }
+      ],
       "symbolCount": 15,
       "files": [
         "parametric.json",
@@ -3070,7 +3357,7 @@
         "symbols/tee-elevation.svg"
       ],
       "integrity": {
-        "parametric.json": "sha256-e7a6526d32bee257e5dcf4e5d80bc2a7a7d95705fe33f24cac62b949e1290d99",
+        "parametric.json": "sha256-395646f4121c9c0a93a021cb0c5bea0fd69c53ebca10d33eacb8c97d21e494f6",
         "symbols/angle-elevation.svg": "sha256-346e735d39d484cef32abd66e545a65bc69d7276e6efaa84609627aa98db6ef8",
         "symbols/channel-elevation.svg": "sha256-5af9e20c0a752b4414c118cc61b0b6c6fa4cc45c3c1c7cc9c3d957fa94bdc7fb",
         "symbols/chs.svg": "sha256-885545cde66928a04e96411975ae64f9796af63b601ab58d8c76201f71a0f695",
@@ -3079,8 +3366,8 @@
         "symbols/isa-equal.svg": "sha256-550f95616e7d595e072045cc0634b58618fe5970a7fab3dc6d6a7ae8430beaed",
         "symbols/isa-unequal.svg": "sha256-0542e775cecef73609207aa66e0ed9cdc7b54235d56060df9af8beb0f4b0fdba",
         "symbols/ishb.svg": "sha256-e4ed5d640c34aaabb1d786b4776e20ca4b6b3f2b4b84124f442635831112c42b",
-        "symbols/ismb.svg": "sha256-9d7063fda61d14c87a42997bf4c281bb5b975119c2cb58d11bfb01552dd79859",
-        "symbols/ismc.svg": "sha256-e1d0152205e9ee5b2c3d0c035044ff27e3b06c543cebed6cef2a20cb52fe8dc8",
+        "symbols/ismb.svg": "sha256-7f449b5140a1110d70a85b5faa25a4ab34181215662540fd4dfe0dd6b7fb542a",
+        "symbols/ismc.svg": "sha256-ff88230048004efcabe426a06965b383d9fa48a53df7f75f496ecefe07e87e91",
         "symbols/isnt-tee.svg": "sha256-bdf60c613094747995bfa365fb0f99c5526a82f16567f553fffda5a51437562c",
         "symbols/plate.svg": "sha256-ed8d85e0a3a6e3061a56cee6b0a4d831b16b0c2707c018cf3eb95e69c29abfd5",
         "symbols/rhs.svg": "sha256-6d167664445b9dbc9c0e2c1ca93a47bbbde0be69cb92ac0d4de2a03977780af0",
@@ -4740,6 +5027,49 @@
       ],
       "integrity": {
         "stamps.json": "sha256-e2babf38ac5821d2f9e22361120c6eb77b989297ee7a640c13b6b5d56c22fbfc"
+      }
+    },
+    "za-steel-sections": {
+      "name": {
+        "en": "South African steel sections (SANS)",
+        "nl": "Zuid-Afrikaanse staalprofielen (SANS)"
+      },
+      "sector": "aec",
+      "types": [
+        "parametric"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/za-steel-sections/",
+      "description": {
+        "en": "Parametric size catalogue of the steel sections stocked in South Africa: IPE, IPE-AA, I- and H-sections, channels, angles and hollow sections with real section dimensions.",
+        "nl": "Parametrische maatcatalogus van de in Zuid-Afrika verkrijgbare staalprofielen: IPE, IPE-AA, I- en H-profielen, U-profielen, hoeklijnen, kokers en buizen met echte profielmaten."
+      },
+      "standard": "SANS 50025 / SANS 657-1",
+      "jurisdiction": [
+        "ZA"
+      ],
+      "references": [
+        {
+          "title": "Steel section properties (database of structural steel sections)",
+          "url": "https://www.saisc.co.za/wp-content/uploads/2022/08/section-properties-steel-profiles.xls"
+        },
+        {
+          "title": "Macsteel Trading Catalogue 2026, pages 4-6, 8 and 10-13",
+          "url": "https://macsteel.co.za/wp-content/uploads/2023/06/macsteel-trading-catalogue-2026.pdf"
+        },
+        {
+          "title": "UK sections datasheets, July 2026 (deciding third source for sizes of British origin)",
+          "url": "https://www.britishsteel.co.uk/wp-content/uploads/2026/07/UK-sections-datasheets-20.07.26.pdf"
+        }
+      ],
+      "files": [
+        "parametric.json"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-0580abcaadad050a42a729ea8bd7e9a6e12fcb241745b5e1b6501dc67b91b240"
       }
     }
   }

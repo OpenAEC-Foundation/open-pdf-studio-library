@@ -16,6 +16,60 @@
   "standard": "AISC",
   "scope": "national",
   "status": "available",
-  "version": "1.5.0",
-  "license": "repository"
+  "version": "1.6.0",
+  "license": "repository",
+  "references": [
+    {
+      "title": "AISC Shapes Database v16.0 (August 2023), US customary block",
+      "url": "https://github.com/cslotboom/limitstates"
+    },
+    {
+      "title": "Structural long products: Product Catalog, 22 July 2025",
+      "url": "https://lpg.steeldynamics.com/pdf/Columbia-City/Literature/Product-Catalog.pdf"
+    },
+    {
+      "title": "Product Handbook v1.2, October 2025",
+      "url": "https://www2.gerdau.com/sites/gln_gerdau/files/downloadable_files/Gerdau_Product_Handbook_V1.2_Digital_Compressed.pdf"
+    },
+    {
+      "title": "Structural shapes catalogue K004en, ASTM W sections (imperial)",
+      "url": "https://www.nipponsteel.com/product/catalog_download/pdf/K004en.pdf"
+    },
+    {
+      "title": "Super Jumbo wide flange columns, 2016",
+      "url": "https://constructalia.arcelormittal.com/files/5_6_1_Super%20Jumbo--4cbcc1f093125856c5b3bbc8e1c0cc3f.pdf"
+    },
+    {
+      "title": "Beams & Channels brochure, 2024",
+      "url": "https://www.pasteel.com/wp-content/uploads/2024/04/Beams-Channels-Product-Brochure-002.pdf"
+    },
+    {
+      "title": "Metals Guide, structurals",
+      "url": "https://www.alro.com/Resources/WebResources/AlroCom/MetalsGuideCatalog/PDFs/002-Steel-Structural.pdf"
+    },
+    {
+      "title": "Tables d_1319 (W), d_1320 (S), d_1321 (C), d_1322/d_1323 (L), d_1478 (square HSS), d_1337 (pipe)",
+      "url": "https://www.engineeringtoolbox.com/american-wide-flange-steel-beams-d_1319.html"
+    },
+    {
+      "title": "Steel C channel sizes",
+      "url": "https://amesweb.info/Profiles/Steel-C-Channel-Sizes.aspx"
+    },
+    {
+      "title": "Geometric properties of standard beams (W and WT)",
+      "url": "https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Strength_of_Materials/16%3A_Appendices/16.01%3A_Geometric_Properties_of_Standard_Beams"
+    },
+    {
+      "title": "Data book: ship and car building channels",
+      "url": "https://coyotesteel.com/products_channel_ship.shtml"
+    },
+    {
+      "title": "HSS section properties ASTM A500: squares, rectangles, rounds",
+      "url": "https://www.atlastube.com/resource-library/"
+    },
+    {
+      "title": "HSS dimensions and section properties, ASTM A1085 (round tables)",
+      "url": "https://steeltubeinstitute.org/wp-content/uploads/2020/05/STI-Brochure-V3-ASTM-Dimensions-Section-Properties.pdf"
+    }
+  ]
 }

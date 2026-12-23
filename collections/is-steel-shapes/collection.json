@@ -16,6 +16,68 @@
   "standard": "IS 808",
   "scope": "national",
   "status": "available",
-  "version": "1.2.0",
-  "license": "repository"
+  "version": "1.3.0",
+  "license": "repository",
+  "references": [
+    {
+      "title": "IS 808:1989 (third revision) incl. Amendment 1 (1992), dimension tables",
+      "url": "https://law.resource.org/pub/in/bis/S03/is.808.1989.pdf"
+    },
+    {
+      "title": "Open steel section database (rows labelled IS808_Rev: fourth revision, with IS 12778 merged in)",
+      "url": "https://raw.githubusercontent.com/osdag-admin/Osdag/master/src/osdag/data/ResourceFiles/Database/Intg_osdag.sql"
+    },
+    {
+      "title": "RINL/Vizag mill tables: channels, equal angles",
+      "url": "https://www.steel-insdag.org/SteelSubsections/PDF/RINL/Channel.pdf"
+    },
+    {
+      "title": "JSPL product range beams, columns, channels",
+      "url": "https://www.steel-insdag.org/SteelSubsections/PDF/JSPL/range-hbeams.pdf"
+    },
+    {
+      "title": "IS 12778:2004 parallel flange sections, tables 1 and 2",
+      "url": "https://law.resource.org/pub/in/bis/S03/is.12778.2004.pdf"
+    },
+    {
+      "title": "SAIL parallel flange beams (NPB/WPB) sectional properties",
+      "url": "https://www.steel-insdag.org/InFocusDocs/SAIL-NPB-WPB.pdf"
+    },
+    {
+      "title": "European HE sections datasheet (WPB = HE equivalents)",
+      "url": "https://www.britishsteel.co.uk/wp-content/uploads/2026/02/british-steel-european-he-sections-datasheet.pdf"
+    },
+    {
+      "title": "SAIL equal angles (IISCO and DSP mills)",
+      "url": "https://www.steel-insdag.org/SteelSubsections/PDF/SAIL/IISCO/Equal_Angle.pdf"
+    },
+    {
+      "title": "IS 4923:1997 incl. Amendment 2 (2005), tables 1 and 2",
+      "url": "https://law.resource.org/pub/in/bis/S10/is.4923.1997.pdf"
+    },
+    {
+      "title": "Tata Structura brochure, SHS/RHS/CHS",
+      "url": "https://www.tatasteel.com/media/23759/tata-steel-structura-brochure.pdf"
+    },
+    {
+      "title": "APL Apollo structural product profile Dec 2020 (IS 4923:2017, IS 1161:2014)",
+      "url": "https://aplapollo.com/wp-content/uploads/2020/11/Structural_Product-Profile_Dec_2020.pdf"
+    },
+    {
+      "title": "IS 1161:1998 incl. Amendments 3 (2008) and 4 (2011), table 1",
+      "url": "https://law.resource.org/pub/in/bis/S10/is.1161.1998.pdf"
+    },
+    {
+      "title": "Open section database, tubes (rows labelled IS 1161:2014)",
+      "url": "https://raw.githubusercontent.com/osdag-admin/Osdag/master/src/osdag/data/ResourceFiles/Database/Intg_osdag.sql"
+    },
+    {
+      "title": "SP 6(1):1964 structural steel sections handbook (superseded values, used only to explain old library values and LB 500)",
+      "url": "https://law.resource.org/pub/in/bis/S03/is.sp.6.1.1964.pdf"
+    },
+    {
+      "title": "Tata Structura SHS table (later issue)",
+      "url": "https://www.steel-insdag.org/SteelSubsections/PDF/TATA/Tata_4923.pdf"
+    }
+  ]
 }

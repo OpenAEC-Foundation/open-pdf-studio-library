@@ -14,7 +14,7 @@ const ELEVATION_LENGTH_FACTOR = 4;
 
 const FAMILY_BY_SYMBOL = {
   'aisc-steel-shapes': {
-    'w-shape': 'w-shapes', 'hp-shape': 'w-shapes', 'i-beam-elevation': 'w-shapes',
+    'w-shape': 'w-shapes', 'hp-shape': 'hp-shapes', 'i-beam-elevation': 'w-shapes',
     's-shape': 's-shapes', 'c-channel': 'c-channels', 'channel-elevation': 'c-channels',
     'l-angle-equal': 'l-angles', 'angle-elevation': 'l-angles', 'hss-square': 'hss',
     'hollow-section-elevation': 'hss'
@@ -49,7 +49,7 @@ const FAMILY_BY_SYMBOL = {
     ub: 'ub', uc: 'uc', pfc: 'pfc', 'i-beam-elevation': 'ub', 'channel-elevation': 'pfc'
   },
   'gost-steel-shapes': {
-    'dvutavr-b': 'i-beams', 'dvutavr-k': 'i-beams', 'dvutavr-sh': 'i-beams',
+    'dvutavr-b': 'b-beams', 'dvutavr-k': 'k-columns', 'dvutavr-sh': 'sh-beams',
     shveller: 'channels', 'i-beam-elevation': 'i-beams', 'channel-elevation': 'channels'
   },
   'br-steel-shapes': {
@@ -294,6 +294,8 @@ export function generateSteelSymbols(root) {
     const catalog = JSON.parse(readFileSync(join(collectionDir, 'parametric.json'), 'utf8'));
     const collection = JSON.parse(readFileSync(join(collectionDir, 'collection.json'), 'utf8'));
     const symbolDir = join(collectionDir, 'symbols');
+    // A catalogue may come without loose symbols: apps draw it from the table.
+    if (!existsSync(symbolDir)) continue;
     for (const file of readdirSync(symbolDir).filter(name => name.endsWith('.svg')).sort()) {
       const stem = file.slice(0, -4);
       const section = sectionForSymbol(collectionId, catalog, stem);

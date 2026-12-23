@@ -38,7 +38,7 @@ Every preview below is generated straight from the repository content by
 
 ### Steel sections worldwide — real table geometry, fillets, centre lines, elevations
 
-🇺🇸 AISC · 🇪🇺 EN 10365 (shared across Europe) · 🇬🇧 UK · 🇯🇵 JIS · 🇰🇷 KS · 🇨🇳 GB · 🇮🇳 IS 808 · 🇦🇺 AS/NZS · 🇷🇺 GOST · 🇧🇷 W series
+🇺🇸 AISC · 🇪🇺 EN 10365 (shared across Europe) · 🇬🇧 UK · 🇯🇵 JIS · 🇰🇷 KS · 🇨🇳 GB · 🇮🇳 IS 808 · 🇦🇺 AS/NZS · 🇿🇦 SANS · 🇷🇺 GOST · 🇧🇷 W series
 
 The fallback drawings are generated from each market's `parametric.json`:
 catalogue dimensions determine the proportions, documented root radii become
