@@ -1,0 +1,22 @@
+{
+  "id": "ua-stamps",
+  "name": {
+    "en": "Ukrainian drawing stamps",
+    "nl": "Oekraïense stempels",
+    "uk": "Штампи на кресленнях"
+  },
+  "types": [
+    "stamps"
+  ],
+  "scope": "national",
+  "sector": "aec",
+  "jurisdiction": [
+    "UA"
+  ],
+  "license": "repository",
+  "status": "available",
+  "version": "1.0.0",
+  "review": {
+    "status": "unreviewed"
+  }
+}

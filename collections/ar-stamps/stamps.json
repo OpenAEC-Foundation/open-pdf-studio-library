@@ -1,0 +1,19 @@
+{
+  "stamps": [
+    {
+      "id": "conforme-a-obra",
+      "text": "CONFORME A OBRA",
+      "color": "#6b7280"
+    },
+    {
+      "id": "registrado",
+      "text": "REGISTRADO",
+      "color": "#22c55e"
+    },
+    {
+      "id": "apto-para-construccion",
+      "text": "APTO PARA CONSTRUCCIÓN",
+      "color": "#22c55e"
+    }
+  ]
+}

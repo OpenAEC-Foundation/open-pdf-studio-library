@@ -1,0 +1,42 @@
+{
+  "id": "sg",
+  "name": {
+    "en": "Singapore",
+    "ms": "Singapura",
+    "zh": "新加坡",
+    "ta": "சிங்கப்பூர்",
+    "nl": "Singapore"
+  },
+  "flag": "🇸🇬",
+  "region": "asia",
+  "wave": 4,
+  "sectors": {
+    "aec": {
+      "collections": [
+        "iso7010-safety",
+        "uk-stamps",
+        "uk-steel-sections",
+        "en-steel-profiles",
+        "jis-steel-shapes",
+        "common-material-hatches",
+        "common-north-arrows",
+        "iec60617-electrical"
+      ]
+    },
+    "electrical": {
+      "collections": [
+        "iec60617-electrical"
+      ]
+    },
+    "process": {
+      "collections": [
+        "iso10628-pid"
+      ]
+    },
+    "mep": {
+      "collections": [
+        "common-hvac-symbols"
+      ]
+    }
+  }
+}

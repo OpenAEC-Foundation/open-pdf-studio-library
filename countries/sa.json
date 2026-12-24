@@ -1,0 +1,41 @@
+{
+  "id": "sa",
+  "name": {
+    "en": "Saudi Arabia",
+    "ar": "المملكة العربية السعودية",
+    "nl": "Saoedi-Arabië"
+  },
+  "flag": "🇸🇦",
+  "region": "middle-east",
+  "wave": 4,
+  "sectors": {
+    "aec": {
+      "collections": [
+        "nfpa170-fire",
+        "iso7010-safety",
+        "gulf-stamps",
+        "en-steel-profiles",
+        "uk-steel-sections",
+        "aisc-steel-shapes",
+        "common-material-hatches",
+        "common-north-arrows",
+        "iec60617-electrical"
+      ]
+    },
+    "electrical": {
+      "collections": [
+        "iec60617-electrical"
+      ]
+    },
+    "process": {
+      "collections": [
+        "iso10628-pid"
+      ]
+    },
+    "mep": {
+      "collections": [
+        "common-hvac-symbols"
+      ]
+    }
+  }
+}

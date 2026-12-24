@@ -1,0 +1,39 @@
+{
+  "id": "ua",
+  "name": {
+    "en": "Ukraine",
+    "uk": "Україна",
+    "nl": "Oekraïne"
+  },
+  "flag": "🇺🇦",
+  "region": "europe",
+  "wave": 4,
+  "sectors": {
+    "aec": {
+      "collections": [
+        "iso7010-safety",
+        "ua-stamps",
+        "gost-steel-shapes",
+        "en-steel-profiles",
+        "common-material-hatches",
+        "common-north-arrows",
+        "iec60617-electrical"
+      ]
+    },
+    "electrical": {
+      "collections": [
+        "iec60617-electrical"
+      ]
+    },
+    "process": {
+      "collections": [
+        "iso10628-pid"
+      ]
+    },
+    "mep": {
+      "collections": [
+        "common-hvac-symbols"
+      ]
+    }
+  }
+}

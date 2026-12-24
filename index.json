@@ -663,6 +663,43 @@
           }
         },
         {
+          "id": "is",
+          "name": {
+            "en": "Iceland",
+            "is": "Ísland",
+            "nl": "IJsland"
+          },
+          "flag": "🇮🇸",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "is-stamps",
+                "en-steel-profiles",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
           "id": "it",
           "name": {
             "en": "Italy",
@@ -1047,6 +1084,43 @@
           }
         },
         {
+          "id": "rs",
+          "name": {
+            "en": "Serbia",
+            "sr": "Србија",
+            "nl": "Servië"
+          },
+          "flag": "🇷🇸",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "rs-stamps",
+                "en-steel-profiles",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
           "id": "ru",
           "name": {
             "en": "Russia",
@@ -1235,12 +1309,283 @@
               ]
             }
           }
+        },
+        {
+          "id": "ua",
+          "name": {
+            "en": "Ukraine",
+            "uk": "Україна",
+            "nl": "Oekraïne"
+          },
+          "flag": "🇺🇦",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "ua-stamps",
+                "gost-steel-shapes",
+                "en-steel-profiles",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
         }
       ]
     },
     {
       "id": "north-america",
       "countries": [
+        {
+          "id": "ca",
+          "name": {
+            "en": "Canada",
+            "fr": "Canada",
+            "nl": "Canada"
+          },
+          "flag": "🇨🇦",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "nfpa170-fire",
+                "iso7010-safety",
+                "ca-stamps",
+                "ca-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "us-electrical",
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "cr",
+          "name": {
+            "en": "Costa Rica",
+            "es": "Costa Rica",
+            "nl": "Costa Rica"
+          },
+          "flag": "🇨🇷",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "nfpa170-fire",
+                "iso7010-safety",
+                "latam-stamps",
+                "en-steel-profiles",
+                "aisc-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "do",
+          "name": {
+            "en": "Dominican Republic",
+            "es": "República Dominicana",
+            "nl": "Dominicaanse Republiek"
+          },
+          "flag": "🇩🇴",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "nfpa170-fire",
+                "iso7010-safety",
+                "latam-stamps",
+                "aisc-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "gt",
+          "name": {
+            "en": "Guatemala",
+            "es": "Guatemala",
+            "nl": "Guatemala"
+          },
+          "flag": "🇬🇹",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "nfpa170-fire",
+                "iso7010-safety",
+                "latam-stamps",
+                "aisc-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "mx",
+          "name": {
+            "en": "Mexico",
+            "es": "México",
+            "nl": "Mexico"
+          },
+          "flag": "🇲🇽",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "mx-fire-symbols",
+                "iso7010-safety",
+                "mx-stamps",
+                "mx-steel-shapes",
+                "aisc-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical",
+                "mx-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "mx-electrical",
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "pa",
+          "name": {
+            "en": "Panama",
+            "es": "Panamá",
+            "nl": "Panama"
+          },
+          "flag": "🇵🇦",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "nfpa170-fire",
+                "latam-stamps",
+                "aisc-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
         {
           "id": "us",
           "name": {
@@ -1287,6 +1632,83 @@
       "id": "south-america",
       "countries": [
         {
+          "id": "ar",
+          "name": {
+            "en": "Argentina",
+            "es": "Argentina",
+            "nl": "Argentinië"
+          },
+          "flag": "🇦🇷",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "latam-stamps",
+                "ar-stamps",
+                "ar-steel-shapes",
+                "en-steel-profiles",
+                "aisc-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "bo",
+          "name": {
+            "en": "Bolivia",
+            "es": "Bolivia",
+            "nl": "Bolivia"
+          },
+          "flag": "🇧🇴",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "latam-stamps",
+                "aisc-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
           "id": "br",
           "name": {
             "en": "Brazil",
@@ -1323,12 +1745,360 @@
               ]
             }
           }
+        },
+        {
+          "id": "cl",
+          "name": {
+            "en": "Chile",
+            "es": "Chile",
+            "nl": "Chili"
+          },
+          "flag": "🇨🇱",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "latam-stamps",
+                "cl-steel-shapes",
+                "en-steel-profiles",
+                "aisc-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "co",
+          "name": {
+            "en": "Colombia",
+            "es": "Colombia",
+            "nl": "Colombia"
+          },
+          "flag": "🇨🇴",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "latam-stamps",
+                "en-steel-profiles",
+                "aisc-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "ec",
+          "name": {
+            "en": "Ecuador",
+            "es": "Ecuador",
+            "nl": "Ecuador"
+          },
+          "flag": "🇪🇨",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "nfpa170-fire",
+                "iso7010-safety",
+                "latam-stamps",
+                "en-steel-profiles",
+                "aisc-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "pe",
+          "name": {
+            "en": "Peru",
+            "es": "Perú",
+            "nl": "Peru"
+          },
+          "flag": "🇵🇪",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "nfpa170-fire",
+                "iso7010-safety",
+                "latam-stamps",
+                "aisc-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "py",
+          "name": {
+            "en": "Paraguay",
+            "es": "Paraguay",
+            "gn": "Paraguái",
+            "nl": "Paraguay"
+          },
+          "flag": "🇵🇾",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "latam-stamps",
+                "en-steel-profiles",
+                "aisc-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "uy",
+          "name": {
+            "en": "Uruguay",
+            "es": "Uruguay",
+            "nl": "Uruguay"
+          },
+          "flag": "🇺🇾",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "latam-stamps",
+                "aisc-steel-shapes",
+                "en-steel-profiles",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "ve",
+          "name": {
+            "en": "Venezuela",
+            "es": "Venezuela",
+            "nl": "Venezuela"
+          },
+          "flag": "🇻🇪",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "nfpa170-fire",
+                "iso7010-safety",
+                "latam-stamps",
+                "en-steel-profiles",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
         }
       ]
     },
     {
       "id": "middle-east",
       "countries": [
+        {
+          "id": "ae",
+          "name": {
+            "en": "United Arab Emirates",
+            "ar": "الإمارات العربية المتحدة",
+            "nl": "Verenigde Arabische Emiraten"
+          },
+          "flag": "🇦🇪",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "nfpa170-fire",
+                "iso7010-safety",
+                "gulf-stamps",
+                "uk-steel-sections",
+                "en-steel-profiles",
+                "jis-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "bh",
+          "name": {
+            "en": "Bahrain",
+            "ar": "البحرين",
+            "nl": "Bahrein"
+          },
+          "flag": "🇧🇭",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "nfpa170-fire",
+                "iso7010-safety",
+                "gulf-stamps",
+                "uk-steel-sections",
+                "en-steel-profiles",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
         {
           "id": "il",
           "name": {
@@ -1366,12 +2136,545 @@
               ]
             }
           }
+        },
+        {
+          "id": "jo",
+          "name": {
+            "en": "Jordan",
+            "ar": "الأردن",
+            "nl": "Jordanië"
+          },
+          "flag": "🇯🇴",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "gulf-stamps",
+                "en-steel-profiles",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "kw",
+          "name": {
+            "en": "Kuwait",
+            "ar": "الكويت",
+            "nl": "Koeweit"
+          },
+          "flag": "🇰🇼",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "nfpa170-fire",
+                "iso7010-safety",
+                "gulf-stamps",
+                "uk-steel-sections",
+                "en-steel-profiles",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "om",
+          "name": {
+            "en": "Oman",
+            "ar": "عُمان",
+            "nl": "Oman"
+          },
+          "flag": "🇴🇲",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "nfpa170-fire",
+                "iso7010-safety",
+                "gulf-stamps",
+                "uk-steel-sections",
+                "en-steel-profiles",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "qa",
+          "name": {
+            "en": "Qatar",
+            "ar": "قطر",
+            "nl": "Qatar"
+          },
+          "flag": "🇶🇦",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "nfpa170-fire",
+                "iso7010-safety",
+                "gulf-stamps",
+                "uk-steel-sections",
+                "en-steel-profiles",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "sa",
+          "name": {
+            "en": "Saudi Arabia",
+            "ar": "المملكة العربية السعودية",
+            "nl": "Saoedi-Arabië"
+          },
+          "flag": "🇸🇦",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "nfpa170-fire",
+                "iso7010-safety",
+                "gulf-stamps",
+                "en-steel-profiles",
+                "uk-steel-sections",
+                "aisc-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
         }
       ]
     },
     {
       "id": "africa",
       "countries": [
+        {
+          "id": "bw",
+          "name": {
+            "en": "Botswana",
+            "tn": "Botswana",
+            "nl": "Botswana"
+          },
+          "flag": "🇧🇼",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "za-stamps",
+                "za-steel-sections",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "dz",
+          "name": {
+            "en": "Algeria",
+            "ar": "الجزائر",
+            "fr": "Algérie",
+            "nl": "Algerije"
+          },
+          "flag": "🇩🇿",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "maghreb-stamps",
+                "fr-stamps",
+                "en-steel-profiles",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "eg",
+          "name": {
+            "en": "Egypt",
+            "ar": "مصر",
+            "nl": "Egypte"
+          },
+          "flag": "🇪🇬",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "gulf-stamps",
+                "en-steel-profiles",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "gh",
+          "name": {
+            "en": "Ghana",
+            "nl": "Ghana"
+          },
+          "flag": "🇬🇭",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "uk-stamps",
+                "uk-steel-sections",
+                "en-steel-profiles",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "ke",
+          "name": {
+            "en": "Kenya",
+            "sw": "Kenya",
+            "nl": "Kenia"
+          },
+          "flag": "🇰🇪",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "uk-stamps",
+                "uk-steel-sections",
+                "en-steel-profiles",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "ma",
+          "name": {
+            "en": "Morocco",
+            "ar": "المغرب",
+            "fr": "Maroc",
+            "nl": "Marokko"
+          },
+          "flag": "🇲🇦",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "maghreb-stamps",
+                "fr-stamps",
+                "en-steel-profiles",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "na",
+          "name": {
+            "en": "Namibia",
+            "nl": "Namibië"
+          },
+          "flag": "🇳🇦",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "za-stamps",
+                "za-steel-sections",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "ng",
+          "name": {
+            "en": "Nigeria",
+            "nl": "Nigeria"
+          },
+          "flag": "🇳🇬",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "uk-stamps",
+                "en-steel-profiles",
+                "uk-steel-sections",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "tn",
+          "name": {
+            "en": "Tunisia",
+            "ar": "تونس",
+            "fr": "Tunisie",
+            "nl": "Tunesië"
+          },
+          "flag": "🇹🇳",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "maghreb-stamps",
+                "fr-stamps",
+                "en-steel-profiles",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
         {
           "id": "za",
           "name": {
@@ -1416,6 +2719,44 @@
       "id": "asia",
       "countries": [
         {
+          "id": "bd",
+          "name": {
+            "en": "Bangladesh",
+            "bn": "বাংলাদেশ",
+            "nl": "Bangladesh"
+          },
+          "flag": "🇧🇩",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "uk-stamps",
+                "aisc-steel-shapes",
+                "uk-steel-sections",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
           "id": "cn",
           "name": {
             "en": "China",
@@ -1431,6 +2772,43 @@
                 "iso7010-safety",
                 "cn-stamps",
                 "gb-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "id",
+          "name": {
+            "en": "Indonesia",
+            "id": "Indonesia",
+            "nl": "Indonesië"
+          },
+          "flag": "🇮🇩",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "id-stamps",
+                "jis-steel-shapes",
                 "common-material-hatches",
                 "common-north-arrows",
                 "iec60617-electrical"
@@ -1567,6 +2945,314 @@
               ]
             }
           }
+        },
+        {
+          "id": "kz",
+          "name": {
+            "en": "Kazakhstan",
+            "kk": "Қазақстан",
+            "ru": "Казахстан",
+            "nl": "Kazachstan"
+          },
+          "flag": "🇰🇿",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "ru-stamps",
+                "gost-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "lk",
+          "name": {
+            "en": "Sri Lanka",
+            "si": "ශ්‍රී ලංකා",
+            "ta": "இலங்கை",
+            "nl": "Sri Lanka"
+          },
+          "flag": "🇱🇰",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "uk-stamps",
+                "uk-steel-sections",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "my",
+          "name": {
+            "en": "Malaysia",
+            "ms": "Malaysia",
+            "nl": "Maleisië"
+          },
+          "flag": "🇲🇾",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "my-stamps",
+                "uk-stamps",
+                "uk-steel-sections",
+                "jis-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "ph",
+          "name": {
+            "en": "Philippines",
+            "fil": "Pilipinas",
+            "nl": "Filipijnen"
+          },
+          "flag": "🇵🇭",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "nfpa170-fire",
+                "iso7010-safety",
+                "us-stamps",
+                "aisc-steel-shapes",
+                "jis-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "us-electrical",
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "pk",
+          "name": {
+            "en": "Pakistan",
+            "ur": "پاکستان",
+            "nl": "Pakistan"
+          },
+          "flag": "🇵🇰",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "uk-stamps",
+                "aisc-steel-shapes",
+                "uk-steel-sections",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "sg",
+          "name": {
+            "en": "Singapore",
+            "ms": "Singapura",
+            "zh": "新加坡",
+            "ta": "சிங்கப்பூர்",
+            "nl": "Singapore"
+          },
+          "flag": "🇸🇬",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "uk-stamps",
+                "uk-steel-sections",
+                "en-steel-profiles",
+                "jis-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "th",
+          "name": {
+            "en": "Thailand",
+            "th": "ประเทศไทย",
+            "nl": "Thailand"
+          },
+          "flag": "🇹🇭",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "th-stamps",
+                "jis-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "vn",
+          "name": {
+            "en": "Vietnam",
+            "vi": "Việt Nam",
+            "nl": "Vietnam"
+          },
+          "flag": "🇻🇳",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "vn-stamps",
+                "jis-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
         }
       ]
     },
@@ -1597,6 +3283,43 @@
             "electrical": {
               "collections": [
                 "au-electrical",
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
+          "id": "nz",
+          "name": {
+            "en": "New Zealand",
+            "mi": "Aotearoa",
+            "nl": "Nieuw-Zeeland"
+          },
+          "flag": "🇳🇿",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "iso7010-safety",
+                "nz-stamps",
+                "au-steel-sections",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
                 "iec60617-electrical"
               ]
             },
@@ -1730,6 +3453,98 @@
         "symbols/tee-elevation.svg": "sha256-8621519523732658b404d89cf40494b2c2f216fb9c933ce605e1c6fd05c5efd1",
         "symbols/w-shape.svg": "sha256-51acb0093a6c86dd1c96909b77da4cf0dba2fe3d86e28f8df59a0818461fe690",
         "symbols/wt-tee.svg": "sha256-58832f02a949689dd2fac3874a2753568a56d7350bff5b01509a466dfab63d4a"
+      }
+    },
+    "ar-stamps": {
+      "name": {
+        "en": "Argentine approval stamps",
+        "nl": "Argentijnse stempels",
+        "es": "Sellos de planos (Argentina)"
+      },
+      "sector": "aec",
+      "types": [
+        "stamps"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/ar-stamps/",
+      "jurisdiction": [
+        "AR"
+      ],
+      "review": {
+        "status": "unreviewed"
+      },
+      "files": [
+        "stamps.json"
+      ],
+      "integrity": {
+        "stamps.json": "sha256-a116621bb0f99893e2553c259acff71a9893a1be4b6e1ef655505be839ece48b"
+      }
+    },
+    "ar-steel-shapes": {
+      "name": {
+        "en": "Argentine steel shapes (IRAM)",
+        "es": "Perfiles de acero argentinos (IRAM)",
+        "nl": "Argentijnse staalprofielen (IRAM)"
+      },
+      "sector": "aec",
+      "types": [
+        "parametric"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/ar-steel-shapes/",
+      "description": {
+        "en": "Parametric size catalogue of Argentine steel shapes: IPN, IPE, IPB, UPN, angles and tubes.",
+        "nl": "Parametrische maatcatalogus van Argentijnse staalprofielen: IPN, IPE, IPB, UPN, hoeklijnen, kokers en buizen."
+      },
+      "standard": "IRAM-IAS U 500",
+      "jurisdiction": [
+        "AR"
+      ],
+      "references": [
+        {
+          "title": "Tablas de Perfiles, Reglamento CIRSOC 301-EL / 302-EL, 2005",
+          "url": "https://www.inti.gob.ar/assets/uploads/files/cirsoc/EJEMPLOS%202/EJEMPLOS%202.2/tapa_portada.pdf"
+        },
+        {
+          "title": "Catálogo de productos",
+          "url": "https://www.perfiles.com.ar/wp-content/uploads/2020/09/LP-COMPLETO.pdf"
+        },
+        {
+          "title": "Especificaciones técnicas: perfiles de acero",
+          "url": "https://ferrofermza.com/especificaciones-tecnicas-perfiles-acero/"
+        },
+        {
+          "title": "Perfiles laminados en caliente, 2025",
+          "url": "https://pradecon.com.ar/wp-content/uploads/2025/03/pradecon-perfiles-laminado-en-caliente.pdf"
+        },
+        {
+          "title": "Tubos estructurales: cuadrados, rectangulares, redondos",
+          "url": "https://tubosarg.com.ar/productos/tubos-estructurales/tubos-cuadrados"
+        },
+        {
+          "title": "Design data tables: section properties",
+          "url": "https://orangebook.arcelormittal.com/node/26"
+        },
+        {
+          "title": "AISC Shapes Database v16.0 (August 2023), converted to mm (inch angles)",
+          "url": "https://github.com/cslotboom/limitstates"
+        },
+        {
+          "title": "Tabela de cantoneiras (inch angles)",
+          "url": "https://www.fabricadoprojeto.com.br/tabelas-de-laminados-trefilados-e-itens-comerciais/"
+        }
+      ],
+      "files": [
+        "parametric.json"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-039e0995966c182416401811e4febe8b1fdb6b185e422905c804447d7f8a2691"
       }
     },
     "at-fire-symbols": {
@@ -2034,13 +3849,43 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "license": "repository",
       "path": "collections/br-steel-shapes/",
       "description": {
         "en": "Cross-section and elevation symbols drawn from real section tables (fillets, centre lines). Includes a parametric size catalog (parametric.json) with real section tables; apps render sections from the table at true size.",
         "nl": "Doorsnede- en aanzichtsymbolen op echte tabelmaten (fillets, hartlijnen). Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
       },
+      "references": [
+        {
+          "title": "Perfis Estruturais Gerdau, Segmento Industrial: Tabela de Bitolas",
+          "url": "https://gsn.gerdau.com/sites/gsn_gerdau/files/downloadable_files/Folder%20Perfis%20Estruturais%20Gerdau%20-%20Segmento%20Industrial.pdf"
+        },
+        {
+          "title": "AISC Shapes Database v16.0 (August 2023), converted to mm",
+          "url": "https://github.com/cslotboom/limitstates"
+        },
+        {
+          "title": "Tablas de Perfiles, Reglamento CIRSOC 301-EL / 302-EL, 2005",
+          "url": "https://www.inti.gob.ar/assets/uploads/files/cirsoc/EJEMPLOS%202/EJEMPLOS%202.2/tapa_portada.pdf"
+        },
+        {
+          "title": "Tabelas de laminados: vigas I, perfis U, cantoneiras",
+          "url": "https://www.fabricadoprojeto.com.br/tabelas-de-laminados-trefilados-e-itens-comerciais/"
+        },
+        {
+          "title": "Tabela Técnica de Produtos 2019",
+          "url": "https://tuper-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/2021/08/Tabela-Tecnica-de-Produtos.pdf"
+        },
+        {
+          "title": "Catálogo Tubos 2021",
+          "url": "https://www.voestalpine.com/meincol/content/download/22910/file/CATALOGO%20TUBOS%202021.pdf"
+        },
+        {
+          "title": "Tubos estruturais sem costura: dimensões e pesos",
+          "url": "https://www.vallourec.com/app/uploads/sites/2/2023/10/Structural-Tubes_brochure.pdf"
+        }
+      ],
       "symbolCount": 14,
       "files": [
         "parametric.json",
@@ -2060,7 +3905,7 @@
         "symbols/w-column.svg"
       ],
       "integrity": {
-        "parametric.json": "sha256-cc3f5558611edbed25e022c201217619511245e7187bb35e1c11b696b55218fa",
+        "parametric.json": "sha256-17ee5dd2b62bfba2a12a4a84b9ae4fc25caa075b19955b8c47c4f232d31218b6",
         "symbols/angle-elevation.svg": "sha256-55a5ebec3daae7d0bc384318dc1d57fff1b0a1d2e163ad552d19594d8dc2e01d",
         "symbols/channel-elevation.svg": "sha256-9827797fb6afdfe13ede78dd94629ba01352dd3f53666c1eb088fd3d1d85ac7e",
         "symbols/chs.svg": "sha256-6c960c5daf4920de20b26d42867c727218b5401d5b29d0ec0f14aeaf8d1b1374",
@@ -2073,8 +3918,120 @@
         "symbols/shs.svg": "sha256-de58e80af64ab5a02554b8f65ec4062219f30eb6f4efcefb6fb68a3fcffdbe93",
         "symbols/tee-elevation.svg": "sha256-146c820e06619c25d5cbeb1d51f524e3a986104ba8c869cd900e267c9a3b6ad9",
         "symbols/u-channel.svg": "sha256-e7a0803404671c47e7cc2beb9e79366d7903a14e9e03ad74407c954c4c91453f",
-        "symbols/w-beam.svg": "sha256-b19e0e8b22be7c1df277b5c9d75b2c603ea2faed841e7654eba44f44a039c840",
+        "symbols/w-beam.svg": "sha256-3ddbb0454786f1ae495a62363c54b60e452cdb9e2013f2c04aa775ba45a1dabc",
         "symbols/w-column.svg": "sha256-cafb8b28f8ff7b540c84bb6fe6624de1864d9089dea3ece26758730484c651c7"
+      }
+    },
+    "ca-stamps": {
+      "name": {
+        "en": "Canadian drawing stamps (English/French)",
+        "nl": "Canadese stempels (Engels/Frans)",
+        "fr": "Tampons de plans canadiens (anglais/français)"
+      },
+      "sector": "aec",
+      "types": [
+        "stamps"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/ca-stamps/",
+      "jurisdiction": [
+        "CA"
+      ],
+      "review": {
+        "status": "unreviewed"
+      },
+      "files": [
+        "stamps.json"
+      ],
+      "integrity": {
+        "stamps.json": "sha256-fb1a223417aa2e133cdc554e0ddd3b677711aa65a556d93acea639ab2329290b"
+      }
+    },
+    "ca-steel-shapes": {
+      "name": {
+        "en": "Canadian steel shapes (CSA G40)",
+        "fr": "Profilés d’acier canadiens (CSA G40)",
+        "nl": "Canadese staalprofielen (CSA G40)"
+      },
+      "sector": "aec",
+      "types": [
+        "parametric"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/ca-steel-shapes/",
+      "description": {
+        "en": "Parametric size catalogue of Canadian steel shapes with their metric designations: W, S, M, HP, C, MC, WT, angles and HSS.",
+        "nl": "Parametrische maatcatalogus van Canadese staalprofielen met hun metrische namen: W, S, M, HP, C, MC, WT, hoeklijnen en HSS."
+      },
+      "standard": "CSA G40.20/G40.21",
+      "jurisdiction": [
+        "CA"
+      ],
+      "references": [
+        {
+          "title": "AISC Shapes Database v16.0 (August 2023): links each US designation to a metric one; dimensions from the verified US table us/aisc-steel-shapes.json",
+          "url": "https://github.com/cslotboom/limitstates"
+        },
+        {
+          "title": "Structural long products: Product Catalog, 22 July 2025 (prints comparable metric designations)",
+          "url": "https://lpg.steeldynamics.com/pdf/Columbia-City/Literature/Product-Catalog.pdf"
+        },
+        {
+          "title": "Product Handbook v1.2, October 2025 (inch and metric)",
+          "url": "https://www2.gerdau.com/sites/gln_gerdau/files/downloadable_files/Gerdau_Product_Handbook_V1.2_Digital_Compressed.pdf"
+        },
+        {
+          "title": "Structural shapes catalogue K004en, ASTM W sections, metric unit pages",
+          "url": "https://www.nipponsteel.com/product/catalog_download/pdf/K004en.pdf"
+        },
+        {
+          "title": "American wide flange beams, metric table d_1318",
+          "url": "https://www.engineeringtoolbox.com/american-wide-flange-steel-beams-d_1318.html"
+        },
+        {
+          "title": "Canadian metric size charts: W, C/MC and angles",
+          "url": "https://procutsteel.com/blog/canadian-steel-beam-sizes-metric-w-shape-chart/"
+        },
+        {
+          "title": "C channels, metric and imperial",
+          "url": "https://kocaersteel.com/en/products/channels/c-channel"
+        },
+        {
+          "title": "Super Jumbo wide flange columns, 2016",
+          "url": "https://constructalia.arcelormittal.com/files/5_6_1_Super%20Jumbo--4cbcc1f093125856c5b3bbc8e1c0cc3f.pdf"
+        },
+        {
+          "title": "Metals Guide, structurals (inch, via the designation link)",
+          "url": "https://www.alro.com/Resources/WebResources/AlroCom/MetalsGuideCatalog/PDFs/002-Steel-Structural.pdf"
+        },
+        {
+          "title": "Beams & Channels brochure, 2024 (inch, via the designation link)",
+          "url": "https://www.pasteel.com/wp-content/uploads/2024/04/Beams-Channels-Product-Brochure-002.pdf"
+        },
+        {
+          "title": "Steel C channel sizes (inch, via the designation link)",
+          "url": "https://amesweb.info/Profiles/Steel-C-Channel-Sizes.aspx"
+        },
+        {
+          "title": "Ship and car building channels (inch, flange thickness in 1/16 in, via the designation link)",
+          "url": "https://coyotesteel.com/products_channel_ship.shtml"
+        },
+        {
+          "title": "CSA G40 metric section properties: squares, rectangles, rounds (2018)",
+          "url": "https://www.atlastube.com/resource-library/csa-g40-metric-section-properties-squares/"
+        }
+      ],
+      "files": [
+        "parametric.json"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-8fae65a6eeeae0c216b4732c529e95fb673ff0b1c0540b73d827606e50ddc6fc"
       }
     },
     "ch-fire-symbols": {
@@ -2091,6 +4048,78 @@
       "version": "0.1.0",
       "license": "repository",
       "path": "collections/ch-fire-symbols/"
+    },
+    "cl-steel-shapes": {
+      "name": {
+        "en": "Chilean steel shapes",
+        "es": "Perfiles de acero chilenos",
+        "nl": "Chileense staalprofielen"
+      },
+      "sector": "aec",
+      "types": [
+        "parametric"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/cl-steel-shapes/",
+      "description": {
+        "en": "Parametric size catalogue of the rolled and tubular steel shapes sold in Chile.",
+        "nl": "Parametrische maatcatalogus van de in Chili verkrijgbare gewalste profielen, kokers en buizen."
+      },
+      "standard": "NCh 203 / ASTM A6 / EN 10365",
+      "jurisdiction": [
+        "CL"
+      ],
+      "references": [
+        {
+          "title": "Catálogo general, August 2025; web tables of angles and hollow sections",
+          "url": "https://copromet.cl/wp-content/uploads/2025/08/CATALOGO-ORIGINAL-EDICION-AGOSTO-2025.pdf"
+        },
+        {
+          "title": "Ficha técnica Perfiles Ángulo, 2024",
+          "url": "https://www.aza.cl/2024/wp-content/uploads/2024/06/FT-Perfiles-Angulo.pdf"
+        },
+        {
+          "title": "Tubulares, June 2026 and catalogue 2020",
+          "url": "https://cintac.cl/wp-content/uploads/2026/08/Cintac/tubulares"
+        },
+        {
+          "title": "Tablas de Perfiles, Reglamento CIRSOC 301-EL / 302-EL, 2005",
+          "url": "https://www.inti.gob.ar/assets/uploads/files/cirsoc/EJEMPLOS%202/EJEMPLOS%202.2/tapa_portada.pdf"
+        },
+        {
+          "title": "AISC Shapes Database v16.0 (August 2023), converted to mm",
+          "url": "https://github.com/cslotboom/limitstates"
+        },
+        {
+          "title": "Design data tables: section properties",
+          "url": "https://orangebook.arcelormittal.com/node/26"
+        },
+        {
+          "title": "Digital steel tables (IPN)",
+          "url": "https://bauforumstahl.de/stahlbau/technische-vorgaben/digitale-stahlbautabellen/stahlprofile"
+        },
+        {
+          "title": "Steel section library: angles",
+          "url": "https://calcolostrutturalemdp.pages.dev/en/tools/steel-section-library"
+        },
+        {
+          "title": "Tabela Técnica de Produtos 2019",
+          "url": "https://tuper-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/2021/08/Tabela-Tecnica-de-Produtos.pdf"
+        },
+        {
+          "title": "Steel section library and size tables: hollow sections",
+          "url": "https://calcolostrutturalemdp.pages.dev/en/tools/steel-section-library"
+        }
+      ],
+      "files": [
+        "parametric.json"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-4f7996faa52d32ae9e964aefed947a9247b0c99d149d8c833ff49ad9bbb48200"
+      }
     },
     "cn-fire-symbols": {
       "name": {
@@ -2532,7 +4561,7 @@
       ],
       "scope": "regional",
       "status": "available",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "license": "repository",
       "path": "collections/en-steel-profiles/",
       "description": {
@@ -2540,6 +4569,68 @@
         "nl": "Doorsnede-symbolen voor Europese profielen (EN 10365): HEA/HEB/HEM, IPE, UPN, hoekstaal, T, kokers/buis, plaat. Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
       },
       "standard": "EN 10365",
+      "references": [
+        {
+          "title": "Design data tables: section properties",
+          "url": "https://orangebook.arcelormittal.com/node/6,"
+        },
+        {
+          "title": "Digital steel tables: steel sections",
+          "url": "https://bauforumstahl.de/stahlbau/technische-vorgaben/digitale-stahlbautabellen/stahlprofile"
+        },
+        {
+          "title": "Sales programme, edition 12/2026",
+          "url": "https://www.stahlwerk-thueringen.de/files/1439F9EE164/Produktkatalog_.pdf"
+        },
+        {
+          "title": "Stock list, December 2025: tubes and unequal angles",
+          "url": "https://www.bieber-marburg.de/wp-content/uploads/2025/12/lagervorratsliste.pdf"
+        },
+        {
+          "title": "Structural sections in accordance with European specifications (course copy)",
+          "url": "https://eclass.hmu.gr/modules/document/file.php/TD153/"
+        },
+        {
+          "title": "Tables of IPE, CHS, SHS and RHS profiles",
+          "url": "https://eurocodeapplied.com/design/en1993/ipe-hea-heb-hem-design-properties"
+        },
+        {
+          "title": "Open data set of steel profiles (csv)",
+          "url": "https://github.com/FreeCAD/FreeCAD/blob/main/src/Mod/BIM/Presets/profiles.csv"
+        },
+        {
+          "title": "UK sections datasheets, 20 July 2026",
+          "url": "https://www.britishsteel.co.uk/wp-content/uploads/2026/07/UK-sections-datasheets-20.07.26.pdf"
+        },
+        {
+          "title": "Universal beams, universal columns, equal and unequal angles",
+          "url": "https://murraysteelproducts.com/offers/structural/universal-beams"
+        },
+        {
+          "title": "Steel section library (angles EN 10056, hollow sections EN 10210 and EN 10219)",
+          "url": "https://calcolostrutturalemdp.pages.dev/en/tools/steel-section-library"
+        },
+        {
+          "title": "Profile lists: sizes only, no mass",
+          "url": "https://www.staticstools.eu/de/profile-le"
+        },
+        {
+          "title": "Steel catalogue 2012: angles, tees, hollow sections",
+          "url": "https://www.brinerag.ch/wp2022/wp-content/uploads/2023/05/Stahlkatalog-2012.pdf"
+        },
+        {
+          "title": "Hollow section size tables",
+          "url": "https://blog.projectmaterials.com/steel/hss-structural-hollow-sections"
+        },
+        {
+          "title": "Handbook long products: tees EN 10055 and unequal angles",
+          "url": "https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppBAMXJacobBek/assets.files/pdf/produkte/stahl-langprodukte/werkstoffhandbuch-stahl-langprodukte.pdf"
+        },
+        {
+          "title": "Dimensions of T sections EN 10055",
+          "url": "https://schweizer-fn.de/querschnitt/stahlbau/u-t-profile/t.php"
+        }
+      ],
       "symbolCount": 17,
       "files": [
         "parametric.json",
@@ -2562,7 +4653,7 @@
         "symbols/upn.svg"
       ],
       "integrity": {
-        "parametric.json": "sha256-7dfe8c8ba311f17e9dc8c2d8a09ffc955f281ef2d0f2351926aad3689cdae22e",
+        "parametric.json": "sha256-8caf0ad04dbf8b409b3fba85535df9a59e3787dfbda79d08cf33085a220b98f0",
         "symbols/angle-elevation.svg": "sha256-6482587663b769892418dadca54a182e014c515864079bf149107f5957447160",
         "symbols/channel-elevation.svg": "sha256-45a551ce1718bd8c0950909d59c3b4ce645654c6c8971cca98f15a0221268f04",
         "symbols/chs.svg": "sha256-44c8ae5dd366a48d745727461f4e1f74def93133327df4293e767bf0869d65fd",
@@ -2996,6 +5087,41 @@
         "stamps.json": "sha256-5550279e5ed5c95f516115d256c3b8471900a102663e427a77b120585c34e4db"
       }
     },
+    "gulf-stamps": {
+      "name": {
+        "en": "Gulf drawing stamps (Arabic/English)",
+        "nl": "Golfstaten-stempels (Arabisch/Engels)",
+        "ar": "أختام المخططات (عربي/إنجليزي)"
+      },
+      "sector": "aec",
+      "types": [
+        "stamps"
+      ],
+      "scope": "regional",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/gulf-stamps/",
+      "jurisdiction": [
+        "AE",
+        "BH",
+        "EG",
+        "JO",
+        "KW",
+        "OM",
+        "QA",
+        "SA"
+      ],
+      "review": {
+        "status": "unreviewed"
+      },
+      "files": [
+        "stamps.json"
+      ],
+      "integrity": {
+        "stamps.json": "sha256-3042442548b1a3e2cfbf3e71b7fa91d7427a87a5fdf5dd74453c8140c672a195"
+      }
+    },
     "hr-fire-symbols": {
       "name": {
         "en": "Croatian fire safety plan symbols",
@@ -3068,6 +5194,34 @@
       ],
       "integrity": {
         "stamps.json": "sha256-52ef0dabfe5fbaadbb52bbca2741a749d8267f61712f883e73fb160c30e1a14b"
+      }
+    },
+    "id-stamps": {
+      "name": {
+        "en": "Indonesian drawing stamps",
+        "nl": "Indonesische stempels",
+        "id": "Stempel gambar Indonesia"
+      },
+      "sector": "aec",
+      "types": [
+        "stamps"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/id-stamps/",
+      "jurisdiction": [
+        "ID"
+      ],
+      "review": {
+        "status": "unreviewed"
+      },
+      "files": [
+        "stamps.json"
+      ],
+      "integrity": {
+        "stamps.json": "sha256-46c2e4caaade763aa04948a04e1cfcc26c962bde765146c92dc5b2cfed26f017"
       }
     },
     "iec60617-electrical": {
@@ -3253,6 +5407,34 @@
       ],
       "integrity": {
         "stamps.json": "sha256-577c471822c2c54591ad8551149cf6ba687040e54979f523ed3ea5c77b23cf05"
+      }
+    },
+    "is-stamps": {
+      "name": {
+        "en": "Icelandic drawing stamps",
+        "nl": "IJslandse stempels",
+        "is": "Stimplar á uppdrætti"
+      },
+      "sector": "aec",
+      "types": [
+        "stamps"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/is-stamps/",
+      "jurisdiction": [
+        "IS"
+      ],
+      "review": {
+        "status": "unreviewed"
+      },
+      "files": [
+        "stamps.json"
+      ],
+      "integrity": {
+        "stamps.json": "sha256-6cae7a9846129b26c62d14875790075d7178de3aa2be0502ddd6b9f02a75ddf5"
       }
     },
     "is-steel-shapes": {
@@ -3618,7 +5800,7 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "license": "repository",
       "path": "collections/jis-steel-shapes/",
       "description": {
@@ -3626,6 +5808,72 @@
         "nl": "Doorsnede- en aanzichtsymbolen op echte tabelmaten (fillets, hartlijnen). Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
       },
       "standard": "JIS G 3192",
+      "references": [
+        {
+          "title": "Wide flange shapes, dimensions and section properties (JIS G 3192), cat. D1E-101",
+          "url": "https://www.jfe-steel.co.jp/en/products/shapes/catalog/d1e-101.pdf"
+        },
+        {
+          "title": "Construction materials handbook, Sept. 2025, sheets 3-28 (H), 3-45 (channels), 3-46/3-47 (angles), 3-61 (JIS G 3444 tubes)",
+          "url": "https://www.nipponsteel.com/product/construction/handbook/pdf/3-28.pdf"
+        },
+        {
+          "title": "H, I and channel sections CNS 1490 / CNS 1409 / JIS G 3192",
+          "url": "https://www.homemesh.com.tw/uploads/files/114883/5b5ea2c06a38c501.pdf"
+        },
+        {
+          "title": "H sections JIS G 3192",
+          "url": "https://www.milcon.co.jp/data/pdf/product_3054.pdf"
+        },
+        {
+          "title": "Product catalogue June 2025, JIS series (current radii)",
+          "url": "https://www.syssteel.com/wp-content/uploads/2025/06/SYS-Catalog-Inter-Effective-Jun-2025.pdf"
+        },
+        {
+          "title": "Product catalogue June 2025, TIS/KS series (older radii), I, channels, angles",
+          "url": "https://www.syssteel.com/wp-content/uploads/2025/06/SYS-Catalog-Inter-Effective-Jun-2025.pdf"
+        },
+        {
+          "title": "TIS 1227 hot rolled structural steel sections",
+          "url": "https://service.tisi.go.th/fulltext/1227_2558.pdf"
+        },
+        {
+          "title": "Product guide part 2, series KS / JIS 1990; I-beams, angles, channels",
+          "url": "https://www.hyundai-steel.com/common/fileDownload/50119"
+        },
+        {
+          "title": "Product guide part 2, series JIS 2021",
+          "url": "https://www.hyundai-steel.com/common/fileDownload/50119"
+        },
+        {
+          "title": "Unit mass tables, KS sizes (H, I, channel, angle)",
+          "url": "https://steelmax.co.kr/unit-mass/carbon/h-beam/"
+        },
+        {
+          "title": "Unit mass tables, JIS H sizes",
+          "url": "https://steelmax.co.kr/unit-mass/carbon/h-beam/"
+        },
+        {
+          "title": "Product catalogue 2403: equal and unequal angles, channels",
+          "url": "https://www.osaka-seitetu.co.jp/wp/wp-content/themes/osaka-seitetu/pdf/catalog_2403.pdf"
+        },
+        {
+          "title": "Channels and I sections",
+          "url": "https://www.tokyosteel.co.jp/assets/docs/products/building/channel.pdf"
+        },
+        {
+          "title": "Structural tubes, JIS G 3444 and JIS G 3466",
+          "url": "https://www.maruichikokan.co.jp/wp/wp-content/uploads/2025/01/55be6a5ee3cedca41cb119792eb98d92.pdf"
+        },
+        {
+          "title": "Square and rectangular tubes and U-columns",
+          "url": "https://www.ns-kenzai.co.jp/pdf/u-kaku-eco_kikaku.pdf"
+        },
+        {
+          "title": "Steel pipe catalogue 2026, square and rectangular KS D 3568 / JIS G 3466",
+          "url": "https://www.seahsteel.co.kr/UploadFile/26년도"
+        }
+      ],
       "symbolCount": 16,
       "files": [
         "parametric.json",
@@ -3647,7 +5895,7 @@
         "symbols/tee-elevation.svg"
       ],
       "integrity": {
-        "parametric.json": "sha256-70636deb49376c74e6d0f47ba621e6a547b526ef2bcd8c85c63077da41079d4f",
+        "parametric.json": "sha256-141b7236fd45b24b55aea8abdf86a5dc6ff59ac459675b78e830db60f522e085",
         "symbols/angle-elevation.svg": "sha256-2a9bf22ca68c05abf9ec86b97f08916fe3b8cc1da9481fec42aca38c945619b7",
         "symbols/angle-equal.svg": "sha256-67b99933aa8575c7f7ada4eaa3ded758e1f7e89c6bb114476355844c38c80b68",
         "symbols/angle-unequal.svg": "sha256-a179e197400b3c0a5bcf3939842655e019da88af2d2a11c4cde648ba7654121a",
@@ -3656,10 +5904,10 @@
         "symbols/chs.svg": "sha256-88ce3c9dfbd814acb40432aa5ee90bea93972e48b4a946e8406034398eed9ffa",
         "symbols/ct-tee.svg": "sha256-edfdcc7ee7edf36bb2b1ca324b07c4751b4ec825539d9d9f759c5fd5045442e9",
         "symbols/h-shape-narrow.svg": "sha256-54c19de2da17461c07ff471851f35686ce2b46b3bd283ff91391caf208b9ba35",
-        "symbols/h-shape-wide.svg": "sha256-9822bcf3c4b470c19a41dc2b7f8996376dfbd0b04f8f60658ec82bb21366a977",
+        "symbols/h-shape-wide.svg": "sha256-9d2ffea58275e0434cc7d0b4748d7643be03d6c28363e761291da681ecfc6ec6",
         "symbols/hollow-section-elevation.svg": "sha256-f897db5ee825547270a8c312750fef1d2b1193b491a02e4a7bde351f40d0a4c3",
         "symbols/i-beam-elevation.svg": "sha256-e8fc7e63287a77d05fa79339481d426cd2ebd9cbe73e039c926f7ff00316db21",
-        "symbols/i-beam.svg": "sha256-220830ff5dd1ac97c6574b5faf68c08cf87227f658b34ec577e874ec4adf42ce",
+        "symbols/i-beam.svg": "sha256-9c406e7fda326b49594950fc763ab1f5b854dbd7424c36ce068d38c1ca33060b",
         "symbols/plate.svg": "sha256-6d099d0111cb9d84b6a86cae61b10110ee97e94ed7f6efad683372a0b45e4809",
         "symbols/rhs.svg": "sha256-d76d0d1e7788e61934a7968c19c4a61d9381801b25fc33ecd7696295b668ead7",
         "symbols/shs.svg": "sha256-5e64ab30851ef5522532cf11034255a317cfe98f5555fb1fd9b9c125d94124c5",
@@ -3809,7 +6057,7 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "license": "repository",
       "path": "collections/ks-steel-shapes/",
       "description": {
@@ -3817,6 +6065,52 @@
         "nl": "Doorsnede- en aanzichtsymbolen op echte tabelmaten (fillets, hartlijnen). Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
       },
       "standard": "KS D 3502",
+      "references": [
+        {
+          "title": "Construction materials handbook, Sept. 2025, sheets 3-28 (H), 3-45 (channels), 3-46/3-47 (angles), 3-61 (JIS G 3444 tubes)",
+          "url": "https://www.nipponsteel.com/product/construction/handbook/pdf/3-28.pdf"
+        },
+        {
+          "title": "Product catalogue June 2025, TIS/KS series (older radii), I, channels, angles",
+          "url": "https://www.syssteel.com/wp-content/uploads/2025/06/SYS-Catalog-Inter-Effective-Jun-2025.pdf"
+        },
+        {
+          "title": "TIS 1227 hot rolled structural steel sections",
+          "url": "https://service.tisi.go.th/fulltext/1227_2558.pdf"
+        },
+        {
+          "title": "Product guide part 2, series KS / JIS 1990; I-beams, angles, channels",
+          "url": "https://www.hyundai-steel.com/common/fileDownload/50119"
+        },
+        {
+          "title": "Unit mass tables, KS sizes (H, I, channel, angle)",
+          "url": "https://steelmax.co.kr/unit-mass/carbon/h-beam/"
+        },
+        {
+          "title": "Product catalogue 2403: equal and unequal angles, channels",
+          "url": "https://www.osaka-seitetu.co.jp/wp/wp-content/themes/osaka-seitetu/pdf/catalog_2403.pdf"
+        },
+        {
+          "title": "Channels and I sections",
+          "url": "https://www.tokyosteel.co.jp/assets/docs/products/building/channel.pdf"
+        },
+        {
+          "title": "Structural tubes, JIS G 3444 and JIS G 3466",
+          "url": "https://www.maruichikokan.co.jp/wp/wp-content/uploads/2025/01/55be6a5ee3cedca41cb119792eb98d92.pdf"
+        },
+        {
+          "title": "Square and rectangular tubes and U-columns",
+          "url": "https://www.ns-kenzai.co.jp/pdf/u-kaku-eco_kikaku.pdf"
+        },
+        {
+          "title": "Steel pipe catalogue 2026, square and rectangular KS D 3568 / JIS G 3466",
+          "url": "https://www.seahsteel.co.kr/UploadFile/26년도"
+        },
+        {
+          "title": "KS D 3566 (STK) / JIS G 3444 (STK) weight and dimension table (trader page)",
+          "url": "https://m.made-in-china.com/product/Ks-D3566-Carbon-Steel-General-Structural-Seamless-Steel-Tubes-2085303445.html"
+        }
+      ],
       "symbolCount": 15,
       "files": [
         "parametric.json",
@@ -3837,7 +6131,7 @@
         "symbols/tee-elevation.svg"
       ],
       "integrity": {
-        "parametric.json": "sha256-589cde94e53983eb940fcba20a59c5122bad536ee028577bbfe40c0cdff07232",
+        "parametric.json": "sha256-1bdca3e9612ddefe7cedf7154e0314f43e90cc64554feb1a7ee699743a6ee51b",
         "symbols/angle-elevation.svg": "sha256-c75898c37ef00f8ab10ed62403fa7be9392c176a27a3723c4e246d9f5d523eb2",
         "symbols/angle-equal.svg": "sha256-53a070925bee99eb17cad3f28776eff264ee22a607e1a75c9205e0dcad14253e",
         "symbols/angle-unequal.svg": "sha256-cdba72ca415abb8623000afeb33b4393c4bcf83f417e5acb0fd0e8dd32031178",
@@ -3853,6 +6147,46 @@
         "symbols/rhs.svg": "sha256-7c7f63a6af07f1f60eb51877e79a3bb69a9274a7083bed676661ad0bf2e35ed0",
         "symbols/shs.svg": "sha256-9c2b28775cefe91306d4a23c2133e32e181883e358dac10a22af166fade72b6d",
         "symbols/tee-elevation.svg": "sha256-c4d726ed69984a6d0463c9541281c75201807d51e15e6991c87322f416ca36d1"
+      }
+    },
+    "latam-stamps": {
+      "name": {
+        "en": "Latin American approval stamps (Spanish)",
+        "nl": "Latijns-Amerikaanse stempels (Spaans)",
+        "es": "Sellos de planos (Latinoamérica)"
+      },
+      "sector": "aec",
+      "types": [
+        "stamps"
+      ],
+      "scope": "regional",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/latam-stamps/",
+      "jurisdiction": [
+        "AR",
+        "BO",
+        "CL",
+        "CO",
+        "CR",
+        "DO",
+        "EC",
+        "GT",
+        "PA",
+        "PE",
+        "PY",
+        "UY",
+        "VE"
+      ],
+      "review": {
+        "status": "unreviewed"
+      },
+      "files": [
+        "stamps.json"
+      ],
+      "integrity": {
+        "stamps.json": "sha256-fd3483ad9bebe51e4896556760bead9e5577bb6dc7a1fbe81718344a45679ed9"
       }
     },
     "lt-fire-symbols": {
@@ -3927,6 +6261,181 @@
       ],
       "integrity": {
         "stamps.json": "sha256-fcdfd7497a9822ee2582b33be5a8473eaf88c3f17f63690720873340a48e6770"
+      }
+    },
+    "maghreb-stamps": {
+      "name": {
+        "en": "North African drawing stamps (French/Arabic)",
+        "nl": "Noord-Afrikaanse stempels (Frans/Arabisch)",
+        "fr": "Tampons de plans (Maghreb)",
+        "ar": "أختام المخططات (المغرب العربي)"
+      },
+      "sector": "aec",
+      "types": [
+        "stamps"
+      ],
+      "scope": "regional",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/maghreb-stamps/",
+      "jurisdiction": [
+        "DZ",
+        "MA",
+        "TN"
+      ],
+      "review": {
+        "status": "unreviewed"
+      },
+      "files": [
+        "stamps.json"
+      ],
+      "integrity": {
+        "stamps.json": "sha256-f9f4d9b87e8435f031a55b92fdcf493b6570311774441b898bf6c2dd95865968"
+      }
+    },
+    "mx-electrical": {
+      "name": {
+        "en": "Mexican electrical plan symbols",
+        "es": "Símbolos para planos de instalación eléctrica (México)",
+        "nl": "Mexicaanse elektrasymbolen"
+      },
+      "sector": "electrical",
+      "types": [
+        "symbols"
+      ],
+      "scope": "national",
+      "status": "planned",
+      "version": "0.1.0",
+      "license": "repository",
+      "path": "collections/mx-electrical/",
+      "description": {
+        "en": "Electrical floor-plan conventions on Mexican drawings: receptacles, switches, load centres, lighting outlets and circuit home runs.",
+        "es": "Convenciones de planos eléctricos en México: contactos, apagadores, centros de carga, salidas de alumbrado y llegadas de circuito."
+      }
+    },
+    "mx-fire-symbols": {
+      "name": {
+        "en": "Mexican fire safety and civil protection plan symbols",
+        "es": "Símbolos de protección civil y contra incendio para planos",
+        "nl": "Mexicaanse brandveiligheids- en civiele-beschermingssymbolen"
+      },
+      "sector": "aec",
+      "types": [
+        "symbols"
+      ],
+      "scope": "national",
+      "status": "planned",
+      "version": "0.1.0",
+      "license": "repository",
+      "path": "collections/mx-fire-symbols/",
+      "description": {
+        "en": "Fire protection and civil protection symbols as drawn on Mexican evacuation and fire safety plans.",
+        "es": "Símbolos de protección contra incendio y protección civil como se dibujan en planos de evacuación y seguridad en México."
+      },
+      "standard": "NOM-003-SEGOB-2011"
+    },
+    "mx-stamps": {
+      "name": {
+        "en": "Mexican approval stamps",
+        "es": "Sellos de revisión y aprobación (México)",
+        "nl": "Mexicaanse stempels"
+      },
+      "sector": "aec",
+      "types": [
+        "stamps"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/mx-stamps/",
+      "description": {
+        "en": "Review, approval and issue-status stamps as used on drawings in Mexico, in Mexican Spanish.",
+        "es": "Sellos de revisión, aprobación y estado de emisión que se usan en planos en México."
+      },
+      "files": [
+        "stamps.json"
+      ],
+      "integrity": {
+        "stamps.json": "sha256-896c99fcffe37c24b73d5ed41c92fa292298235f8e25f8e8bfab72ac994207a7"
+      }
+    },
+    "mx-steel-shapes": {
+      "name": {
+        "en": "Mexican steel shapes (metric designations)",
+        "es": "Perfiles de acero (designación métrica mexicana)",
+        "nl": "Mexicaanse staalprofielen"
+      },
+      "sector": "aec",
+      "types": [
+        "parametric"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/mx-steel-shapes/",
+      "description": {
+        "en": "Parametric size catalogue of steel shapes with the metric designations used on Mexican drawings: IR, IE, CE, HP, TR, LI, LD, OR and OC.",
+        "es": "Catálogo paramétrico de perfiles de acero con la designación métrica usada en planos mexicanos: IR, IE, CE, HP, TR, LI, LD, OR y OC.",
+        "nl": "Parametrische maatcatalogus van staalprofielen met de metrische namen van Mexicaanse tekeningen: IR, IE, CE, HP, TR, LI, LD, OR en OC."
+      },
+      "standard": "IMCA",
+      "jurisdiction": [
+        "MX"
+      ],
+      "references": [
+        {
+          "title": "AISC Shapes Database v16.0 (August 2023), US customary block, converted to mm",
+          "url": "https://github.com/cslotboom/limitstates"
+        },
+        {
+          "title": "Manual de Diseño para la Construcción con Acero, 2013, chapter VII",
+          "url": "https://www.ahmsa.com/assets/files/manuales/MANUAL_AHMSA_2.pdf"
+        },
+        {
+          "title": "Ficha Técnica del Perfil IR; Manual de Perfiles Estructurales (CE)",
+          "url": "https://www.gerdaucorsa.com.mx/sites/mx_gerdau/files/PDF/MANUAL%20DE%20PERFILES_vACTUALIZADAv8digital_0.pdf"
+        },
+        {
+          "title": "Tablas de Perfiles, Reglamento CIRSOC 301-EL / 302-EL, 2005",
+          "url": "https://www.inti.gob.ar/assets/uploads/files/cirsoc/EJEMPLOS%202/EJEMPLOS%202.2/tapa_portada.pdf"
+        }
+      ],
+      "files": [
+        "parametric.json"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-16800a4f3468c55867dad99d616fa88a23996771ea1584d41a5e1f2eca1c4bf8"
+      }
+    },
+    "my-stamps": {
+      "name": {
+        "en": "Malaysian drawing stamps (Malay)",
+        "nl": "Maleisische stempels (Maleis)",
+        "ms": "Cop pelan dan lukisan Malaysia"
+      },
+      "sector": "aec",
+      "types": [
+        "stamps"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/my-stamps/",
+      "jurisdiction": [
+        "MY"
+      ],
+      "review": {
+        "status": "unreviewed"
+      },
+      "files": [
+        "stamps.json"
+      ],
+      "integrity": {
+        "stamps.json": "sha256-a0273e7dc0c832c09c98affdf9f872b8dc15e307c0a5d5972806c0facec0740d"
       }
     },
     "nen1414-fire": {
@@ -4280,6 +6789,33 @@
         "stamps.json": "sha256-41d620b288bf8ed84885336673d41901c4b60c4dd038e131cd80fed6b11c5d53"
       }
     },
+    "nz-stamps": {
+      "name": {
+        "en": "New Zealand drawing stamps",
+        "nl": "Nieuw-Zeelandse stempels"
+      },
+      "sector": "aec",
+      "types": [
+        "stamps"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/nz-stamps/",
+      "jurisdiction": [
+        "NZ"
+      ],
+      "review": {
+        "status": "unreviewed"
+      },
+      "files": [
+        "stamps.json"
+      ],
+      "integrity": {
+        "stamps.json": "sha256-71aa0ee25c24667048297d551480e9c1ffed0831db9af09e368e52659cdd846a"
+      }
+    },
     "pl-fire-symbols": {
       "name": {
         "en": "Polish fire safety plan symbols",
@@ -4390,6 +6926,34 @@
       ],
       "integrity": {
         "stamps.json": "sha256-3d4e6668ae1425ed43f157cc2281229ddf57ce36973e70f75e6163435c9b6eb5"
+      }
+    },
+    "rs-stamps": {
+      "name": {
+        "en": "Serbian drawing stamps",
+        "nl": "Servische stempels",
+        "sr": "Печати на техничкој документацији"
+      },
+      "sector": "aec",
+      "types": [
+        "stamps"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/rs-stamps/",
+      "jurisdiction": [
+        "RS"
+      ],
+      "review": {
+        "status": "unreviewed"
+      },
+      "files": [
+        "stamps.json"
+      ],
+      "integrity": {
+        "stamps.json": "sha256-bc6a9198ba598f70b486233b7ed908be2efca73b034fdad9bd1f2b487f3cdfab"
       }
     },
     "ru-fire-symbols": {
@@ -4547,6 +7111,34 @@
         "stamps.json": "sha256-ef4da020558f0cf719ee57afb815e4a4364526fe0692ca835e40e422daf0d726"
       }
     },
+    "th-stamps": {
+      "name": {
+        "en": "Thai drawing stamps",
+        "nl": "Thaise stempels",
+        "th": "ตราประทับแบบก่อสร้าง"
+      },
+      "sector": "aec",
+      "types": [
+        "stamps"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/th-stamps/",
+      "jurisdiction": [
+        "TH"
+      ],
+      "review": {
+        "status": "unreviewed"
+      },
+      "files": [
+        "stamps.json"
+      ],
+      "integrity": {
+        "stamps.json": "sha256-74d9304c7ecee40db84aac831b2bb1e3cdeb15b488258b3c1e287fc9982e2aa1"
+      }
+    },
     "tr-fire-symbols": {
       "name": {
         "en": "Turkish fire safety plan symbols",
@@ -4583,6 +7175,34 @@
       ],
       "integrity": {
         "stamps.json": "sha256-6db2724f833ba318480c8e60c1e4db68c07099ae2de8dc79cfbf8d838f02072e"
+      }
+    },
+    "ua-stamps": {
+      "name": {
+        "en": "Ukrainian drawing stamps",
+        "nl": "Oekraïense stempels",
+        "uk": "Штампи на кресленнях"
+      },
+      "sector": "aec",
+      "types": [
+        "stamps"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/ua-stamps/",
+      "jurisdiction": [
+        "UA"
+      ],
+      "review": {
+        "status": "unreviewed"
+      },
+      "files": [
+        "stamps.json"
+      ],
+      "integrity": {
+        "stamps.json": "sha256-f40cb8c8396cc0007a68aeb111640c3950b2dc6ae87ee7b19581bc5d99422706"
       }
     },
     "uk-drafting-parametric": {
@@ -4762,13 +7382,67 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "license": "repository",
       "path": "collections/uk-steel-sections/",
       "description": {
         "en": "Cross-section symbols for UK sections: UB, UC, PFC, RSA angles, tees, SHS/RHS/CHS, flat. Includes a parametric size catalog (parametric.json) with real section tables; apps render sections from the table at true size.",
         "nl": "Doorsnede-symbolen voor Britse profielen: UB, UC, PFC, RSA-hoekstaal, T, kokers/buis, strip. Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
       },
+      "references": [
+        {
+          "title": "Design data tables: section properties",
+          "url": "https://orangebook.arcelormittal.com/node/6,"
+        },
+        {
+          "title": "Digital steel tables: steel sections",
+          "url": "https://bauforumstahl.de/stahlbau/technische-vorgaben/digitale-stahlbautabellen/stahlprofile"
+        },
+        {
+          "title": "Stock list, December 2025: tubes and unequal angles",
+          "url": "https://www.bieber-marburg.de/wp-content/uploads/2025/12/lagervorratsliste.pdf"
+        },
+        {
+          "title": "Structural sections in accordance with European specifications (course copy)",
+          "url": "https://eclass.hmu.gr/modules/document/file.php/TD153/"
+        },
+        {
+          "title": "Tables of IPE, CHS, SHS and RHS profiles",
+          "url": "https://eurocodeapplied.com/design/en1993/ipe-hea-heb-hem-design-properties"
+        },
+        {
+          "title": "Open data set of steel profiles (csv)",
+          "url": "https://github.com/FreeCAD/FreeCAD/blob/main/src/Mod/BIM/Presets/profiles.csv"
+        },
+        {
+          "title": "UK sections datasheets, 20 July 2026",
+          "url": "https://www.britishsteel.co.uk/wp-content/uploads/2026/07/UK-sections-datasheets-20.07.26.pdf"
+        },
+        {
+          "title": "Universal beams, universal columns, equal and unequal angles",
+          "url": "https://murraysteelproducts.com/offers/structural/universal-beams"
+        },
+        {
+          "title": "Steel section library (angles EN 10056, hollow sections EN 10210 and EN 10219)",
+          "url": "https://calcolostrutturalemdp.pages.dev/en/tools/steel-section-library"
+        },
+        {
+          "title": "Profile lists: sizes only, no mass",
+          "url": "https://www.staticstools.eu/de/profile-le"
+        },
+        {
+          "title": "Steel catalogue 2012: angles, tees, hollow sections",
+          "url": "https://www.brinerag.ch/wp2022/wp-content/uploads/2023/05/Stahlkatalog-2012.pdf"
+        },
+        {
+          "title": "Hollow section size tables",
+          "url": "https://blog.projectmaterials.com/steel/hss-structural-hollow-sections"
+        },
+        {
+          "title": "Handbook long products: tees EN 10055 and unequal angles",
+          "url": "https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppBAMXJacobBek/assets.files/pdf/produkte/stahl-langprodukte/werkstoffhandbuch-stahl-langprodukte.pdf"
+        }
+      ],
       "symbolCount": 15,
       "files": [
         "parametric.json",
@@ -4789,7 +7463,7 @@
         "symbols/uc.svg"
       ],
       "integrity": {
-        "parametric.json": "sha256-59dea398f61c1d93bc9042752a5a12afa3ce27dfdb02c8e2c1078e230fb8f7f0",
+        "parametric.json": "sha256-d92756edfe9d9bf03b09679c8ba36e549065ca646c1f6d9242575b6c150dc977",
         "symbols/angle-elevation.svg": "sha256-de2a894fb5cfc7fb2022df56c38f3290ec688110a2406534432ac3c913a85296",
         "symbols/channel-elevation.svg": "sha256-0f8a8f90a5eac5b76bfefd7144fca1a931635b389674f25b9049c681c5ea74f8",
         "symbols/chs.svg": "sha256-2b0d6935e398279cf9fc4418aedbc44251e70edec1642ba542ea15192e0995f3",
@@ -4991,6 +7665,34 @@
         "symbols/metal-stud-wall.svg": "sha256-b6e0487079da96e224da0e72a189d3afa4781cbdef164398d67e89f11f4a1119",
         "symbols/shaft-wall.svg": "sha256-c2dcf19f94951e2333ba2e7295d7de3bb7e4ee290e2cb2ec0b4f39f1a4a93ef4",
         "symbols/wood-stud-wall.svg": "sha256-a85192410fa36a0ee6d7d6df3003fc4ed47edd640a94feaeca328f66dcb94965"
+      }
+    },
+    "vn-stamps": {
+      "name": {
+        "en": "Vietnamese drawing stamps",
+        "nl": "Vietnamese stempels",
+        "vi": "Dấu bản vẽ Việt Nam"
+      },
+      "sector": "aec",
+      "types": [
+        "stamps"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/vn-stamps/",
+      "jurisdiction": [
+        "VN"
+      ],
+      "review": {
+        "status": "unreviewed"
+      },
+      "files": [
+        "stamps.json"
+      ],
+      "integrity": {
+        "stamps.json": "sha256-ea51a916c27cbae1de6fc8a2365a3b1a14d64ec68fff6b6143ff8b15947597fa"
       }
     },
     "za-fire-symbols": {

@@ -1,0 +1,22 @@
+{
+  "id": "ca-stamps",
+  "name": {
+    "en": "Canadian drawing stamps (English/French)",
+    "nl": "Canadese stempels (Engels/Frans)",
+    "fr": "Tampons de plans canadiens (anglais/français)"
+  },
+  "types": [
+    "stamps"
+  ],
+  "scope": "national",
+  "sector": "aec",
+  "jurisdiction": [
+    "CA"
+  ],
+  "license": "repository",
+  "status": "available",
+  "version": "1.0.0",
+  "review": {
+    "status": "unreviewed"
+  }
+}

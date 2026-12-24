@@ -1,0 +1,40 @@
+{
+  "id": "my",
+  "name": {
+    "en": "Malaysia",
+    "ms": "Malaysia",
+    "nl": "Maleisië"
+  },
+  "flag": "🇲🇾",
+  "region": "asia",
+  "wave": 4,
+  "sectors": {
+    "aec": {
+      "collections": [
+        "iso7010-safety",
+        "my-stamps",
+        "uk-stamps",
+        "uk-steel-sections",
+        "jis-steel-shapes",
+        "common-material-hatches",
+        "common-north-arrows",
+        "iec60617-electrical"
+      ]
+    },
+    "electrical": {
+      "collections": [
+        "iec60617-electrical"
+      ]
+    },
+    "process": {
+      "collections": [
+        "iso10628-pid"
+      ]
+    },
+    "mep": {
+      "collections": [
+        "common-hvac-symbols"
+      ]
+    }
+  }
+}

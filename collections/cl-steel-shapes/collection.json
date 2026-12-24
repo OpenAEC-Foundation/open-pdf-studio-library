@@ -1,0 +1,66 @@
+{
+  "id": "cl-steel-shapes",
+  "name": {
+    "en": "Chilean steel shapes",
+    "es": "Perfiles de acero chilenos",
+    "nl": "Chileense staalprofielen"
+  },
+  "description": {
+    "en": "Parametric size catalogue of the rolled and tubular steel shapes sold in Chile.",
+    "nl": "Parametrische maatcatalogus van de in Chili verkrijgbare gewalste profielen, kokers en buizen."
+  },
+  "sector": "aec",
+  "types": [
+    "parametric"
+  ],
+  "standard": "NCh 203 / ASTM A6 / EN 10365",
+  "jurisdiction": [
+    "CL"
+  ],
+  "scope": "national",
+  "status": "available",
+  "version": "1.0.0",
+  "license": "repository",
+  "references": [
+    {
+      "title": "Catálogo general, August 2025; web tables of angles and hollow sections",
+      "url": "https://copromet.cl/wp-content/uploads/2025/08/CATALOGO-ORIGINAL-EDICION-AGOSTO-2025.pdf"
+    },
+    {
+      "title": "Ficha técnica Perfiles Ángulo, 2024",
+      "url": "https://www.aza.cl/2024/wp-content/uploads/2024/06/FT-Perfiles-Angulo.pdf"
+    },
+    {
+      "title": "Tubulares, June 2026 and catalogue 2020",
+      "url": "https://cintac.cl/wp-content/uploads/2026/08/Cintac/tubulares"
+    },
+    {
+      "title": "Tablas de Perfiles, Reglamento CIRSOC 301-EL / 302-EL, 2005",
+      "url": "https://www.inti.gob.ar/assets/uploads/files/cirsoc/EJEMPLOS%202/EJEMPLOS%202.2/tapa_portada.pdf"
+    },
+    {
+      "title": "AISC Shapes Database v16.0 (August 2023), converted to mm",
+      "url": "https://github.com/cslotboom/limitstates"
+    },
+    {
+      "title": "Design data tables: section properties",
+      "url": "https://orangebook.arcelormittal.com/node/26"
+    },
+    {
+      "title": "Digital steel tables (IPN)",
+      "url": "https://bauforumstahl.de/stahlbau/technische-vorgaben/digitale-stahlbautabellen/stahlprofile"
+    },
+    {
+      "title": "Steel section library: angles",
+      "url": "https://calcolostrutturalemdp.pages.dev/en/tools/steel-section-library"
+    },
+    {
+      "title": "Tabela Técnica de Produtos 2019",
+      "url": "https://tuper-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/2021/08/Tabela-Tecnica-de-Produtos.pdf"
+    },
+    {
+      "title": "Steel section library and size tables: hollow sections",
+      "url": "https://calcolostrutturalemdp.pages.dev/en/tools/steel-section-library"
+    }
+  ]
+}

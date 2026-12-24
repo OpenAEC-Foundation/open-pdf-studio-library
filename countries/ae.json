@@ -1,0 +1,41 @@
+{
+  "id": "ae",
+  "name": {
+    "en": "United Arab Emirates",
+    "ar": "الإمارات العربية المتحدة",
+    "nl": "Verenigde Arabische Emiraten"
+  },
+  "flag": "🇦🇪",
+  "region": "middle-east",
+  "wave": 4,
+  "sectors": {
+    "aec": {
+      "collections": [
+        "nfpa170-fire",
+        "iso7010-safety",
+        "gulf-stamps",
+        "uk-steel-sections",
+        "en-steel-profiles",
+        "jis-steel-shapes",
+        "common-material-hatches",
+        "common-north-arrows",
+        "iec60617-electrical"
+      ]
+    },
+    "electrical": {
+      "collections": [
+        "iec60617-electrical"
+      ]
+    },
+    "process": {
+      "collections": [
+        "iso10628-pid"
+      ]
+    },
+    "mep": {
+      "collections": [
+        "common-hvac-symbols"
+      ]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "nz",
+  "name": {
+    "en": "New Zealand",
+    "mi": "Aotearoa",
+    "nl": "Nieuw-Zeeland"
+  },
+  "flag": "🇳🇿",
+  "region": "oceania",
+  "wave": 4,
+  "sectors": {
+    "aec": {
+      "collections": [
+        "iso7010-safety",
+        "nz-stamps",
+        "au-steel-sections",
+        "common-material-hatches",
+        "common-north-arrows",
+        "iec60617-electrical"
+      ]
+    },
+    "electrical": {
+      "collections": [
+        "iec60617-electrical"
+      ]
+    },
+    "process": {
+      "collections": [
+        "iso10628-pid"
+      ]
+    },
+    "mep": {
+      "collections": [
+        "common-hvac-symbols"
+      ]
+    }
+  }
+}

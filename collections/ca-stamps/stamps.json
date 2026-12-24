@@ -1,0 +1,79 @@
+{
+  "stamps": [
+    {
+      "id": "issued-for-tender",
+      "text": "ISSUED FOR TENDER",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "pour-soumission",
+      "text": "POUR SOUMISSION",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "autorise-pour-soumissions",
+      "text": "AUTORISÉ POUR SOUMISSIONS / AUTHORISED FOR TENDER",
+      "color": "#22c55e"
+    },
+    {
+      "id": "issued-for-construction",
+      "text": "ISSUED FOR CONSTRUCTION",
+      "color": "#22c55e"
+    },
+    {
+      "id": "emis-pour-construction",
+      "text": "ÉMIS POUR CONSTRUCTION",
+      "color": "#22c55e"
+    },
+    {
+      "id": "issued-for-99-submission",
+      "text": "ISSUED FOR 99% SUBMISSION",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "preliminary",
+      "text": "PRELIMINARY",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "issued-for-building-permit",
+      "text": "ISSUED FOR BUILDING PERMIT",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "reviewed",
+      "text": "REVIEWED",
+      "color": "#22c55e"
+    },
+    {
+      "id": "reviewed-as-noted",
+      "text": "REVIEWED AS NOTED",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "revise-and-resubmit",
+      "text": "REVISE AND RESUBMIT",
+      "color": "#ef4444"
+    },
+    {
+      "id": "as-built",
+      "text": "AS-BUILT",
+      "color": "#6b7280"
+    },
+    {
+      "id": "tel-que-construit",
+      "text": "TEL QUE CONSTRUIT",
+      "color": "#6b7280"
+    },
+    {
+      "id": "examine",
+      "text": "EXAMINÉ",
+      "color": "#22c55e"
+    },
+    {
+      "id": "reviser-et-soumettre-a-nouveau",
+      "text": "RÉVISER ET SOUMETTRE À NOUVEAU",
+      "color": "#ef4444"
+    }
+  ]
+}

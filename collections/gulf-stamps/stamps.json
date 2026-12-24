@@ -1,0 +1,74 @@
+{
+  "stamps": [
+    {
+      "id": "code-1-accepted",
+      "text": "تمت مراجعتها وقبولها",
+      "color": "#22c55e"
+    },
+    {
+      "id": "code-2-accepted-with-comments",
+      "text": "تمت مراجعتها وقبولها كمخرجات عليها ملاحظات",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "code-3-returned",
+      "text": "تمت مراجعتها وإعادتها",
+      "color": "#ef4444"
+    },
+    {
+      "id": "code-4-information",
+      "text": "لغرض المعلومات فقط",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "cancelled",
+      "text": "ملغاة / CANCELLED",
+      "color": "#6b7280"
+    },
+    {
+      "id": "superseded",
+      "text": "مستبدلة / SUPERSEDED",
+      "color": "#6b7280"
+    },
+    {
+      "id": "as-built",
+      "text": "حسب المنفذ / AS-BUILT",
+      "color": "#6b7280"
+    },
+    {
+      "id": "code-a-approved",
+      "text": "A – APPROVED",
+      "color": "#22c55e"
+    },
+    {
+      "id": "code-b-approved-with-comments",
+      "text": "B – APPROVED WITH COMMENTS",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "code-c-rejected",
+      "text": "C – REJECTED",
+      "color": "#ef4444"
+    },
+    {
+      "id": "approved",
+      "text": "معتمد / APPROVED",
+      "color": "#22c55e"
+    },
+    {
+      "id": "approved-with-comments",
+      "text": "معتمد مع ملاحظات / APPROVED WITH COMMENTS",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "rejected",
+      "text": "مرفوض / REJECTED",
+      "color": "#ef4444"
+    },
+    {
+      "id": "for-construction",
+      "text": "للتنفيذ / FOR CONSTRUCTION",
+      "color": "#22c55e"
+    }
+  ]
+}

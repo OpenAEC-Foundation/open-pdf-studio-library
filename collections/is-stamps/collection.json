@@ -1,0 +1,22 @@
+{
+  "id": "is-stamps",
+  "name": {
+    "en": "Icelandic drawing stamps",
+    "nl": "IJslandse stempels",
+    "is": "Stimplar á uppdrætti"
+  },
+  "types": [
+    "stamps"
+  ],
+  "scope": "national",
+  "sector": "aec",
+  "jurisdiction": [
+    "IS"
+  ],
+  "license": "repository",
+  "status": "available",
+  "version": "1.0.0",
+  "review": {
+    "status": "unreviewed"
+  }
+}

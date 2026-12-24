@@ -1,0 +1,54 @@
+{
+  "stamps": [
+    {
+      "id": "samthykkt",
+      "text": "SAMÞYKKT",
+      "color": "#22c55e"
+    },
+    {
+      "id": "stadfest",
+      "text": "STAÐFEST",
+      "color": "#22c55e"
+    },
+    {
+      "id": "adaluppdrattur",
+      "text": "AÐALUPPDRÁTTUR",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "seruppdrattur",
+      "text": "SÉRUPPDRÁTTUR",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "til-byggingarfulltrua",
+      "text": "TIL BYGGINGARFULLTRÚA",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "hafnad",
+      "text": "HAFNAÐ",
+      "color": "#ef4444"
+    },
+    {
+      "id": "til-upplysingar",
+      "text": "TIL UPPLÝSINGAR",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "drog",
+      "text": "DRÖG",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "vinnuteikning",
+      "text": "VINNUTEIKNING",
+      "color": "#22c55e"
+    },
+    {
+      "id": "ogilt",
+      "text": "ÓGILT",
+      "color": "#6b7280"
+    }
+  ]
+}

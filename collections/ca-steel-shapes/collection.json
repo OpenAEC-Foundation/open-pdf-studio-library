@@ -1,0 +1,78 @@
+{
+  "id": "ca-steel-shapes",
+  "name": {
+    "en": "Canadian steel shapes (CSA G40)",
+    "fr": "Profilés d’acier canadiens (CSA G40)",
+    "nl": "Canadese staalprofielen (CSA G40)"
+  },
+  "description": {
+    "en": "Parametric size catalogue of Canadian steel shapes with their metric designations: W, S, M, HP, C, MC, WT, angles and HSS.",
+    "nl": "Parametrische maatcatalogus van Canadese staalprofielen met hun metrische namen: W, S, M, HP, C, MC, WT, hoeklijnen en HSS."
+  },
+  "sector": "aec",
+  "types": [
+    "parametric"
+  ],
+  "standard": "CSA G40.20/G40.21",
+  "jurisdiction": [
+    "CA"
+  ],
+  "scope": "national",
+  "status": "available",
+  "version": "1.0.0",
+  "license": "repository",
+  "references": [
+    {
+      "title": "AISC Shapes Database v16.0 (August 2023): links each US designation to a metric one; dimensions from the verified US table us/aisc-steel-shapes.json",
+      "url": "https://github.com/cslotboom/limitstates"
+    },
+    {
+      "title": "Structural long products: Product Catalog, 22 July 2025 (prints comparable metric designations)",
+      "url": "https://lpg.steeldynamics.com/pdf/Columbia-City/Literature/Product-Catalog.pdf"
+    },
+    {
+      "title": "Product Handbook v1.2, October 2025 (inch and metric)",
+      "url": "https://www2.gerdau.com/sites/gln_gerdau/files/downloadable_files/Gerdau_Product_Handbook_V1.2_Digital_Compressed.pdf"
+    },
+    {
+      "title": "Structural shapes catalogue K004en, ASTM W sections, metric unit pages",
+      "url": "https://www.nipponsteel.com/product/catalog_download/pdf/K004en.pdf"
+    },
+    {
+      "title": "American wide flange beams, metric table d_1318",
+      "url": "https://www.engineeringtoolbox.com/american-wide-flange-steel-beams-d_1318.html"
+    },
+    {
+      "title": "Canadian metric size charts: W, C/MC and angles",
+      "url": "https://procutsteel.com/blog/canadian-steel-beam-sizes-metric-w-shape-chart/"
+    },
+    {
+      "title": "C channels, metric and imperial",
+      "url": "https://kocaersteel.com/en/products/channels/c-channel"
+    },
+    {
+      "title": "Super Jumbo wide flange columns, 2016",
+      "url": "https://constructalia.arcelormittal.com/files/5_6_1_Super%20Jumbo--4cbcc1f093125856c5b3bbc8e1c0cc3f.pdf"
+    },
+    {
+      "title": "Metals Guide, structurals (inch, via the designation link)",
+      "url": "https://www.alro.com/Resources/WebResources/AlroCom/MetalsGuideCatalog/PDFs/002-Steel-Structural.pdf"
+    },
+    {
+      "title": "Beams & Channels brochure, 2024 (inch, via the designation link)",
+      "url": "https://www.pasteel.com/wp-content/uploads/2024/04/Beams-Channels-Product-Brochure-002.pdf"
+    },
+    {
+      "title": "Steel C channel sizes (inch, via the designation link)",
+      "url": "https://amesweb.info/Profiles/Steel-C-Channel-Sizes.aspx"
+    },
+    {
+      "title": "Ship and car building channels (inch, flange thickness in 1/16 in, via the designation link)",
+      "url": "https://coyotesteel.com/products_channel_ship.shtml"
+    },
+    {
+      "title": "CSA G40 metric section properties: squares, rectangles, rounds (2018)",
+      "url": "https://www.atlastube.com/resource-library/csa-g40-metric-section-properties-squares/"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "stamps": [
+    {
+      "id": "anumat",
+      "text": "อนุมัติ",
+      "color": "#22c55e"
+    },
+    {
+      "id": "anumat-mi-kho-kaekhai",
+      "text": "อนุมัติตามที่แก้ไข",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "mai-anumat",
+      "text": "ไม่อนุมัติ",
+      "color": "#ef4444"
+    },
+    {
+      "id": "baep-khayai",
+      "text": "แบบขยาย / SHOP DRAWING",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "baep-sang-ching",
+      "text": "แบบสร้างจริง / AS BUILT DRAWING",
+      "color": "#6b7280"
+    },
+    {
+      "id": "phuea-khoanumat",
+      "text": "เพื่อขออนุมัติ",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "phuea-kosang",
+      "text": "เพื่อก่อสร้าง",
+      "color": "#22c55e"
+    },
+    {
+      "id": "phuea-sap",
+      "text": "เพื่อทราบ",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "phuea-prakuat-rakha",
+      "text": "เพื่อประกวดราคา",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "yokloek",
+      "text": "ยกเลิก",
+      "color": "#6b7280"
+    }
+  ]
+}

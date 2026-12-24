@@ -1,0 +1,58 @@
+{
+  "id": "ar-steel-shapes",
+  "name": {
+    "en": "Argentine steel shapes (IRAM)",
+    "es": "Perfiles de acero argentinos (IRAM)",
+    "nl": "Argentijnse staalprofielen (IRAM)"
+  },
+  "description": {
+    "en": "Parametric size catalogue of Argentine steel shapes: IPN, IPE, IPB, UPN, angles and tubes.",
+    "nl": "Parametrische maatcatalogus van Argentijnse staalprofielen: IPN, IPE, IPB, UPN, hoeklijnen, kokers en buizen."
+  },
+  "sector": "aec",
+  "types": [
+    "parametric"
+  ],
+  "standard": "IRAM-IAS U 500",
+  "jurisdiction": [
+    "AR"
+  ],
+  "scope": "national",
+  "status": "available",
+  "version": "1.0.0",
+  "license": "repository",
+  "references": [
+    {
+      "title": "Tablas de Perfiles, Reglamento CIRSOC 301-EL / 302-EL, 2005",
+      "url": "https://www.inti.gob.ar/assets/uploads/files/cirsoc/EJEMPLOS%202/EJEMPLOS%202.2/tapa_portada.pdf"
+    },
+    {
+      "title": "Catálogo de productos",
+      "url": "https://www.perfiles.com.ar/wp-content/uploads/2020/09/LP-COMPLETO.pdf"
+    },
+    {
+      "title": "Especificaciones técnicas: perfiles de acero",
+      "url": "https://ferrofermza.com/especificaciones-tecnicas-perfiles-acero/"
+    },
+    {
+      "title": "Perfiles laminados en caliente, 2025",
+      "url": "https://pradecon.com.ar/wp-content/uploads/2025/03/pradecon-perfiles-laminado-en-caliente.pdf"
+    },
+    {
+      "title": "Tubos estructurales: cuadrados, rectangulares, redondos",
+      "url": "https://tubosarg.com.ar/productos/tubos-estructurales/tubos-cuadrados"
+    },
+    {
+      "title": "Design data tables: section properties",
+      "url": "https://orangebook.arcelormittal.com/node/26"
+    },
+    {
+      "title": "AISC Shapes Database v16.0 (August 2023), converted to mm (inch angles)",
+      "url": "https://github.com/cslotboom/limitstates"
+    },
+    {
+      "title": "Tabela de cantoneiras (inch angles)",
+      "url": "https://www.fabricadoprojeto.com.br/tabelas-de-laminados-trefilados-e-itens-comerciais/"
+    }
+  ]
+}

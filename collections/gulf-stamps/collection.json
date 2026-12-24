@@ -1,0 +1,29 @@
+{
+  "id": "gulf-stamps",
+  "name": {
+    "en": "Gulf drawing stamps (Arabic/English)",
+    "nl": "Golfstaten-stempels (Arabisch/Engels)",
+    "ar": "أختام المخططات (عربي/إنجليزي)"
+  },
+  "types": [
+    "stamps"
+  ],
+  "scope": "regional",
+  "sector": "aec",
+  "jurisdiction": [
+    "AE",
+    "BH",
+    "EG",
+    "JO",
+    "KW",
+    "OM",
+    "QA",
+    "SA"
+  ],
+  "license": "repository",
+  "status": "available",
+  "version": "1.0.0",
+  "review": {
+    "status": "unreviewed"
+  }
+}

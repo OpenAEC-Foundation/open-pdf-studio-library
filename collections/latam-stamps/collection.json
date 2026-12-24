@@ -1,0 +1,34 @@
+{
+  "id": "latam-stamps",
+  "name": {
+    "en": "Latin American approval stamps (Spanish)",
+    "nl": "Latijns-Amerikaanse stempels (Spaans)",
+    "es": "Sellos de planos (Latinoamérica)"
+  },
+  "types": [
+    "stamps"
+  ],
+  "scope": "regional",
+  "sector": "aec",
+  "jurisdiction": [
+    "AR",
+    "BO",
+    "CL",
+    "CO",
+    "CR",
+    "DO",
+    "EC",
+    "GT",
+    "PA",
+    "PE",
+    "PY",
+    "UY",
+    "VE"
+  ],
+  "license": "repository",
+  "status": "available",
+  "version": "1.0.0",
+  "review": {
+    "status": "unreviewed"
+  }
+}

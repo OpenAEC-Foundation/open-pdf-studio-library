@@ -16,6 +16,36 @@
   ],
   "scope": "national",
   "status": "available",
-  "version": "1.2.0",
-  "license": "repository"
+  "version": "1.3.0",
+  "license": "repository",
+  "references": [
+    {
+      "title": "Perfis Estruturais Gerdau, Segmento Industrial: Tabela de Bitolas",
+      "url": "https://gsn.gerdau.com/sites/gsn_gerdau/files/downloadable_files/Folder%20Perfis%20Estruturais%20Gerdau%20-%20Segmento%20Industrial.pdf"
+    },
+    {
+      "title": "AISC Shapes Database v16.0 (August 2023), converted to mm",
+      "url": "https://github.com/cslotboom/limitstates"
+    },
+    {
+      "title": "Tablas de Perfiles, Reglamento CIRSOC 301-EL / 302-EL, 2005",
+      "url": "https://www.inti.gob.ar/assets/uploads/files/cirsoc/EJEMPLOS%202/EJEMPLOS%202.2/tapa_portada.pdf"
+    },
+    {
+      "title": "Tabelas de laminados: vigas I, perfis U, cantoneiras",
+      "url": "https://www.fabricadoprojeto.com.br/tabelas-de-laminados-trefilados-e-itens-comerciais/"
+    },
+    {
+      "title": "Tabela Técnica de Produtos 2019",
+      "url": "https://tuper-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/2021/08/Tabela-Tecnica-de-Produtos.pdf"
+    },
+    {
+      "title": "Catálogo Tubos 2021",
+      "url": "https://www.voestalpine.com/meincol/content/download/22910/file/CATALOGO%20TUBOS%202021.pdf"
+    },
+    {
+      "title": "Tubos estruturais sem costura: dimensões e pesos",
+      "url": "https://www.vallourec.com/app/uploads/sites/2/2023/10/Structural-Tubes_brochure.pdf"
+    }
+  ]
 }

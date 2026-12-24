@@ -1,0 +1,22 @@
+{
+  "id": "rs-stamps",
+  "name": {
+    "en": "Serbian drawing stamps",
+    "nl": "Servische stempels",
+    "sr": "Печати на техничкој документацији"
+  },
+  "types": [
+    "stamps"
+  ],
+  "scope": "national",
+  "sector": "aec",
+  "jurisdiction": [
+    "RS"
+  ],
+  "license": "repository",
+  "status": "available",
+  "version": "1.0.0",
+  "review": {
+    "status": "unreviewed"
+  }
+}
