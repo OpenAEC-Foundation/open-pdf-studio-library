@@ -38,7 +38,7 @@ Every preview below is generated straight from the repository content by
 
 ### Steel sections worldwide — real table geometry, fillets, centre lines, elevations
 
-🇺🇸 AISC · 🇪🇺 EN 10365 (shared across Europe) · 🇬🇧 UK · 🇯🇵 JIS · 🇰🇷 KS · 🇨🇳 GB · 🇮🇳 IS 808 · 🇦🇺 AS/NZS · 🇿🇦 SANS · 🇷🇺 GOST · 🇧🇷 W series
+🇺🇸 AISC · 🇪🇺 EN 10365 (shared across Europe) · 🇬🇧 UK · 🇯🇵 JIS · 🇰🇷 KS · 🇨🇳 GB · 🇮🇳 IS 808 · 🇦🇺 AS/NZS · 🇿🇦 SANS · 🇷🇺 GOST · 🇨🇦 CSA · 🇲🇽 IMCA · 🇧🇷 W series · 🇦🇷 IRAM · 🇨🇱 Chile
 
 The fallback drawings are generated from each market's `parametric.json`:
 catalogue dimensions determine the proportions, documented root radii become
@@ -99,7 +99,7 @@ text-free; names remain available through file names and accessible metadata.
 
 🌍 `iso7010-safety` — safety signs (ISO 7010 core set), 59 symbols: escape
 routes & assembly point, fire equipment, prohibition, mandatory action and
-warning signs — shared by 41 country packages:
+warning signs — shared by 85 country packages:
 
 ![ISO 7010 safety signs](docs/media/preview-iso7010-safety.svg)
 
@@ -140,7 +140,7 @@ first four priority markets:
 and an authentic stamp set in the local language exist; the national symbol
 set is `planned` until someone who knows the local drawings reviews it:
 
-🇫🇷 🇮🇹 🇪🇸 🇵🇹 🇧🇪 🇦🇹 🇨🇭 🇸🇪 🇳🇴 🇩🇰 🇫🇮 🇵🇱 🇨🇿 🇸🇰 🇭🇺 🇷🇴 🇧🇬 🇬🇷 🇭🇷 🇸🇮 🇪🇪 🇱🇻 🇱🇹 🇱🇺 🇮🇪 🇲🇹 🇨🇾 🇹🇷 🇮🇱 🇷🇺 🇮🇳 🇨🇳 🇯🇵 🇰🇷 🇦🇺 🇧🇷 🇲🇽 🇿🇦
+🇫🇷 🇮🇹 🇪🇸 🇵🇹 🇧🇪 🇦🇹 🇨🇭 🇸🇪 🇳🇴 🇩🇰 🇫🇮 🇵🇱 🇨🇿 🇸🇰 🇭🇺 🇷🇴 🇧🇬 🇬🇷 🇭🇷 🇸🇮 🇪🇪 🇱🇻 🇱🇹 🇱🇺 🇮🇪 🇲🇹 🇨🇾 🇹🇷 🇮🇱 🇷🇺 🇮🇳 🇨🇳 🇯🇵 🇰🇷 🇦🇺 🇧🇷 🇲🇽 🇿🇦 🇮🇸 🇷🇸 🇺🇦 🇨🇷 🇩🇴 🇬🇹 🇵🇦 🇧🇴 🇨🇴 🇪🇨 🇵🇪 🇵🇾 🇺🇾 🇻🇪 🇦🇪 🇧🇭 🇯🇴 🇰🇼 🇴🇲 🇶🇦 🇸🇦 🇧🇼 🇩🇿 🇪🇬 🇬🇭 🇰🇪 🇲🇦 🇳🇦 🇳🇬 🇹🇳 🇧🇩 🇮🇩 🇰🇿 🇱🇰 🇲🇾 🇵🇭 🇵🇰 🇸🇬 🇹🇭 🇻🇳 🇳🇿
 
 Countries like Austria, Switzerland, Ireland, Luxembourg, Malta and Cyprus
 reuse neighbouring sets where the language and standards genuinely overlap
