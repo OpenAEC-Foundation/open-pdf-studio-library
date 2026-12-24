@@ -17,6 +17,52 @@
   "standard": "KS D 3502",
   "scope": "national",
   "status": "available",
-  "version": "1.2.0",
-  "license": "repository"
+  "version": "1.3.0",
+  "license": "repository",
+  "references": [
+    {
+      "title": "Construction materials handbook, Sept. 2025, sheets 3-28 (H), 3-45 (channels), 3-46/3-47 (angles), 3-61 (JIS G 3444 tubes)",
+      "url": "https://www.nipponsteel.com/product/construction/handbook/pdf/3-28.pdf"
+    },
+    {
+      "title": "Product catalogue June 2025, TIS/KS series (older radii), I, channels, angles",
+      "url": "https://www.syssteel.com/wp-content/uploads/2025/06/SYS-Catalog-Inter-Effective-Jun-2025.pdf"
+    },
+    {
+      "title": "TIS 1227 hot rolled structural steel sections",
+      "url": "https://service.tisi.go.th/fulltext/1227_2558.pdf"
+    },
+    {
+      "title": "Product guide part 2, series KS / JIS 1990; I-beams, angles, channels",
+      "url": "https://www.hyundai-steel.com/common/fileDownload/50119"
+    },
+    {
+      "title": "Unit mass tables, KS sizes (H, I, channel, angle)",
+      "url": "https://steelmax.co.kr/unit-mass/carbon/h-beam/"
+    },
+    {
+      "title": "Product catalogue 2403: equal and unequal angles, channels",
+      "url": "https://www.osaka-seitetu.co.jp/wp/wp-content/themes/osaka-seitetu/pdf/catalog_2403.pdf"
+    },
+    {
+      "title": "Channels and I sections",
+      "url": "https://www.tokyosteel.co.jp/assets/docs/products/building/channel.pdf"
+    },
+    {
+      "title": "Structural tubes, JIS G 3444 and JIS G 3466",
+      "url": "https://www.maruichikokan.co.jp/wp/wp-content/uploads/2025/01/55be6a5ee3cedca41cb119792eb98d92.pdf"
+    },
+    {
+      "title": "Square and rectangular tubes and U-columns",
+      "url": "https://www.ns-kenzai.co.jp/pdf/u-kaku-eco_kikaku.pdf"
+    },
+    {
+      "title": "Steel pipe catalogue 2026, square and rectangular KS D 3568 / JIS G 3466",
+      "url": "https://www.seahsteel.co.kr/UploadFile/26년도"
+    },
+    {
+      "title": "KS D 3566 (STK) / JIS G 3444 (STK) weight and dimension table (trader page)",
+      "url": "https://m.made-in-china.com/product/Ks-D3566-Carbon-Steel-General-Structural-Seamless-Steel-Tubes-2085303445.html"
+    }
+  ]
 }
