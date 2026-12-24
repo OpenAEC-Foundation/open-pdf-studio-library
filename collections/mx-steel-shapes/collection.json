@@ -6,16 +6,38 @@
     "nl": "Mexicaanse staalprofielen"
   },
   "description": {
-    "en": "Hot-rolled and formed steel shapes with the metric designations used on Mexican drawings (IR, IS, CE, LI, LD, OR, OC, PTR).",
-    "es": "Perfiles laminados y formados con la designación métrica usada en planos mexicanos (IR, IS, CE, LI, LD, OR, OC, PTR)."
+    "en": "Parametric size catalogue of steel shapes with the metric designations used on Mexican drawings: IR, IE, CE, HP, TR, LI, LD, OR and OC.",
+    "es": "Catálogo paramétrico de perfiles de acero con la designación métrica usada en planos mexicanos: IR, IE, CE, HP, TR, LI, LD, OR y OC.",
+    "nl": "Parametrische maatcatalogus van staalprofielen met de metrische namen van Mexicaanse tekeningen: IR, IE, CE, HP, TR, LI, LD, OR en OC."
   },
   "types": [
-    "symbols"
+    "parametric"
   ],
   "scope": "national",
   "sector": "aec",
   "license": "repository",
-  "status": "planned",
-  "version": "0.1.0",
-  "standard": "IMCA"
+  "status": "available",
+  "version": "1.0.0",
+  "standard": "IMCA",
+  "jurisdiction": [
+    "MX"
+  ],
+  "references": [
+    {
+      "title": "AISC Shapes Database v16.0 (August 2023), US customary block, converted to mm",
+      "url": "https://github.com/cslotboom/limitstates"
+    },
+    {
+      "title": "Manual de Diseño para la Construcción con Acero, 2013, chapter VII",
+      "url": "https://www.ahmsa.com/assets/files/manuales/MANUAL_AHMSA_2.pdf"
+    },
+    {
+      "title": "Ficha Técnica del Perfil IR; Manual de Perfiles Estructurales (CE)",
+      "url": "https://www.gerdaucorsa.com.mx/sites/mx_gerdau/files/PDF/MANUAL%20DE%20PERFILES_vACTUALIZADAv8digital_0.pdf"
+    },
+    {
+      "title": "Tablas de Perfiles, Reglamento CIRSOC 301-EL / 302-EL, 2005",
+      "url": "https://www.inti.gob.ar/assets/uploads/files/cirsoc/EJEMPLOS%202/EJEMPLOS%202.2/tapa_portada.pdf"
+    }
+  ]
 }

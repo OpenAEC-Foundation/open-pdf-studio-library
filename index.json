@@ -1646,6 +1646,7 @@
                 "iso7010-safety",
                 "latam-stamps",
                 "ar-stamps",
+                "ar-steel-shapes",
                 "en-steel-profiles",
                 "aisc-steel-shapes",
                 "common-material-hatches",
@@ -1759,6 +1760,7 @@
               "collections": [
                 "iso7010-safety",
                 "latam-stamps",
+                "cl-steel-shapes",
                 "en-steel-profiles",
                 "aisc-steel-shapes",
                 "common-material-hatches",
@@ -1836,6 +1838,7 @@
                 "nfpa170-fire",
                 "iso7010-safety",
                 "latam-stamps",
+                "en-steel-profiles",
                 "aisc-steel-shapes",
                 "common-material-hatches",
                 "common-north-arrows",
@@ -3479,6 +3482,70 @@
         "stamps.json": "sha256-a116621bb0f99893e2553c259acff71a9893a1be4b6e1ef655505be839ece48b"
       }
     },
+    "ar-steel-shapes": {
+      "name": {
+        "en": "Argentine steel shapes (IRAM)",
+        "es": "Perfiles de acero argentinos (IRAM)",
+        "nl": "Argentijnse staalprofielen (IRAM)"
+      },
+      "sector": "aec",
+      "types": [
+        "parametric"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/ar-steel-shapes/",
+      "description": {
+        "en": "Parametric size catalogue of Argentine steel shapes: IPN, IPE, IPB, UPN, angles and tubes.",
+        "nl": "Parametrische maatcatalogus van Argentijnse staalprofielen: IPN, IPE, IPB, UPN, hoeklijnen, kokers en buizen."
+      },
+      "standard": "IRAM-IAS U 500",
+      "jurisdiction": [
+        "AR"
+      ],
+      "references": [
+        {
+          "title": "Tablas de Perfiles, Reglamento CIRSOC 301-EL / 302-EL, 2005",
+          "url": "https://www.inti.gob.ar/assets/uploads/files/cirsoc/EJEMPLOS%202/EJEMPLOS%202.2/tapa_portada.pdf"
+        },
+        {
+          "title": "Catálogo de productos",
+          "url": "https://www.perfiles.com.ar/wp-content/uploads/2020/09/LP-COMPLETO.pdf"
+        },
+        {
+          "title": "Especificaciones técnicas: perfiles de acero",
+          "url": "https://ferrofermza.com/especificaciones-tecnicas-perfiles-acero/"
+        },
+        {
+          "title": "Perfiles laminados en caliente, 2025",
+          "url": "https://pradecon.com.ar/wp-content/uploads/2025/03/pradecon-perfiles-laminado-en-caliente.pdf"
+        },
+        {
+          "title": "Tubos estructurales: cuadrados, rectangulares, redondos",
+          "url": "https://tubosarg.com.ar/productos/tubos-estructurales/tubos-cuadrados"
+        },
+        {
+          "title": "Design data tables: section properties",
+          "url": "https://orangebook.arcelormittal.com/node/26"
+        },
+        {
+          "title": "AISC Shapes Database v16.0 (August 2023), converted to mm (inch angles)",
+          "url": "https://github.com/cslotboom/limitstates"
+        },
+        {
+          "title": "Tabela de cantoneiras (inch angles)",
+          "url": "https://www.fabricadoprojeto.com.br/tabelas-de-laminados-trefilados-e-itens-comerciais/"
+        }
+      ],
+      "files": [
+        "parametric.json"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-039e0995966c182416401811e4febe8b1fdb6b185e422905c804447d7f8a2691"
+      }
+    },
     "at-fire-symbols": {
       "name": {
         "en": "Austrian fire safety plan symbols (TRVB conventions)",
@@ -3781,13 +3848,43 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "license": "repository",
       "path": "collections/br-steel-shapes/",
       "description": {
         "en": "Cross-section and elevation symbols drawn from real section tables (fillets, centre lines). Includes a parametric size catalog (parametric.json) with real section tables; apps render sections from the table at true size.",
         "nl": "Doorsnede- en aanzichtsymbolen op echte tabelmaten (fillets, hartlijnen). Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
       },
+      "references": [
+        {
+          "title": "Perfis Estruturais Gerdau, Segmento Industrial: Tabela de Bitolas",
+          "url": "https://gsn.gerdau.com/sites/gsn_gerdau/files/downloadable_files/Folder%20Perfis%20Estruturais%20Gerdau%20-%20Segmento%20Industrial.pdf"
+        },
+        {
+          "title": "AISC Shapes Database v16.0 (August 2023), converted to mm",
+          "url": "https://github.com/cslotboom/limitstates"
+        },
+        {
+          "title": "Tablas de Perfiles, Reglamento CIRSOC 301-EL / 302-EL, 2005",
+          "url": "https://www.inti.gob.ar/assets/uploads/files/cirsoc/EJEMPLOS%202/EJEMPLOS%202.2/tapa_portada.pdf"
+        },
+        {
+          "title": "Tabelas de laminados: vigas I, perfis U, cantoneiras",
+          "url": "https://www.fabricadoprojeto.com.br/tabelas-de-laminados-trefilados-e-itens-comerciais/"
+        },
+        {
+          "title": "Tabela Técnica de Produtos 2019",
+          "url": "https://tuper-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/2021/08/Tabela-Tecnica-de-Produtos.pdf"
+        },
+        {
+          "title": "Catálogo Tubos 2021",
+          "url": "https://www.voestalpine.com/meincol/content/download/22910/file/CATALOGO%20TUBOS%202021.pdf"
+        },
+        {
+          "title": "Tubos estruturais sem costura: dimensões e pesos",
+          "url": "https://www.vallourec.com/app/uploads/sites/2/2023/10/Structural-Tubes_brochure.pdf"
+        }
+      ],
       "symbolCount": 14,
       "files": [
         "parametric.json",
@@ -3807,7 +3904,7 @@
         "symbols/w-column.svg"
       ],
       "integrity": {
-        "parametric.json": "sha256-cc3f5558611edbed25e022c201217619511245e7187bb35e1c11b696b55218fa",
+        "parametric.json": "sha256-17ee5dd2b62bfba2a12a4a84b9ae4fc25caa075b19955b8c47c4f232d31218b6",
         "symbols/angle-elevation.svg": "sha256-55a5ebec3daae7d0bc384318dc1d57fff1b0a1d2e163ad552d19594d8dc2e01d",
         "symbols/channel-elevation.svg": "sha256-9827797fb6afdfe13ede78dd94629ba01352dd3f53666c1eb088fd3d1d85ac7e",
         "symbols/chs.svg": "sha256-6c960c5daf4920de20b26d42867c727218b5401d5b29d0ec0f14aeaf8d1b1374",
@@ -3820,7 +3917,7 @@
         "symbols/shs.svg": "sha256-de58e80af64ab5a02554b8f65ec4062219f30eb6f4efcefb6fb68a3fcffdbe93",
         "symbols/tee-elevation.svg": "sha256-146c820e06619c25d5cbeb1d51f524e3a986104ba8c869cd900e267c9a3b6ad9",
         "symbols/u-channel.svg": "sha256-e7a0803404671c47e7cc2beb9e79366d7903a14e9e03ad74407c954c4c91453f",
-        "symbols/w-beam.svg": "sha256-b19e0e8b22be7c1df277b5c9d75b2c603ea2faed841e7654eba44f44a039c840",
+        "symbols/w-beam.svg": "sha256-3ddbb0454786f1ae495a62363c54b60e452cdb9e2013f2c04aa775ba45a1dabc",
         "symbols/w-column.svg": "sha256-cafb8b28f8ff7b540c84bb6fe6624de1864d9089dea3ece26758730484c651c7"
       }
     },
@@ -3950,6 +4047,78 @@
       "version": "0.1.0",
       "license": "repository",
       "path": "collections/ch-fire-symbols/"
+    },
+    "cl-steel-shapes": {
+      "name": {
+        "en": "Chilean steel shapes",
+        "es": "Perfiles de acero chilenos",
+        "nl": "Chileense staalprofielen"
+      },
+      "sector": "aec",
+      "types": [
+        "parametric"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/cl-steel-shapes/",
+      "description": {
+        "en": "Parametric size catalogue of the rolled and tubular steel shapes sold in Chile.",
+        "nl": "Parametrische maatcatalogus van de in Chili verkrijgbare gewalste profielen, kokers en buizen."
+      },
+      "standard": "NCh 203 / ASTM A6 / EN 10365",
+      "jurisdiction": [
+        "CL"
+      ],
+      "references": [
+        {
+          "title": "Catálogo general, August 2025; web tables of angles and hollow sections",
+          "url": "https://copromet.cl/wp-content/uploads/2025/08/CATALOGO-ORIGINAL-EDICION-AGOSTO-2025.pdf"
+        },
+        {
+          "title": "Ficha técnica Perfiles Ángulo, 2024",
+          "url": "https://www.aza.cl/2024/wp-content/uploads/2024/06/FT-Perfiles-Angulo.pdf"
+        },
+        {
+          "title": "Tubulares, June 2026 and catalogue 2020",
+          "url": "https://cintac.cl/wp-content/uploads/2026/08/Cintac/tubulares"
+        },
+        {
+          "title": "Tablas de Perfiles, Reglamento CIRSOC 301-EL / 302-EL, 2005",
+          "url": "https://www.inti.gob.ar/assets/uploads/files/cirsoc/EJEMPLOS%202/EJEMPLOS%202.2/tapa_portada.pdf"
+        },
+        {
+          "title": "AISC Shapes Database v16.0 (August 2023), converted to mm",
+          "url": "https://github.com/cslotboom/limitstates"
+        },
+        {
+          "title": "Design data tables: section properties",
+          "url": "https://orangebook.arcelormittal.com/node/26"
+        },
+        {
+          "title": "Digital steel tables (IPN)",
+          "url": "https://bauforumstahl.de/stahlbau/technische-vorgaben/digitale-stahlbautabellen/stahlprofile"
+        },
+        {
+          "title": "Steel section library: angles",
+          "url": "https://calcolostrutturalemdp.pages.dev/en/tools/steel-section-library"
+        },
+        {
+          "title": "Tabela Técnica de Produtos 2019",
+          "url": "https://tuper-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/2021/08/Tabela-Tecnica-de-Produtos.pdf"
+        },
+        {
+          "title": "Steel section library and size tables: hollow sections",
+          "url": "https://calcolostrutturalemdp.pages.dev/en/tools/steel-section-library"
+        }
+      ],
+      "files": [
+        "parametric.json"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-4f7996faa52d32ae9e964aefed947a9247b0c99d149d8c833ff49ad9bbb48200"
+      }
     },
     "cn-fire-symbols": {
       "name": {
@@ -6087,18 +6256,46 @@
       },
       "sector": "aec",
       "types": [
-        "symbols"
+        "parametric"
       ],
       "scope": "national",
-      "status": "planned",
-      "version": "0.1.0",
+      "status": "available",
+      "version": "1.0.0",
       "license": "repository",
       "path": "collections/mx-steel-shapes/",
       "description": {
-        "en": "Hot-rolled and formed steel shapes with the metric designations used on Mexican drawings (IR, IS, CE, LI, LD, OR, OC, PTR).",
-        "es": "Perfiles laminados y formados con la designación métrica usada en planos mexicanos (IR, IS, CE, LI, LD, OR, OC, PTR)."
+        "en": "Parametric size catalogue of steel shapes with the metric designations used on Mexican drawings: IR, IE, CE, HP, TR, LI, LD, OR and OC.",
+        "es": "Catálogo paramétrico de perfiles de acero con la designación métrica usada en planos mexicanos: IR, IE, CE, HP, TR, LI, LD, OR y OC.",
+        "nl": "Parametrische maatcatalogus van staalprofielen met de metrische namen van Mexicaanse tekeningen: IR, IE, CE, HP, TR, LI, LD, OR en OC."
       },
-      "standard": "IMCA"
+      "standard": "IMCA",
+      "jurisdiction": [
+        "MX"
+      ],
+      "references": [
+        {
+          "title": "AISC Shapes Database v16.0 (August 2023), US customary block, converted to mm",
+          "url": "https://github.com/cslotboom/limitstates"
+        },
+        {
+          "title": "Manual de Diseño para la Construcción con Acero, 2013, chapter VII",
+          "url": "https://www.ahmsa.com/assets/files/manuales/MANUAL_AHMSA_2.pdf"
+        },
+        {
+          "title": "Ficha Técnica del Perfil IR; Manual de Perfiles Estructurales (CE)",
+          "url": "https://www.gerdaucorsa.com.mx/sites/mx_gerdau/files/PDF/MANUAL%20DE%20PERFILES_vACTUALIZADAv8digital_0.pdf"
+        },
+        {
+          "title": "Tablas de Perfiles, Reglamento CIRSOC 301-EL / 302-EL, 2005",
+          "url": "https://www.inti.gob.ar/assets/uploads/files/cirsoc/EJEMPLOS%202/EJEMPLOS%202.2/tapa_portada.pdf"
+        }
+      ],
+      "files": [
+        "parametric.json"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-16800a4f3468c55867dad99d616fa88a23996771ea1584d41a5e1f2eca1c4bf8"
+      }
     },
     "my-stamps": {
       "name": {
