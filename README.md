@@ -140,7 +140,14 @@ first four priority markets:
 and an authentic stamp set in the local language exist; the national symbol
 set is `planned` until someone who knows the local drawings reviews it:
 
-🇫🇷 🇮🇹 🇪🇸 🇵🇹 🇧🇪 🇦🇹 🇨🇭 🇸🇪 🇳🇴 🇩🇰 🇫🇮 🇵🇱 🇨🇿 🇸🇰 🇭🇺 🇷🇴 🇧🇬 🇬🇷 🇭🇷 🇸🇮 🇪🇪 🇱🇻 🇱🇹 🇱🇺 🇮🇪 🇲🇹 🇨🇾 🇹🇷 🇮🇱 🇷🇺 🇮🇳 🇨🇳 🇯🇵 🇰🇷 🇦🇺 🇧🇷 🇲🇽 🇿🇦 🇮🇸 🇷🇸 🇺🇦 🇨🇷 🇩🇴 🇬🇹 🇵🇦 🇧🇴 🇨🇴 🇪🇨 🇵🇪 🇵🇾 🇺🇾 🇻🇪 🇦🇪 🇧🇭 🇯🇴 🇰🇼 🇴🇲 🇶🇦 🇸🇦 🇧🇼 🇩🇿 🇪🇬 🇬🇭 🇰🇪 🇲🇦 🇳🇦 🇳🇬 🇹🇳 🇧🇩 🇮🇩 🇰🇿 🇱🇰 🇲🇾 🇵🇭 🇵🇰 🇸🇬 🇹🇭 🇻🇳 🇳🇿
+🇫🇷 🇮🇹 🇪🇸 🇵🇹 🇧🇪 🇦🇹 🇨🇭 🇸🇪 🇳🇴 🇩🇰 🇫🇮 🇵🇱 🇨🇿 🇸🇰 🇭🇺 🇷🇴 🇧🇬 🇬🇷 🇭🇷 🇸🇮 🇪🇪 🇱🇻 🇱🇹 🇱🇺 🇮🇪 🇲🇹 🇨🇾 🇹🇷 🇮🇱 🇷🇺 🇮🇳 🇨🇳 🇯🇵 🇰🇷 🇦🇺 🇧🇷 🇲🇽 🇿🇦
+
+**First version, needs local review** — steel tables, shared symbols and a
+stamp set are available. Much of the stamp wording and, for many of these
+countries, the choice of steel series has no national source yet. Corrections
+from people who draw there are very welcome:
+
+🇨🇦 🇨🇷 🇩🇴 🇬🇹 🇵🇦 🇦🇷 🇧🇴 🇨🇱 🇨🇴 🇪🇨 🇵🇪 🇵🇾 🇺🇾 🇻🇪 🇮🇸 🇷🇸 🇺🇦 🇦🇪 🇧🇭 🇯🇴 🇰🇼 🇴🇲 🇶🇦 🇸🇦 🇧🇼 🇩🇿 🇪🇬 🇬🇭 🇰🇪 🇲🇦 🇳🇦 🇳🇬 🇹🇳 🇧🇩 🇮🇩 🇰🇿 🇱🇰 🇲🇾 🇵🇭 🇵🇰 🇸🇬 🇹🇭 🇻🇳 🇳🇿
 
 Countries like Austria, Switzerland, Ireland, Luxembourg, Malta and Cyprus
 reuse neighbouring sets where the language and standards genuinely overlap
