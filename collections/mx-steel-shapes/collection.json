@@ -1,0 +1,21 @@
+{
+  "id": "mx-steel-shapes",
+  "name": {
+    "en": "Mexican steel shapes (metric designations)",
+    "es": "Perfiles de acero (designación métrica mexicana)",
+    "nl": "Mexicaanse staalprofielen"
+  },
+  "description": {
+    "en": "Hot-rolled and formed steel shapes with the metric designations used on Mexican drawings (IR, IS, CE, LI, LD, OR, OC, PTR).",
+    "es": "Perfiles laminados y formados con la designación métrica usada en planos mexicanos (IR, IS, CE, LI, LD, OR, OC, PTR)."
+  },
+  "types": [
+    "symbols"
+  ],
+  "scope": "national",
+  "sector": "aec",
+  "license": "repository",
+  "status": "planned",
+  "version": "0.1.0",
+  "standard": "IMCA"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "mx-electrical",
+  "name": {
+    "en": "Mexican electrical plan symbols",
+    "es": "Símbolos para planos de instalación eléctrica (México)",
+    "nl": "Mexicaanse elektrasymbolen"
+  },
+  "description": {
+    "en": "Electrical floor-plan conventions on Mexican drawings: receptacles, switches, load centres, lighting outlets and circuit home runs.",
+    "es": "Convenciones de planos eléctricos en México: contactos, apagadores, centros de carga, salidas de alumbrado y llegadas de circuito."
+  },
+  "types": [
+    "symbols"
+  ],
+  "scope": "national",
+  "sector": "electrical",
+  "license": "repository",
+  "status": "planned",
+  "version": "0.1.0"
+}

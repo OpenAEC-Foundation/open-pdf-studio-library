@@ -1508,6 +1508,47 @@
           }
         },
         {
+          "id": "mx",
+          "name": {
+            "en": "Mexico",
+            "es": "México",
+            "nl": "Mexico"
+          },
+          "flag": "🇲🇽",
+          "wave": 4,
+          "sectors": {
+            "aec": {
+              "collections": [
+                "mx-fire-symbols",
+                "iso7010-safety",
+                "mx-stamps",
+                "mx-steel-shapes",
+                "aisc-steel-shapes",
+                "common-material-hatches",
+                "common-north-arrows",
+                "iec60617-electrical",
+                "mx-electrical"
+              ]
+            },
+            "electrical": {
+              "collections": [
+                "mx-electrical",
+                "iec60617-electrical"
+              ]
+            },
+            "process": {
+              "collections": [
+                "iso10628-pid"
+              ]
+            },
+            "mep": {
+              "collections": [
+                "common-hvac-symbols"
+              ]
+            }
+          }
+        },
+        {
           "id": "pa",
           "name": {
             "en": "Panama",
@@ -5970,6 +6011,94 @@
       "integrity": {
         "stamps.json": "sha256-f9f4d9b87e8435f031a55b92fdcf493b6570311774441b898bf6c2dd95865968"
       }
+    },
+    "mx-electrical": {
+      "name": {
+        "en": "Mexican electrical plan symbols",
+        "es": "Símbolos para planos de instalación eléctrica (México)",
+        "nl": "Mexicaanse elektrasymbolen"
+      },
+      "sector": "electrical",
+      "types": [
+        "symbols"
+      ],
+      "scope": "national",
+      "status": "planned",
+      "version": "0.1.0",
+      "license": "repository",
+      "path": "collections/mx-electrical/",
+      "description": {
+        "en": "Electrical floor-plan conventions on Mexican drawings: receptacles, switches, load centres, lighting outlets and circuit home runs.",
+        "es": "Convenciones de planos eléctricos en México: contactos, apagadores, centros de carga, salidas de alumbrado y llegadas de circuito."
+      }
+    },
+    "mx-fire-symbols": {
+      "name": {
+        "en": "Mexican fire safety and civil protection plan symbols",
+        "es": "Símbolos de protección civil y contra incendio para planos",
+        "nl": "Mexicaanse brandveiligheids- en civiele-beschermingssymbolen"
+      },
+      "sector": "aec",
+      "types": [
+        "symbols"
+      ],
+      "scope": "national",
+      "status": "planned",
+      "version": "0.1.0",
+      "license": "repository",
+      "path": "collections/mx-fire-symbols/",
+      "description": {
+        "en": "Fire protection and civil protection symbols as drawn on Mexican evacuation and fire safety plans.",
+        "es": "Símbolos de protección contra incendio y protección civil como se dibujan en planos de evacuación y seguridad en México."
+      },
+      "standard": "NOM-003-SEGOB-2011"
+    },
+    "mx-stamps": {
+      "name": {
+        "en": "Mexican approval stamps",
+        "es": "Sellos de revisión y aprobación (México)",
+        "nl": "Mexicaanse stempels"
+      },
+      "sector": "aec",
+      "types": [
+        "stamps"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/mx-stamps/",
+      "description": {
+        "en": "Review, approval and issue-status stamps as used on drawings in Mexico, in Mexican Spanish.",
+        "es": "Sellos de revisión, aprobación y estado de emisión que se usan en planos en México."
+      },
+      "files": [
+        "stamps.json"
+      ],
+      "integrity": {
+        "stamps.json": "sha256-896c99fcffe37c24b73d5ed41c92fa292298235f8e25f8e8bfab72ac994207a7"
+      }
+    },
+    "mx-steel-shapes": {
+      "name": {
+        "en": "Mexican steel shapes (metric designations)",
+        "es": "Perfiles de acero (designación métrica mexicana)",
+        "nl": "Mexicaanse staalprofielen"
+      },
+      "sector": "aec",
+      "types": [
+        "symbols"
+      ],
+      "scope": "national",
+      "status": "planned",
+      "version": "0.1.0",
+      "license": "repository",
+      "path": "collections/mx-steel-shapes/",
+      "description": {
+        "en": "Hot-rolled and formed steel shapes with the metric designations used on Mexican drawings (IR, IS, CE, LI, LD, OR, OC, PTR).",
+        "es": "Perfiles laminados y formados con la designación métrica usada en planos mexicanos (IR, IS, CE, LI, LD, OR, OC, PTR)."
+      },
+      "standard": "IMCA"
     },
     "my-stamps": {
       "name": {

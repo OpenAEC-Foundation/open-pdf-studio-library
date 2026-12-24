@@ -99,7 +99,7 @@ text-free; names remain available through file names and accessible metadata.
 
 🌍 `iso7010-safety` — safety signs (ISO 7010 core set), 59 symbols: escape
 routes & assembly point, fire equipment, prohibition, mandatory action and
-warning signs — shared by 40 country packages:
+warning signs — shared by 41 country packages:
 
 ![ISO 7010 safety signs](docs/media/preview-iso7010-safety.svg)
 
@@ -123,7 +123,7 @@ Full format documentation: [docs/data-format.md](docs/data-format.md).
 
 ## Current coverage
 
-**41 countries** across every inhabited region, including **all EU countries
+**86 countries** across every inhabited region, including **all EU countries
 plus selected non-EU markets**.
 
 **Production-ready core collections** — available baseline content for the
@@ -140,7 +140,7 @@ first four priority markets:
 and an authentic stamp set in the local language exist; the national symbol
 set is `planned` until someone who knows the local drawings reviews it:
 
-🇫🇷 🇮🇹 🇪🇸 🇵🇹 🇧🇪 🇦🇹 🇨🇭 🇸🇪 🇳🇴 🇩🇰 🇫🇮 🇵🇱 🇨🇿 🇸🇰 🇭🇺 🇷🇴 🇧🇬 🇬🇷 🇭🇷 🇸🇮 🇪🇪 🇱🇻 🇱🇹 🇱🇺 🇮🇪 🇲🇹 🇨🇾 🇹🇷 🇮🇱 🇷🇺 🇮🇳 🇨🇳 🇯🇵 🇰🇷 🇦🇺 🇧🇷 🇿🇦
+🇫🇷 🇮🇹 🇪🇸 🇵🇹 🇧🇪 🇦🇹 🇨🇭 🇸🇪 🇳🇴 🇩🇰 🇫🇮 🇵🇱 🇨🇿 🇸🇰 🇭🇺 🇷🇴 🇧🇬 🇬🇷 🇭🇷 🇸🇮 🇪🇪 🇱🇻 🇱🇹 🇱🇺 🇮🇪 🇲🇹 🇨🇾 🇹🇷 🇮🇱 🇷🇺 🇮🇳 🇨🇳 🇯🇵 🇰🇷 🇦🇺 🇧🇷 🇲🇽 🇿🇦
 
 Countries like Austria, Switzerland, Ireland, Luxembourg, Malta and Cyprus
 reuse neighbouring sets where the language and standards genuinely overlap

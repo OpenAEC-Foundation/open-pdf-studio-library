@@ -1,0 +1,20 @@
+{
+  "id": "mx-stamps",
+  "name": {
+    "en": "Mexican approval stamps",
+    "es": "Sellos de revisión y aprobación (México)",
+    "nl": "Mexicaanse stempels"
+  },
+  "description": {
+    "en": "Review, approval and issue-status stamps as used on drawings in Mexico, in Mexican Spanish.",
+    "es": "Sellos de revisión, aprobación y estado de emisión que se usan en planos en México."
+  },
+  "types": [
+    "stamps"
+  ],
+  "scope": "national",
+  "sector": "aec",
+  "license": "repository",
+  "status": "available",
+  "version": "1.0.0"
+}
