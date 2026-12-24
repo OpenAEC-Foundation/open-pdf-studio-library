@@ -1,0 +1,54 @@
+{
+  "stamps": [
+    {
+      "id": "tham-dinh",
+      "text": "THẨM ĐỊNH",
+      "color": "#22c55e"
+    },
+    {
+      "id": "tham-tra",
+      "text": "THẨM TRA",
+      "color": "#22c55e"
+    },
+    {
+      "id": "phe-duyet",
+      "text": "PHÊ DUYỆT",
+      "color": "#22c55e"
+    },
+    {
+      "id": "ban-ve-hoan-cong",
+      "text": "BẢN VẼ HOÀN CÔNG",
+      "color": "#6b7280"
+    },
+    {
+      "id": "ban-ve-thi-cong",
+      "text": "BẢN VẼ THI CÔNG",
+      "color": "#22c55e"
+    },
+    {
+      "id": "phe-duyet-co-ghi-chu",
+      "text": "PHÊ DUYỆT CÓ GHI CHÚ",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "khong-phe-duyet",
+      "text": "KHÔNG PHÊ DUYỆT",
+      "color": "#ef4444"
+    },
+    {
+      "id": "trinh-duyet",
+      "text": "TRÌNH DUYỆT",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "de-tham-khao",
+      "text": "ĐỂ THAM KHẢO",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "huy-bo",
+      "text": "HỦY BỎ",
+      "color": "#6b7280"
+    }
+  ]
+}

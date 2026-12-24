@@ -1,0 +1,22 @@
+{
+  "id": "id-stamps",
+  "name": {
+    "en": "Indonesian drawing stamps",
+    "nl": "Indonesische stempels",
+    "id": "Stempel gambar Indonesia"
+  },
+  "types": [
+    "stamps"
+  ],
+  "scope": "national",
+  "sector": "aec",
+  "jurisdiction": [
+    "ID"
+  ],
+  "license": "repository",
+  "status": "available",
+  "version": "1.0.0",
+  "review": {
+    "status": "unreviewed"
+  }
+}

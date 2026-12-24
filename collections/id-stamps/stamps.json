@@ -1,0 +1,59 @@
+{
+  "stamps": [
+    {
+      "id": "disetujui",
+      "text": "DISETUJUI",
+      "color": "#22c55e"
+    },
+    {
+      "id": "disetujui-dengan-catatan",
+      "text": "DISETUJUI DENGAN CATATAN",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "tidak-disetujui",
+      "text": "TIDAK DISETUJUI",
+      "color": "#ef4444"
+    },
+    {
+      "id": "ditolak-dan-dikembalikan",
+      "text": "DITOLAK DAN DIKEMBALIKAN",
+      "color": "#ef4444"
+    },
+    {
+      "id": "diperiksa",
+      "text": "DIPERIKSA",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "untuk-persetujuan",
+      "text": "UNTUK PERSETUJUAN",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "untuk-konstruksi",
+      "text": "UNTUK KONSTRUKSI",
+      "color": "#22c55e"
+    },
+    {
+      "id": "untuk-informasi",
+      "text": "UNTUK INFORMASI",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "gambar-tender",
+      "text": "GAMBAR TENDER",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "as-built-drawing",
+      "text": "AS BUILT DRAWING",
+      "color": "#6b7280"
+    },
+    {
+      "id": "batal",
+      "text": "BATAL",
+      "color": "#6b7280"
+    }
+  ]
+}

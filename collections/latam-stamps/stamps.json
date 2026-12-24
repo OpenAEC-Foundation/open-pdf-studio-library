@@ -1,0 +1,69 @@
+{
+  "stamps": [
+    {
+      "id": "aprobado",
+      "text": "APROBADO",
+      "color": "#22c55e"
+    },
+    {
+      "id": "aprobado-con-observaciones",
+      "text": "APROBADO CON OBSERVACIONES",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "visado",
+      "text": "VISADO",
+      "color": "#22c55e"
+    },
+    {
+      "id": "revisado",
+      "text": "REVISADO",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "rechazado",
+      "text": "RECHAZADO",
+      "color": "#ef4444"
+    },
+    {
+      "id": "para-aprobacion",
+      "text": "PARA APROBACIÓN",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "para-licitacion",
+      "text": "PARA LICITACIÓN",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "para-construccion",
+      "text": "PARA CONSTRUCCIÓN",
+      "color": "#22c55e"
+    },
+    {
+      "id": "no-valido-para-construccion",
+      "text": "NO VÁLIDO PARA CONSTRUCCIÓN",
+      "color": "#ef4444"
+    },
+    {
+      "id": "para-informacion",
+      "text": "PARA INFORMACIÓN",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "preliminar",
+      "text": "PRELIMINAR",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "as-built",
+      "text": "AS BUILT",
+      "color": "#6b7280"
+    },
+    {
+      "id": "anulado",
+      "text": "ANULADO",
+      "color": "#6b7280"
+    }
+  ]
+}

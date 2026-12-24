@@ -1,0 +1,22 @@
+{
+  "id": "vn-stamps",
+  "name": {
+    "en": "Vietnamese drawing stamps",
+    "nl": "Vietnamese stempels",
+    "vi": "Dấu bản vẽ Việt Nam"
+  },
+  "types": [
+    "stamps"
+  ],
+  "scope": "national",
+  "sector": "aec",
+  "jurisdiction": [
+    "VN"
+  ],
+  "license": "repository",
+  "status": "available",
+  "version": "1.0.0",
+  "review": {
+    "status": "unreviewed"
+  }
+}

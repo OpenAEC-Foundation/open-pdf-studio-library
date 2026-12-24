@@ -1,0 +1,38 @@
+{
+  "id": "bw",
+  "name": {
+    "en": "Botswana",
+    "tn": "Botswana",
+    "nl": "Botswana"
+  },
+  "flag": "🇧🇼",
+  "region": "africa",
+  "wave": 4,
+  "sectors": {
+    "aec": {
+      "collections": [
+        "iso7010-safety",
+        "za-stamps",
+        "za-steel-sections",
+        "common-material-hatches",
+        "common-north-arrows",
+        "iec60617-electrical"
+      ]
+    },
+    "electrical": {
+      "collections": [
+        "iec60617-electrical"
+      ]
+    },
+    "process": {
+      "collections": [
+        "iso10628-pid"
+      ]
+    },
+    "mep": {
+      "collections": [
+        "common-hvac-symbols"
+      ]
+    }
+  }
+}

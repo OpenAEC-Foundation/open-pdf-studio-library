@@ -1,0 +1,22 @@
+{
+  "id": "ar-stamps",
+  "name": {
+    "en": "Argentine approval stamps",
+    "nl": "Argentijnse stempels",
+    "es": "Sellos de planos (Argentina)"
+  },
+  "types": [
+    "stamps"
+  ],
+  "scope": "national",
+  "sector": "aec",
+  "jurisdiction": [
+    "AR"
+  ],
+  "license": "repository",
+  "status": "available",
+  "version": "1.0.0",
+  "review": {
+    "status": "unreviewed"
+  }
+}

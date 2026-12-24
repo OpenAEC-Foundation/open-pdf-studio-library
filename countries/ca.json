@@ -1,0 +1,40 @@
+{
+  "id": "ca",
+  "name": {
+    "en": "Canada",
+    "fr": "Canada",
+    "nl": "Canada"
+  },
+  "flag": "🇨🇦",
+  "region": "north-america",
+  "wave": 4,
+  "sectors": {
+    "aec": {
+      "collections": [
+        "nfpa170-fire",
+        "iso7010-safety",
+        "ca-stamps",
+        "ca-steel-shapes",
+        "common-material-hatches",
+        "common-north-arrows",
+        "iec60617-electrical"
+      ]
+    },
+    "electrical": {
+      "collections": [
+        "us-electrical",
+        "iec60617-electrical"
+      ]
+    },
+    "process": {
+      "collections": [
+        "iso10628-pid"
+      ]
+    },
+    "mep": {
+      "collections": [
+        "common-hvac-symbols"
+      ]
+    }
+  }
+}

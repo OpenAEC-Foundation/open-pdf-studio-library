@@ -1,0 +1,22 @@
+{
+  "id": "th-stamps",
+  "name": {
+    "en": "Thai drawing stamps",
+    "nl": "Thaise stempels",
+    "th": "ตราประทับแบบก่อสร้าง"
+  },
+  "types": [
+    "stamps"
+  ],
+  "scope": "national",
+  "sector": "aec",
+  "jurisdiction": [
+    "TH"
+  ],
+  "license": "repository",
+  "status": "available",
+  "version": "1.0.0",
+  "review": {
+    "status": "unreviewed"
+  }
+}

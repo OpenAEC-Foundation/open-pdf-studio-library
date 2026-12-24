@@ -1,0 +1,25 @@
+{
+  "id": "maghreb-stamps",
+  "name": {
+    "en": "North African drawing stamps (French/Arabic)",
+    "nl": "Noord-Afrikaanse stempels (Frans/Arabisch)",
+    "fr": "Tampons de plans (Maghreb)",
+    "ar": "أختام المخططات (المغرب العربي)"
+  },
+  "types": [
+    "stamps"
+  ],
+  "scope": "regional",
+  "sector": "aec",
+  "jurisdiction": [
+    "DZ",
+    "MA",
+    "TN"
+  ],
+  "license": "repository",
+  "status": "available",
+  "version": "1.0.0",
+  "review": {
+    "status": "unreviewed"
+  }
+}

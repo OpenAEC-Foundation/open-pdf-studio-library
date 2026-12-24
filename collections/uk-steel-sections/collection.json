@@ -16,5 +16,59 @@
   "scope": "national",
   "status": "available",
   "version": "1.5.0",
-  "license": "repository"
+  "license": "repository",
+  "references": [
+    {
+      "title": "Design data tables: section properties",
+      "url": "https://orangebook.arcelormittal.com/node/6,"
+    },
+    {
+      "title": "Digital steel tables: steel sections",
+      "url": "https://bauforumstahl.de/stahlbau/technische-vorgaben/digitale-stahlbautabellen/stahlprofile"
+    },
+    {
+      "title": "Stock list, December 2025: tubes and unequal angles",
+      "url": "https://www.bieber-marburg.de/wp-content/uploads/2025/12/lagervorratsliste.pdf"
+    },
+    {
+      "title": "Structural sections in accordance with European specifications (course copy)",
+      "url": "https://eclass.hmu.gr/modules/document/file.php/TD153/"
+    },
+    {
+      "title": "Tables of IPE, CHS, SHS and RHS profiles",
+      "url": "https://eurocodeapplied.com/design/en1993/ipe-hea-heb-hem-design-properties"
+    },
+    {
+      "title": "Open data set of steel profiles (csv)",
+      "url": "https://github.com/FreeCAD/FreeCAD/blob/main/src/Mod/BIM/Presets/profiles.csv"
+    },
+    {
+      "title": "UK sections datasheets, 20 July 2026",
+      "url": "https://www.britishsteel.co.uk/wp-content/uploads/2026/07/UK-sections-datasheets-20.07.26.pdf"
+    },
+    {
+      "title": "Universal beams, universal columns, equal and unequal angles",
+      "url": "https://murraysteelproducts.com/offers/structural/universal-beams"
+    },
+    {
+      "title": "Steel section library (angles EN 10056, hollow sections EN 10210 and EN 10219)",
+      "url": "https://calcolostrutturalemdp.pages.dev/en/tools/steel-section-library"
+    },
+    {
+      "title": "Profile lists: sizes only, no mass",
+      "url": "https://www.staticstools.eu/de/profile-le"
+    },
+    {
+      "title": "Steel catalogue 2012: angles, tees, hollow sections",
+      "url": "https://www.brinerag.ch/wp2022/wp-content/uploads/2023/05/Stahlkatalog-2012.pdf"
+    },
+    {
+      "title": "Hollow section size tables",
+      "url": "https://blog.projectmaterials.com/steel/hss-structural-hollow-sections"
+    },
+    {
+      "title": "Handbook long products: tees EN 10055 and unequal angles",
+      "url": "https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppBAMXJacobBek/assets.files/pdf/produkte/stahl-langprodukte/werkstoffhandbuch-stahl-langprodukte.pdf"
+    }
+  ]
 }

@@ -1,0 +1,49 @@
+{
+  "stamps": [
+    {
+      "id": "bon-pour-execution",
+      "text": "BON POUR EXÉCUTION",
+      "color": "#22c55e"
+    },
+    {
+      "id": "vise",
+      "text": "VISÉ",
+      "color": "#22c55e"
+    },
+    {
+      "id": "plan-de-recolement",
+      "text": "PLAN DE RÉCOLEMENT",
+      "color": "#6b7280"
+    },
+    {
+      "id": "approuve",
+      "text": "APPROUVÉ",
+      "color": "#22c55e"
+    },
+    {
+      "id": "approuve-avec-observations",
+      "text": "APPROUVÉ AVEC OBSERVATIONS",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "refuse",
+      "text": "REFUSÉ",
+      "color": "#ef4444"
+    },
+    {
+      "id": "pour-approbation",
+      "text": "POUR APPROBATION",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "pour-information",
+      "text": "POUR INFORMATION",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "annule",
+      "text": "ANNULÉ",
+      "color": "#6b7280"
+    }
+  ]
+}

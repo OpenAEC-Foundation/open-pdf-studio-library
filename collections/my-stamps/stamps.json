@@ -1,0 +1,59 @@
+{
+  "stamps": [
+    {
+      "id": "diluluskan",
+      "text": "DILULUSKAN",
+      "color": "#22c55e"
+    },
+    {
+      "id": "disahkan",
+      "text": "DISAHKAN",
+      "color": "#22c55e"
+    },
+    {
+      "id": "disemak",
+      "text": "DISEMAK",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "lukisan-pembinaan",
+      "text": "LUKISAN PEMBINAAN",
+      "color": "#22c55e"
+    },
+    {
+      "id": "lukisan-tender",
+      "text": "LUKISAN TENDER",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "as-built-drawing",
+      "text": "AS BUILT DRAWING",
+      "color": "#6b7280"
+    },
+    {
+      "id": "diluluskan-dengan-pindaan",
+      "text": "DILULUSKAN DENGAN PINDAAN",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "ditolak",
+      "text": "DITOLAK",
+      "color": "#ef4444"
+    },
+    {
+      "id": "untuk-kelulusan",
+      "text": "UNTUK KELULUSAN",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "untuk-makluman",
+      "text": "UNTUK MAKLUMAN",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "batal",
+      "text": "BATAL",
+      "color": "#6b7280"
+    }
+  ]
+}

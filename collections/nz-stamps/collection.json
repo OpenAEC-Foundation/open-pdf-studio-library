@@ -1,0 +1,21 @@
+{
+  "id": "nz-stamps",
+  "name": {
+    "en": "New Zealand drawing stamps",
+    "nl": "Nieuw-Zeelandse stempels"
+  },
+  "types": [
+    "stamps"
+  ],
+  "scope": "national",
+  "sector": "aec",
+  "jurisdiction": [
+    "NZ"
+  ],
+  "license": "repository",
+  "status": "available",
+  "version": "1.0.0",
+  "review": {
+    "status": "unreviewed"
+  }
+}

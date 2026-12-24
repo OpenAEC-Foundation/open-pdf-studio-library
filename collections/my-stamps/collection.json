@@ -1,0 +1,22 @@
+{
+  "id": "my-stamps",
+  "name": {
+    "en": "Malaysian drawing stamps (Malay)",
+    "nl": "Maleisische stempels (Maleis)",
+    "ms": "Cop pelan dan lukisan Malaysia"
+  },
+  "types": [
+    "stamps"
+  ],
+  "scope": "national",
+  "sector": "aec",
+  "jurisdiction": [
+    "MY"
+  ],
+  "license": "repository",
+  "status": "available",
+  "version": "1.0.0",
+  "review": {
+    "status": "unreviewed"
+  }
+}

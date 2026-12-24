@@ -1,0 +1,59 @@
+{
+  "stamps": [
+    {
+      "id": "projekat-se-prihvata",
+      "text": "PROJEKAT SE PRIHVATA",
+      "color": "#22c55e"
+    },
+    {
+      "id": "idejno-resenje",
+      "text": "IDEJNO REŠENJE (IDR)",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "idejni-projekat",
+      "text": "IDEJNI PROJEKAT (IDP)",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "projekat-za-gradjevinsku-dozvolu",
+      "text": "PROJEKAT ZA GRAĐEVINSKU DOZVOLU (PGD)",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "projekat-za-izvodjenje",
+      "text": "PROJEKAT ZA IZVOĐENJE (PZI)",
+      "color": "#22c55e"
+    },
+    {
+      "id": "projekat-izvedenog-objekta",
+      "text": "PROJEKAT IZVEDENOG OBJEKTA (PIO)",
+      "color": "#6b7280"
+    },
+    {
+      "id": "odobreno",
+      "text": "ODOBRENO",
+      "color": "#22c55e"
+    },
+    {
+      "id": "odobreno-sa-primedbama",
+      "text": "ODOBRENO SA PRIMEDBAMA",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "odbijeno",
+      "text": "ODBIJENO",
+      "color": "#ef4444"
+    },
+    {
+      "id": "za-informaciju",
+      "text": "ZA INFORMACIJU",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "nevazece",
+      "text": "NEVAŽEĆE",
+      "color": "#6b7280"
+    }
+  ]
+}
