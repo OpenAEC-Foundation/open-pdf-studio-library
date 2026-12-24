@@ -16,6 +16,32 @@
   "standard": "AS/NZS 3679",
   "scope": "national",
   "status": "available",
-  "version": "1.1.0",
-  "license": "repository"
+  "version": "1.3.0",
+  "license": "repository",
+  "references": [
+    {
+      "title": "Hot Rolled and Structural Steel Products, 9th edition, October 2019 (welded sections: 7th edition, April 2014)",
+      "url": "https://www.infrabuild.com/wp-content/uploads/sites/8/2022/02/Hot20Rolled20Cat_Edition9_2019.pdf"
+    },
+    {
+      "title": "Design capacity tables for structural steel hollow sections, August 2013",
+      "url": "https://www.steel.org.au/getattachment/736e5877-5a2c-4eee-aeb8-2d127dc8700b/atm_dct_sshs_aug13_.pdf"
+    },
+    {
+      "title": "Structural steel size tables",
+      "url": "https://www.southernsteelqld.com.au/structural-steel/"
+    },
+    {
+      "title": "Open data set of Australian steel sections (csv)",
+      "url": "https://github.com/Folded-Structures-Lab/steel-as"
+    },
+    {
+      "title": "Steel product catalogue 2013 (size and mass)",
+      "url": "https://steelandtube.co.nz/sites/default/files/publications/S%26T_Steel_Catalogue_2013_2.pdf"
+    },
+    {
+      "title": "Carbon steel product guide 2024 (size and mass)",
+      "url": "https://vulcan.co/wp-content/uploads/Vulcan-Carbon-Steel-Catalogue-NZ.pdf"
+    }
+  ]
 }

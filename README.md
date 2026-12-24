@@ -38,7 +38,15 @@ Every preview below is generated straight from the repository content by
 
 ### Steel sections worldwide — real table geometry, fillets, centre lines, elevations
 
-🇺🇸 AISC · 🇪🇺 EN 10365 (shared across Europe) · 🇬🇧 UK · 🇯🇵 JIS · 🇰🇷 KS · 🇨🇳 GB · 🇮🇳 IS 808 · 🇦🇺 AS/NZS · 🇷🇺 GOST · 🇧🇷 W series
+🇺🇸 AISC · 🇪🇺 EN 10365 (shared across Europe) · 🇬🇧 UK · 🇯🇵 JIS · 🇰🇷 KS · 🇨🇳 GB · 🇮🇳 IS 808 · 🇦🇺 AS/NZS · 🇿🇦 SANS · 🇷🇺 GOST · 🇧🇷 W series
+
+The fallback drawings are generated from each market's `parametric.json`:
+catalogue dimensions determine the proportions, documented root radii become
+true SVG arcs and centre lines use one shared technical line profile. Elevation
+fallbacks use a fixed example member length of **4 × section depth**, including
+the real flange, web and wall proportions; an app renderer can substitute the
+project's actual member length. Profile names stay in metadata instead of the
+drawing geometry.
 
 ![AISC steel shape cross-sections](docs/media/preview-aisc-steel-shapes.svg)
 ![European steel profile cross-sections](docs/media/preview-en-steel-profiles.svg)
@@ -53,6 +61,10 @@ Every preview below is generated straight from the repository content by
 
 ### Wall types in plan view — 🇳🇱 🇺🇸 🇩🇪 🇬🇧
 
+Wall materials and ratings use text-free geometric patterns with consistent
+outline and hatch weights, so the same symbol remains legible at drawing scale
+and independent of interface language.
+
 ![Dutch wall types in plan view](docs/media/preview-nl-wall-types.svg)
 ![US wall types in plan view](docs/media/preview-us-wall-types.svg)
 ![German wall types in plan view](docs/media/preview-de-wall-types.svg)
@@ -60,7 +72,13 @@ Every preview below is generated straight from the repository content by
 
 ### Electrical — shared IEC 60617 layer + national conventions
 
-🌍 IEC 60617 (every country) · 🇳🇱 Dutch legend practice · 🇺🇸 IEEE 315 · 🇯🇵 JIS C 0303 · 🇬🇧 BS conventions · 🇦🇺 AS 1102
+🌍 IEC 60617:2026 DB-aligned core (36, every country) · 🇳🇱 Dutch legend practice · 🇺🇸 US architectural plan conventions · 🇯🇵 JIS C 0303 · 🇬🇧 BS conventions · 🇦🇺 AS 1102
+
+All **114 electrical symbols** are generated from a semantic catalogue: 36
+international core symbols plus 78 national overlays. Letter-only distinctions
+have been replaced by geometric qualifiers for contacts, earthing, protection,
+switch ways and motor phases. The SVG geometry is language-independent and
+text-free; names remain available through file names and accessible metadata.
 
 ![Electrical installation symbols (IEC 60617)](docs/media/preview-iec60617-electrical.svg)
 ![Dutch electrical legend symbols](docs/media/preview-nl-electrical.svg)
@@ -105,9 +123,11 @@ Full format documentation: [docs/data-format.md](docs/data-format.md).
 
 ## Current coverage
 
-**41 countries** across every inhabited region, including **all of Europe**.
+**41 countries** across every inhabited region, including **all EU countries
+plus selected non-EU markets**.
 
-**Full production countries** — complete national symbol sets:
+**Production-ready core collections** — available baseline content for the
+first four priority markets:
 
 | Country | What's available |
 |---|---|
@@ -128,7 +148,7 @@ reuse neighbouring sets where the language and standards genuinely overlap
 
 **Every country package also includes** the shared layer: ISO 7010 safety
 signs (59), material hatch patterns (12), north arrows, electrical
-installation symbols (IEC 60617, 20) — plus separate **sector packages**:
+installation symbols (IEC 60617-aligned core, 36) — plus separate **sector packages**:
 `electrical` (IEC 60617), `process` (ISO 10628 P&ID, 14) and `mep`
 (HVAC, 11). Parametric drafting components (grid/level/rebar callouts,
 profile sizing) are defined but waiting on the parametric format — see the plan.
@@ -168,9 +188,12 @@ npm install
 npm test              # unit + repo-integrity tests
 npm run validate      # schema + cross-reference + SVG checks
 npm run build-index   # regenerate index.json
+npm run check-index   # verify generated index
+npm run build-media   # regenerate README previews
+npm run check-media   # verify generated previews
 ```
 
-CI runs all three on every push and PR.
+CI runs the tests and all non-writing validation checks on every push and PR.
 
 ## Legal
 

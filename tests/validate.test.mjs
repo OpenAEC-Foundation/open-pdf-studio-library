@@ -38,6 +38,28 @@ test('collection without english name is rejected', () => {
   assert.ok(validateCollectionJson({ ...goodCollection, name: { nl: 'Testset' } }, 'test-set').length > 0);
 });
 
+test('market-verified collection requires date and reviewer', () => {
+  const data = { ...goodCollection, review: { status: 'market-verified' } };
+  const errors = validateCollectionJson(data, 'test-set');
+  assert.ok(errors.some(error => error.includes('verifiedAt')));
+  assert.ok(errors.some(error => error.includes('verifiedBy')));
+});
+
+test('valid provenance and review metadata passes', () => {
+  const data = {
+    ...goodCollection,
+    standardEdition: '2025',
+    jurisdiction: ['NL'],
+    references: [{ title: 'Public overview', identifier: 'Example 123' }],
+    review: {
+      status: 'market-verified',
+      verifiedAt: '2026-07-15',
+      verifiedBy: ['reviewer']
+    }
+  };
+  assert.deepEqual(validateCollectionJson(data, 'test-set'), []);
+});
+
 test('valid country passes', () => {
   assert.deepEqual(validateCountryJson(goodCountry, 'nl', new Set(['test-set'])), []);
 });
@@ -69,6 +91,19 @@ test('svg with script tag is rejected', () => {
   const svg = '<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><script>alert(1)</script></svg>';
   assert.ok(validateSvg(svg, 'a.svg').length > 0);
 });
+
+for (const [name, body] of [
+  ['event handler', '<svg viewBox="0 0 64 64" onload="alert(1)"/>'],
+  ['javascript href', '<svg viewBox="0 0 64 64"><a href="javascript:alert(1)">x</a></svg>'],
+  ['foreignObject', '<svg viewBox="0 0 64 64"><foreignObject/></svg>'],
+  ['doctype', '<!DOCTYPE svg [<!ENTITY x "boom">]><svg viewBox="0 0 64 64"/>'],
+  ['animation', '<svg viewBox="0 0 64 64"><animate attributeName="x"/></svg>'],
+  ['unknown attribute', '<svg viewBox="0 0 64 64" mystery="x"/>']
+]) {
+  test(`svg rejects ${name}`, () => {
+    assert.ok(validateSvg(body, 'attack.svg').length > 0);
+  });
+}
 
 const goodStamps = {
   stamps: [

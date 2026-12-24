@@ -77,8 +77,8 @@ test('good catalog passes, broken catalogs are rejected', () => {
 test('known AISC W12x26 dimensions', () => {
   const cat = loadJson(join(COLLECTIONS, 'aisc-steel-shapes', 'parametric.json'));
   const [, h, b, tw, tf] = findSize(cat, 'w-shapes', 'W12x26');
-  assert.equal(h, 310);
-  assert.equal(b, 165);
+  assert.equal(h, 309.9);
+  assert.equal(b, 164.8);
   assert.equal(tw, 5.8);
   assert.equal(tf, 9.7);
 });
@@ -106,8 +106,8 @@ test('known ISMB 300 dimensions', () => {
   const [, h, b, tw, tf] = findSize(cat, 'ismb', 'ISMB 300');
   assert.equal(h, 300);
   assert.equal(b, 140);
-  assert.equal(tw, 7.5);
-  assert.equal(tf, 12.4);
+  assert.equal(tw, 7.7);
+  assert.equal(tf, 13.1);
 });
 
 test('EN catalog matches the built-in NL app tables for HEA 200 and IPE 300', () => {
@@ -118,13 +118,14 @@ test('EN catalog matches the built-in NL app tables for HEA 200 and IPE 300', ()
 
 test('required national catalogs carry their main families', () => {
   const expect = {
-    'aisc-steel-shapes': ['w-shapes', 's-shapes', 'c-channels', 'l-angles', 'hss'],
+    'aisc-steel-shapes': ['w-shapes', 's-shapes', 'hp-shapes', 'c-channels', 'mc-channels', 'wt-tees', 'l-angles', 'hss', 'hss-round', 'pipe'],
     'uk-steel-sections': ['ub', 'uc', 'pfc', 'uka'],
     'jis-steel-shapes': ['h-wide', 'h-middle', 'h-narrow', 'channels'],
-    'gb-steel-shapes': ['hw', 'hm', 'hn', 'i-beams'],
-    'is-steel-shapes': ['ismb', 'ishb', 'ismc', 'isa'],
-    'au-steel-sections': ['ub', 'uc', 'pfc'],
-    'gost-steel-shapes': ['i-beams', 'channels'],
+    'gb-steel-shapes': ['hw', 'hm', 'hn', 'ht', 'i-beams', 'channels', 'equal-angles', 'unequal-angles', 'shs', 'rhs', 'round-tubes'],
+    'is-steel-shapes': ['ismb', 'ishb', 'islb', 'iswb', 'npb', 'wpb', 'ismc', 'isa', 'shs', 'rhs', 'chs'],
+    'au-steel-sections': ['ub', 'uc', 'pfc', 'ea', 'ua', 'shs', 'rhs', 'chs'],
+    'za-steel-sections': ['ipe', 'ub', 'uc', 'pfc', 'tfc', 'angle-equal', 'angle-unequal', 'shs', 'rhs', 'chs'],
+    'gost-steel-shapes': ['b-beams', 'sh-beams', 'k-columns', 'i-beams', 'channels', 'channels-p', 'equal-angles', 'unequal-angles', 'shs', 'rhs', 'round-tubes'],
     'en-steel-profiles': ['hea', 'heb', 'hem', 'ipe', 'upn', 'angle', 'tee', 'hollow', 'chs'],
     'ks-steel-shapes': ['h-wide', 'h-narrow'],
     'br-steel-shapes': ['w-beams', 'w-columns']
@@ -132,6 +133,32 @@ test('required national catalogs carry their main families', () => {
   for (const [cid, fams] of Object.entries(expect)) {
     const cat = loadJson(join(COLLECTIONS, cid, 'parametric.json'));
     const have = cat.families.map(f => f.id);
-    assert.deepEqual(have, fams, `${cid}: families`);
+    assert.deepEqual(fams.filter(f => !have.includes(f)), [], `${cid}: missing families`);
   }
+});
+
+// Placed drawings store the family id and the designation; losing one makes the
+// app fall back to the default size.
+test('sizes published before the worldwide extension are still there', () => {
+  const kept = {
+    'aisc-steel-shapes': { 'w-shapes': ['W8x31', 'W12x26'], 'c-channels': ['C6x10.5'], hss: ['HSS4x4x1/4'] },
+    'is-steel-shapes': { ismb: ['ISMB 100', 'ISMB 600'], ishb: ['ISHB 450'], isa: ['ISA 150x90x12'] },
+    'au-steel-sections': { ub: ['150UB18.0', '610UB113'], uc: ['310UC158'], pfc: ['380PFC'] },
+    'gb-steel-shapes': { hw: ['HW 400x400'], hm: ['HM 588x300'], hn: ['HN 600x200'], 'i-beams': ['I45a'] },
+    'gost-steel-shapes': { 'i-beams': ['I 10', 'I 60'], channels: ['U 5', 'U 30'] }
+  };
+  for (const [cid, families] of Object.entries(kept)) {
+    const cat = loadJson(join(COLLECTIONS, cid, 'parametric.json'));
+    for (const [family, names] of Object.entries(families)) {
+      for (const name of names) assert.ok(findSize(cat, family, name), `${cid} ${name}`);
+    }
+  }
+});
+
+test('corrected Indian and Australian dimensions', () => {
+  const is = loadJson(join(COLLECTIONS, 'is-steel-shapes', 'parametric.json'));
+  assert.deepEqual(findSize(is, 'ismb', 'ISMB 100').slice(1, 5), [100, 50, 4.7, 7]);
+  assert.deepEqual(findSize(is, 'ismb', 'ISMB 600').slice(1, 5), [600, 210, 12, 20.3]);
+  const au = loadJson(join(COLLECTIONS, 'au-steel-sections', 'parametric.json'));
+  assert.deepEqual(findSize(au, 'pfc', '180PFC').slice(1, 5), [180, 75, 6, 11]);
 });

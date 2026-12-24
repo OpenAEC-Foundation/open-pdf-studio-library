@@ -1386,6 +1386,7 @@
                 "za-fire-symbols",
                 "za-stamps",
                 "iso7010-safety",
+                "za-steel-sections",
                 "en-steel-profiles",
                 "common-material-hatches",
                 "common-north-arrows",
@@ -1627,11 +1628,71 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.4.0",
+      "version": "1.6.0",
+      "license": "repository",
       "path": "collections/aisc-steel-shapes/",
+      "description": {
+        "en": "Cross-section symbols for AISC shapes: W, S, HP, C, L, WT, HSS, pipe, plate. Includes a parametric size catalog (parametric.json) with real section tables; apps render sections from the table at true size.",
+        "nl": "Doorsnede-symbolen voor AISC-profielen: W, S, HP, C, L, WT, HSS, buis, plaat. Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
+      },
       "standard": "AISC",
+      "references": [
+        {
+          "title": "AISC Shapes Database v16.0 (August 2023), US customary block",
+          "url": "https://github.com/cslotboom/limitstates"
+        },
+        {
+          "title": "Structural long products: Product Catalog, 22 July 2025",
+          "url": "https://lpg.steeldynamics.com/pdf/Columbia-City/Literature/Product-Catalog.pdf"
+        },
+        {
+          "title": "Product Handbook v1.2, October 2025",
+          "url": "https://www2.gerdau.com/sites/gln_gerdau/files/downloadable_files/Gerdau_Product_Handbook_V1.2_Digital_Compressed.pdf"
+        },
+        {
+          "title": "Structural shapes catalogue K004en, ASTM W sections (imperial)",
+          "url": "https://www.nipponsteel.com/product/catalog_download/pdf/K004en.pdf"
+        },
+        {
+          "title": "Super Jumbo wide flange columns, 2016",
+          "url": "https://constructalia.arcelormittal.com/files/5_6_1_Super%20Jumbo--4cbcc1f093125856c5b3bbc8e1c0cc3f.pdf"
+        },
+        {
+          "title": "Beams & Channels brochure, 2024",
+          "url": "https://www.pasteel.com/wp-content/uploads/2024/04/Beams-Channels-Product-Brochure-002.pdf"
+        },
+        {
+          "title": "Metals Guide, structurals",
+          "url": "https://www.alro.com/Resources/WebResources/AlroCom/MetalsGuideCatalog/PDFs/002-Steel-Structural.pdf"
+        },
+        {
+          "title": "Tables d_1319 (W), d_1320 (S), d_1321 (C), d_1322/d_1323 (L), d_1478 (square HSS), d_1337 (pipe)",
+          "url": "https://www.engineeringtoolbox.com/american-wide-flange-steel-beams-d_1319.html"
+        },
+        {
+          "title": "Steel C channel sizes",
+          "url": "https://amesweb.info/Profiles/Steel-C-Channel-Sizes.aspx"
+        },
+        {
+          "title": "Geometric properties of standard beams (W and WT)",
+          "url": "https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Strength_of_Materials/16%3A_Appendices/16.01%3A_Geometric_Properties_of_Standard_Beams"
+        },
+        {
+          "title": "Data book: ship and car building channels",
+          "url": "https://coyotesteel.com/products_channel_ship.shtml"
+        },
+        {
+          "title": "HSS section properties ASTM A500: squares, rectangles, rounds",
+          "url": "https://www.atlastube.com/resource-library/"
+        },
+        {
+          "title": "HSS dimensions and section properties, ASTM A1085 (round tables)",
+          "url": "https://steeltubeinstitute.org/wp-content/uploads/2020/05/STI-Brochure-V3-ASTM-Dimensions-Section-Properties.pdf"
+        }
+      ],
       "symbolCount": 17,
       "files": [
+        "parametric.json",
         "symbols/angle-elevation.svg",
         "symbols/c-channel.svg",
         "symbols/channel-elevation.svg",
@@ -1648,9 +1709,28 @@
         "symbols/s-shape.svg",
         "symbols/tee-elevation.svg",
         "symbols/w-shape.svg",
-        "symbols/wt-tee.svg",
-        "parametric.json"
-      ]
+        "symbols/wt-tee.svg"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-91263df087a4322f14f49d6b53b02b3d734877e5b084e7d3c1864cc3ce0352a2",
+        "symbols/angle-elevation.svg": "sha256-162ceaeaea20507a81245e0636055f25ad6ceab8c2eb8ea20582e5f16b3ea82b",
+        "symbols/c-channel.svg": "sha256-37f3a94dc98c47af8a3b4c5d93979b45b0110f1638274aa77b47f5316b8ccb3e",
+        "symbols/channel-elevation.svg": "sha256-d680f9fda95646912767f70a583a734fde886cd2caf05b9eeb19842c7db391d2",
+        "symbols/hollow-section-elevation.svg": "sha256-708a4b81e32f0778bb45c14bf3545a644f0011cf50758382a7ee3545cabf6fc2",
+        "symbols/hp-shape.svg": "sha256-fc628b4bc83e0536d7c69a5ccb5b2d44ee947eaffa3b81a4ab47b06a85a8d6da",
+        "symbols/hss-rect.svg": "sha256-79f23129a193796e680fa1687d1a826b86bf499c084c4e06a72386bfe1977f26",
+        "symbols/hss-round.svg": "sha256-6c0b1d552eaf7edc7340a94c3eea4b6d24c1e7394b4737d67cf7e9cce051103a",
+        "symbols/hss-square.svg": "sha256-9059c5bf44e2f87086c3baa23893ed673936c8cb9ab29b7ccfd02bfaead25827",
+        "symbols/i-beam-elevation.svg": "sha256-d3a794583da5d1a159f3e2f0054f0c1641215b4feb35e02e476f1077dbe4a054",
+        "symbols/l-angle-equal.svg": "sha256-db7c36d27583414207b553091810c8cb1bf118f170de70b0c07945fe47336db6",
+        "symbols/l-angle-unequal.svg": "sha256-ee15f0db8bb1768966b6d7d93096b1cf00c29cc2097df42fe9ea157d58dfa81b",
+        "symbols/pipe.svg": "sha256-766158ced5b0e49c4548a5e56530ed15cd61d8557e01236db553d9c640a8712b",
+        "symbols/plate.svg": "sha256-d756ae59227e49952ca84ad667a3a9422d57ef5ad0b368827cc63b9755325d98",
+        "symbols/s-shape.svg": "sha256-ef5e2fd650a47df60ca3793961f2873910aed769859dfa5e35235977889fdfb2",
+        "symbols/tee-elevation.svg": "sha256-8621519523732658b404d89cf40494b2c2f216fb9c933ce605e1c6fd05c5efd1",
+        "symbols/w-shape.svg": "sha256-51acb0093a6c86dd1c96909b77da4cf0dba2fe3d86e28f8df59a0818461fe690",
+        "symbols/wt-tee.svg": "sha256-58832f02a949689dd2fac3874a2753568a56d7350bff5b01509a466dfab63d4a"
+      }
     },
     "at-fire-symbols": {
       "name": {
@@ -1664,6 +1744,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/at-fire-symbols/"
     },
     "au-electrical": {
@@ -1677,8 +1758,13 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.0.0",
+      "version": "1.1.0",
+      "license": "repository",
       "path": "collections/au-electrical/",
+      "description": {
+        "en": "Australian electrical floor-plan conventions: GPOs, smoke alarms (AS 3786), switchboards.",
+        "nl": "Australische elektra-plattegrondconventies: GPO's, smoke alarms (AS 3786), switchboards."
+      },
       "standard": "AS 1102",
       "symbolCount": 13,
       "files": [
@@ -1695,7 +1781,22 @@
         "symbols/switch-2way.svg",
         "symbols/switch.svg",
         "symbols/switchboard.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/ceiling-fan.svg": "sha256-607d9bbf901e66d26c98f8809de7f8d61eaa57637739870b7a6b1befd4a20625",
+        "symbols/data-outlet.svg": "sha256-4470a2581e6936ce3aab2050c8d7971d062a39dcea06a598aa0d2b61ce2ad4c1",
+        "symbols/downlight.svg": "sha256-fa7f6d6f845d3742c8b2fd1a44bab7f456e5db85f934e095f5127a7d019d8f11",
+        "symbols/exhaust-fan.svg": "sha256-4042ecc2ca934d331b3a9e7a281dd91d3a82df8dd03849e2ee3035255b44b8ab",
+        "symbols/fan-isolator.svg": "sha256-e667164e943c324718208db2b8ccffd8628ff52f9698fab9a3595e2054ac5d65",
+        "symbols/gpo-double.svg": "sha256-d0af97d0a6b0867acf9622e3a0d8f04472a6df0cf4cf30ed35893da220bde149",
+        "symbols/gpo-single.svg": "sha256-9f6ba6e00b6f0a67046b33059aff01907c9ed25c4221c1bf842c0642ad8b8f88",
+        "symbols/gpo-weatherproof.svg": "sha256-fc2cccf73b5efae95781169b61eeb3003a29f8d1695dbfbe7f4868a3bdb2badb",
+        "symbols/light-point.svg": "sha256-0642016393f5d5dd6639ca3cd410e98572586b015bf9a8c7c206d8e6d83b1c44",
+        "symbols/smoke-alarm.svg": "sha256-7edf09568a2a06ce5e2f09737390996b4948126facc4721a7c2800d676f471ad",
+        "symbols/switch-2way.svg": "sha256-f9f8d24656f84e88f136833a53af9bba452f18f46a1b62bf4232c08354fbaf43",
+        "symbols/switch.svg": "sha256-4b9ab82032a8d612fa66a1f8d145dec06d93d0c65703a01cd1af10a78fc7c547",
+        "symbols/switchboard.svg": "sha256-2b6991fd058e61621472b46970285244d5ebeee4c224c43f4c468bda31b868e9"
+      }
     },
     "au-fire-symbols": {
       "name": {
@@ -1709,7 +1810,11 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
-      "path": "collections/au-fire-symbols/"
+      "license": "repository",
+      "path": "collections/au-fire-symbols/",
+      "description": {
+        "en": "Fire protection symbols per AS drawing practice."
+      }
     },
     "au-stamps": {
       "name": {
@@ -1723,10 +1828,17 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/au-stamps/",
+      "description": {
+        "en": "Stamps as used on Australian drawings, including WORK AS EXECUTED."
+      },
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-c5c43dd2b25886cb84219df271208970146d491a6182d432d14b87b93d77541b"
+      }
     },
     "au-steel-sections": {
       "name": {
@@ -1740,11 +1852,43 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.1.0",
+      "version": "1.3.0",
+      "license": "repository",
       "path": "collections/au-steel-sections/",
+      "description": {
+        "en": "Cross-section and elevation symbols drawn from real section tables (fillets, centre lines). Includes a parametric size catalog (parametric.json) with real section tables; apps render sections from the table at true size.",
+        "nl": "Doorsnede- en aanzichtsymbolen op echte tabelmaten (fillets, hartlijnen). Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
+      },
       "standard": "AS/NZS 3679",
+      "references": [
+        {
+          "title": "Hot Rolled and Structural Steel Products, 9th edition, October 2019 (welded sections: 7th edition, April 2014)",
+          "url": "https://www.infrabuild.com/wp-content/uploads/sites/8/2022/02/Hot20Rolled20Cat_Edition9_2019.pdf"
+        },
+        {
+          "title": "Design capacity tables for structural steel hollow sections, August 2013",
+          "url": "https://www.steel.org.au/getattachment/736e5877-5a2c-4eee-aeb8-2d127dc8700b/atm_dct_sshs_aug13_.pdf"
+        },
+        {
+          "title": "Structural steel size tables",
+          "url": "https://www.southernsteelqld.com.au/structural-steel/"
+        },
+        {
+          "title": "Open data set of Australian steel sections (csv)",
+          "url": "https://github.com/Folded-Structures-Lab/steel-as"
+        },
+        {
+          "title": "Steel product catalogue 2013 (size and mass)",
+          "url": "https://steelandtube.co.nz/sites/default/files/publications/S%26T_Steel_Catalogue_2013_2.pdf"
+        },
+        {
+          "title": "Carbon steel product guide 2024 (size and mass)",
+          "url": "https://vulcan.co/wp-content/uploads/Vulcan-Carbon-Steel-Catalogue-NZ.pdf"
+        }
+      ],
       "symbolCount": 15,
       "files": [
+        "parametric.json",
         "symbols/angle-elevation.svg",
         "symbols/bt-tee.svg",
         "symbols/channel-elevation.svg",
@@ -1759,9 +1903,26 @@
         "symbols/tee-elevation.svg",
         "symbols/ua-angle.svg",
         "symbols/ub.svg",
-        "symbols/uc.svg",
-        "parametric.json"
-      ]
+        "symbols/uc.svg"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-151ed7268a0533108c3f837540d5c52c4e833b99b74c4162c75a4bbaffc0e2a9",
+        "symbols/angle-elevation.svg": "sha256-18150607026a56ea7c404d16747422ce28fb27ef8df38378668c4c584b2dc0f9",
+        "symbols/bt-tee.svg": "sha256-e82a356befbbfb9f080ef6141d675f825414d89355804d598666aab757e0dae2",
+        "symbols/channel-elevation.svg": "sha256-4947098d77ca299113fbc6d3d2a348239ce85a7210914ef37fa0d6788bf224c5",
+        "symbols/chs.svg": "sha256-695a5651c920bc56cd89884d2776dc96e27c533f376dc3eee1df6d3fb64cd6b7",
+        "symbols/ea-angle.svg": "sha256-b34dc77e0675c4a43c53b71d15272cd3748e992c6b21b31ee71bb65a9fe06d3f",
+        "symbols/flat.svg": "sha256-1d5db071fd71d988e0c2613b7e575a590fc24a55a6290b7c7bbf978e2be9f57a",
+        "symbols/hollow-section-elevation.svg": "sha256-1f1fbb57a725195bd955ffc76d8dc170cb4d4e4bb84d462834e3d36ae933b637",
+        "symbols/i-beam-elevation.svg": "sha256-2c3a076ad6ba6b8a1519b777ca18d6cd984ef4d97b7a44baf41a97021a715135",
+        "symbols/pfc.svg": "sha256-245bcf3c2a140c6df28fd17c883ae71ad48532a0a0cbe62c8d8855b99ecd17b0",
+        "symbols/rhs.svg": "sha256-85f9d8a1a1debda7c74b3d0d3e968260f2e5c8de0a832ca96a6460c4ef871ff0",
+        "symbols/shs.svg": "sha256-009f5447b444c7a9373a17267ddf903425a9037fd3f723e839d4cff741658d89",
+        "symbols/tee-elevation.svg": "sha256-0fbd502891e267b7ffdde880e431be173cfd5d51893e00e350adf185aaa755cc",
+        "symbols/ua-angle.svg": "sha256-3966dfa23bf2c1a965e1bcaa749b78f0c455ad095fa6999b241dd3f3a023d919",
+        "symbols/ub.svg": "sha256-11a84b40d4bf8e2884cce31a889db38820b692dabbc55dd6652df679167fb6f0",
+        "symbols/uc.svg": "sha256-b2f1dc1848fea641ade39aeaa77f42bb16b2e6624ee099f11e1f001390f6b538"
+      }
     },
     "be-stamps": {
       "name": {
@@ -1776,10 +1937,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/be-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-67a9184d7835984320524e0e61079d79df24793bb679d50c1e6288f1d318fbc9"
+      }
     },
     "bg-fire-symbols": {
       "name": {
@@ -1793,6 +1958,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/bg-fire-symbols/"
     },
     "bg-stamps": {
@@ -1808,10 +1974,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/bg-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-cf7493b5b499ee7c8a3f187c2ca74847d9279cfc4b5f5f1408db5f568851592b"
+      }
     },
     "br-fire-symbols": {
       "name": {
@@ -1826,6 +1996,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/br-fire-symbols/"
     },
     "br-stamps": {
@@ -1841,10 +2012,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/br-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-2970d847c775ac316c8e3469d3cb46f98cfd7e4371f1c78b51044040cb58f06a"
+      }
     },
     "br-steel-shapes": {
       "name": {
@@ -1859,10 +2034,16 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.1.0",
+      "version": "1.2.0",
+      "license": "repository",
       "path": "collections/br-steel-shapes/",
+      "description": {
+        "en": "Cross-section and elevation symbols drawn from real section tables (fillets, centre lines). Includes a parametric size catalog (parametric.json) with real section tables; apps render sections from the table at true size.",
+        "nl": "Doorsnede- en aanzichtsymbolen op echte tabelmaten (fillets, hartlijnen). Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
+      },
       "symbolCount": 14,
       "files": [
+        "parametric.json",
         "symbols/angle-elevation.svg",
         "symbols/channel-elevation.svg",
         "symbols/chs.svg",
@@ -1876,9 +2057,25 @@
         "symbols/tee-elevation.svg",
         "symbols/u-channel.svg",
         "symbols/w-beam.svg",
-        "symbols/w-column.svg",
-        "parametric.json"
-      ]
+        "symbols/w-column.svg"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-cc3f5558611edbed25e022c201217619511245e7187bb35e1c11b696b55218fa",
+        "symbols/angle-elevation.svg": "sha256-55a5ebec3daae7d0bc384318dc1d57fff1b0a1d2e163ad552d19594d8dc2e01d",
+        "symbols/channel-elevation.svg": "sha256-9827797fb6afdfe13ede78dd94629ba01352dd3f53666c1eb088fd3d1d85ac7e",
+        "symbols/chs.svg": "sha256-6c960c5daf4920de20b26d42867c727218b5401d5b29d0ec0f14aeaf8d1b1374",
+        "symbols/hollow-section-elevation.svg": "sha256-eeb18184d6df3b37cc6f660a9ebeeace5671a79487b03f5fd064606240fe67cf",
+        "symbols/i-beam-elevation.svg": "sha256-0e4a616430602e0eb7feed0292794518465666a9e7cafe7a4b64d05b6979fc0d",
+        "symbols/l-equal.svg": "sha256-261a7bf95f3e4283cf355bbd4304d56de59a488574b5538c88f9a52dd00cacc9",
+        "symbols/l-unequal.svg": "sha256-3bac66d545405d0f0698d126ae890d72484545eec8de338565ffeb97cebfa45a",
+        "symbols/plate.svg": "sha256-273b4791e0433fb46f33f7a74bfe2c6867e91b931fdcc2cfe42988ceaa04da6f",
+        "symbols/rhs.svg": "sha256-5855f7ccfae919aca201d7ef75879d4206d8a1a9d1c7541813b17823ba9ca827",
+        "symbols/shs.svg": "sha256-de58e80af64ab5a02554b8f65ec4062219f30eb6f4efcefb6fb68a3fcffdbe93",
+        "symbols/tee-elevation.svg": "sha256-146c820e06619c25d5cbeb1d51f524e3a986104ba8c869cd900e267c9a3b6ad9",
+        "symbols/u-channel.svg": "sha256-e7a0803404671c47e7cc2beb9e79366d7903a14e9e03ad74407c954c4c91453f",
+        "symbols/w-beam.svg": "sha256-b19e0e8b22be7c1df277b5c9d75b2c603ea2faed841e7654eba44f44a039c840",
+        "symbols/w-column.svg": "sha256-cafb8b28f8ff7b540c84bb6fe6624de1864d9089dea3ece26758730484c651c7"
+      }
     },
     "ch-fire-symbols": {
       "name": {
@@ -1892,6 +2089,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/ch-fire-symbols/"
     },
     "cn-fire-symbols": {
@@ -1907,7 +2105,11 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
-      "path": "collections/cn-fire-symbols/"
+      "license": "repository",
+      "path": "collections/cn-fire-symbols/",
+      "description": {
+        "en": "Fire protection symbols per Chinese GB standards and common drawing practice."
+      }
     },
     "cn-stamps": {
       "name": {
@@ -1922,10 +2124,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/cn-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-38210a502610716fe8bfb27526bbda2db1728008c75da046ef8138950c173bed"
+      }
     },
     "common-hvac-symbols": {
       "name": {
@@ -1939,7 +2145,12 @@
       "scope": "international",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/common-hvac-symbols/",
+      "description": {
+        "en": "Common HVAC symbols for floor plans: diffusers, grilles, fans, units, radiators, duct risers.",
+        "nl": "Gangbare klimaatsymbolen voor plattegronden: roosters, ventilatoren, units, radiatoren, kanaal-stijgpunten."
+      },
       "symbolCount": 11,
       "files": [
         "symbols/air-handling-unit.svg",
@@ -1953,7 +2164,20 @@
         "symbols/supply-diffuser.svg",
         "symbols/thermostat.svg",
         "symbols/valve-2way.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/air-handling-unit.svg": "sha256-32354cf47a7d35a1333f29468bf0b5de8b7f74f6113f74dda95865d6c761f66f",
+        "symbols/duct-drop.svg": "sha256-0a391e38a4fcf704486c57d1b78a3b44173217dfff3da0c863c9467abaad396e",
+        "symbols/duct-rise.svg": "sha256-38a195b4817c5ffb5deb4183a490995e74588d355398652ff94a28bd100ad8c6",
+        "symbols/exhaust-fan.svg": "sha256-71b174846afa8ac948ffed21eab484be1fe685f38a7e83570b278b1760b824e8",
+        "symbols/fan-coil-unit.svg": "sha256-e319af40af0cd767dc091912a2c34a28e70f229df2594cdf00edf116aef202ab",
+        "symbols/pump.svg": "sha256-09c86254b3cf583d984b437bc563217ac2192d8e835a4727e76d1ac146083013",
+        "symbols/radiator.svg": "sha256-c32c2950215dd7dba45476cbc7efdad1ee717a6fe8197d126339e73f5ad2a0e0",
+        "symbols/return-grille.svg": "sha256-562962f9f8b03082f973af1f2babb5b43938e5ae75d9663b9753d7eda3bc57cd",
+        "symbols/supply-diffuser.svg": "sha256-c255b22fbc560d067c81d4cfa8bde3280c6fcccd319a345b8ba3571248f1d779",
+        "symbols/thermostat.svg": "sha256-0c80ea86c75a60c9553438b9ae7d1619bd1d6b8292d59a40760774be11a76e5d",
+        "symbols/valve-2way.svg": "sha256-609e5669ddc29727c393b7ca46c4c83f42afffb64d60f1343379d80ee62e3247"
+      }
     },
     "common-material-hatches": {
       "name": {
@@ -1967,10 +2191,14 @@
       "scope": "international",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/common-material-hatches/",
       "files": [
         "hatches.json"
-      ]
+      ],
+      "integrity": {
+        "hatches.json": "sha256-58663d11158d6317000210b242dfa69097606892acd4bbd95371a56414d946c6"
+      }
     },
     "common-north-arrows": {
       "name": {
@@ -1984,14 +2212,25 @@
       "scope": "international",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/common-north-arrows/",
+      "description": {
+        "en": "Universal north arrow symbols for site plans and floor plans.",
+        "nl": "Universele noordpijlen voor situatietekeningen en plattegronden."
+      },
       "symbolCount": 4,
       "files": [
         "symbols/north-arrow-circled.svg",
         "symbols/north-arrow-classic.svg",
         "symbols/north-arrow-quartered.svg",
         "symbols/north-arrow-simple.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/north-arrow-circled.svg": "sha256-c8d86fdfea10eb835ff42f98579789d596a69cd8b0b543bab38e9666824dba0c",
+        "symbols/north-arrow-classic.svg": "sha256-5c6133cf946171a29bf9360be5f71f3f1b8cfe2536a8242ed85ae0160518dead",
+        "symbols/north-arrow-quartered.svg": "sha256-fbf667232e10bdfce86dc546706dc724a34f32ac492986bd5ce00a350cf72955",
+        "symbols/north-arrow-simple.svg": "sha256-5524bb82a1120ebb89f321f0bb6a982234a9918119feb31cfc12b8fc3d5cf4a4"
+      }
     },
     "cz-fire-symbols": {
       "name": {
@@ -2005,6 +2244,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/cz-fire-symbols/"
     },
     "cz-stamps": {
@@ -2020,10 +2260,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/cz-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-d685b9c72df0a590421c2a8ea2e2999187f416dd2abf5b2cd341f87790b7951b"
+      }
     },
     "de-drafting-parametric": {
       "name": {
@@ -2038,7 +2282,13 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
-      "path": "collections/de-drafting-parametric/"
+      "license": "repository",
+      "path": "collections/de-drafting-parametric/",
+      "description": {
+        "en": "Parametric components for German drawings: grid axes, level marks (DIN 406 notation), rebar callouts.",
+        "de": "Parametrische Komponenten: Achsen, Höhenkoten (DIN 406), Bewehrungsangaben.",
+        "nl": "Parametrische componenten: stramienen, hoogtematen (DIN 406-notatie), wapening-callouts."
+      }
     },
     "de-stamps": {
       "name": {
@@ -2053,10 +2303,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/de-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-61db0b734a6f39be1ad1d2eb1c043f351aebb131d5fb1f884791223f9b537040"
+      }
     },
     "de-wall-types": {
       "name": {
@@ -2070,8 +2324,14 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.0.0",
+      "version": "1.1.0",
+      "license": "repository",
       "path": "collections/de-wall-types/",
+      "description": {
+        "en": "Plan-view wall segments per German drawing practice (DIN 1356 hatching conventions): Mauerwerk, Stahlbeton, Trockenbau, Brandwand F30/F90.",
+        "de": "Wandsegmente im Grundriss nach deutscher Zeichenpraxis (DIN 1356): Mauerwerk, Stahlbeton, Trockenbau, Brandwand F30/F90.",
+        "nl": "Wandsegmenten in plattegrond volgens Duitse tekenpraktijk (DIN 1356): metselwerk, gewapend beton, droogbouw, brandwanden F30/F90."
+      },
       "standard": "DIN 1356",
       "symbolCount": 9,
       "files": [
@@ -2084,7 +2344,18 @@
         "symbols/schacht.svg",
         "symbols/stahlbeton.svg",
         "symbols/trockenbauwand.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/beton.svg": "sha256-00a6ba9243a11c237fcde546f6d8617e501fa381dfa5edd25293fbf1e13e1417",
+        "symbols/brandwand-f30.svg": "sha256-cb62cb10ed9b1f9cce538c1269e0d63cf61b222c49d67d1019ad8709d2b5815d",
+        "symbols/brandwand-f90.svg": "sha256-1f7821169d37c29c9f0f7587e4a0f71e6d48800041f5b7e3f8a5aae244e0e471",
+        "symbols/holzstaenderwand.svg": "sha256-a0c5493504ddd406d7fbbe6c73e73a5805ce5dc9d4819e383ad8c241edce6511",
+        "symbols/mauerwerk.svg": "sha256-5cf5f5b5ed1983185a62b38a1fe238696bf452f4b1fdf6ace3a8242c650da0c7",
+        "symbols/porenbeton.svg": "sha256-c8ef66f8061514923974c83116c7e98bcb5da562f7ff808c14fa896ae962739a",
+        "symbols/schacht.svg": "sha256-bb2d03ca4dd8f3040458c28650dec98617327cbec88b661fc71bce8c5e7d4235",
+        "symbols/stahlbeton.svg": "sha256-5bf6370045d7b512f1f0554052d3cc66faa214cbef9d03b42b5eee92ad630a96",
+        "symbols/trockenbauwand.svg": "sha256-a62cf80858013a16f6fccf3fd9a4f943f55d83187750012455b74d206069cada"
+      }
     },
     "din14034-fire": {
       "name": {
@@ -2099,7 +2370,13 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/din14034-fire/",
+      "description": {
+        "en": "Symbols commonly used on German fire brigade plans (DIN 14095) and fire protection drawings.",
+        "de": "Gängige Symbole für Feuerwehrpläne (DIN 14095) und Brandschutzpläne.",
+        "nl": "Gangbare symbolen op Duitse Feuerwehrpläne (DIN 14095) en brandveiligheidstekeningen."
+      },
       "standard": "DIN 14034-6",
       "symbolCount": 31,
       "files": [
@@ -2134,7 +2411,40 @@
         "symbols/waermemelder.svg",
         "symbols/wandhydrant.svg",
         "symbols/zuluftoeffnung.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/automatischer-brandmelder.svg": "sha256-b65fd7eaa1d42986ef86f1a0ffdcb30be1363ea00477f233af214862eb7fe008",
+        "symbols/blitzleuchte.svg": "sha256-747273a7c6e54e75766e6fe7c2be5d31631fdea1bf74d8cfb56d19860a4117f9",
+        "symbols/brandmelderzentrale.svg": "sha256-d29eadb6cdcba99c5f0cad2c60ca715d63a3111943e8b1fa9a220e3bcbf0ebf4",
+        "symbols/brandschutzklappe.svg": "sha256-3d8a44a6b50eff8ea5e61a9da72866db382c9eb5ef740c75144292cfa6fa1eb7",
+        "symbols/brandschutztuer.svg": "sha256-6652f200f9d9ddcfda9ec85d02bf39bf15646875918d5299f4c78f68bb751c0a",
+        "symbols/brandwand.svg": "sha256-0394e730dc95fa143277243ea1f1e72905fd3b006a54dc30cf7e509df5848954",
+        "symbols/co2-loeschanlage.svg": "sha256-f90744930d4a9ea0605b063cb470a147377350d888a101d6b41f9c3e18db2cda",
+        "symbols/einspeisestelle.svg": "sha256-5230b42ce076031efc620fd84d70806729385e17ab2a684753c630a64f41463e",
+        "symbols/feuerloescher.svg": "sha256-5da0325a5241337ab8f456da6f4c47ee24ee32630368f317c3992a0214f5db67",
+        "symbols/feuerwehr-anzeigetableau.svg": "sha256-ebc4c803a277cbb3e261d635f3e4c2bd8ad0555dabf8329a2df27d81e4c62a7e",
+        "symbols/feuerwehr-bedienfeld.svg": "sha256-a89bf7d7dc880746e020f38c4ac9a3bd6e5fbbfff32e505665beff82e14e37da",
+        "symbols/feuerwehr-schluesseldepot.svg": "sha256-89923fc60fae1da518ac72071297973ab1098e67d83208ea4e723a2a234f66d6",
+        "symbols/feuerwehrzufahrt.svg": "sha256-bdd10f3e8ead3c36f8b01d6a807f739062bde7667224021fb82a30abb7d438a6",
+        "symbols/freischaltelement.svg": "sha256-434a244f20d602f728038c7afc82ad51dde44d327f7d3abe0f12834392f79c97",
+        "symbols/handfeuermelder.svg": "sha256-b6df738665e832c1b6d566938aa9bd07c6f757730298d90bdcbe0e24cfb096f1",
+        "symbols/loeschwasserbehaelter.svg": "sha256-2256900048d0ce365fe5c79696706605f4ad5b593dc6f86f23d3752c38f26304",
+        "symbols/loeschwasserentnahme.svg": "sha256-84aadffa5c1735f69350f818aa49197f6b25776fb5ae5f3c04d5c5c986027af5",
+        "symbols/rauchabzug.svg": "sha256-818584f9937cadfc8609686c6ed686aeb254f57f260502922908f903fa8d28e9",
+        "symbols/rauchmelder.svg": "sha256-0c49195f6ad65f595211d0def4f5d9433a883cba82035852759fed1b736edfeb",
+        "symbols/rwa-bedienstelle.svg": "sha256-382dca28ce4e1e4a49edeb229bd86c75ce3205327283cbd22f03d5b7e1b607ef",
+        "symbols/sammelplatz.svg": "sha256-4f2e273d7ae60f3dce1e3efd89a41ea7ca8673db886ca86f70140ab25d588c2f",
+        "symbols/sirene.svg": "sha256-777f4ff375adcfbe6eac3366ed55cb64331754bce6b27f52bfb3bc86e4d3d9e7",
+        "symbols/sprinkler-geschuetzt.svg": "sha256-ff7c010699636abcdc080967e420cd165ed28258b43089a2a84179c877e1b739",
+        "symbols/sprinklerzentrale.svg": "sha256-b1ce180712af7860c31d9e102ece7ffd3490547de57b17a7c081b65cc6340926",
+        "symbols/steigleitung-nass.svg": "sha256-8820759d27541c6650a852719c3c75cef0f4618e11fcd1f0817fd48fb59bf144",
+        "symbols/steigleitung-trocken.svg": "sha256-504fdb682ebccee1a5538a695f5b1951275918fa4a04a28e2a699400db66e793",
+        "symbols/ueberflurhydrant.svg": "sha256-c0d5e84b806fc6cec7c00f249eea8c359896d95751e775ede4e81d0fdd40100a",
+        "symbols/unterflurhydrant.svg": "sha256-c5662fe4add16331d2117c3bb99d2884fd574f1cd3ae614cba25b60bb6d2c153",
+        "symbols/waermemelder.svg": "sha256-8a4bbeebd921ad80623795e96faca02ccad3a64f35e6df4db63ac48ca826f741",
+        "symbols/wandhydrant.svg": "sha256-b6977a0b5d5964327728dc908ac1e1e2396a4e6938a06f9420772f0b61eb0684",
+        "symbols/zuluftoeffnung.svg": "sha256-85351ad1a316abd9d51160526c831554f03ea1a0fb5b6bb468bdfddd8c9b44f5"
+      }
     },
     "dk-fire-symbols": {
       "name": {
@@ -2148,6 +2458,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/dk-fire-symbols/"
     },
     "dk-stamps": {
@@ -2163,10 +2474,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/dk-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-90227a82eb72a142c5b7b315fea895eefa39899cb63747982f591d5c0874bccb"
+      }
     },
     "ee-fire-symbols": {
       "name": {
@@ -2180,6 +2495,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/ee-fire-symbols/"
     },
     "ee-stamps": {
@@ -2195,10 +2511,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/ee-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-32c6412a7ca77d29557b103bfc2860284bfbe4dde85e3ecec8cf5f6c9c35d141"
+      }
     },
     "en-steel-profiles": {
       "name": {
@@ -2212,11 +2532,17 @@
       ],
       "scope": "regional",
       "status": "available",
-      "version": "1.4.0",
+      "version": "1.5.0",
+      "license": "repository",
       "path": "collections/en-steel-profiles/",
+      "description": {
+        "en": "Cross-section symbols for European profiles (EN 10365): HEA/HEB/HEM, IPE, UPN, angles, T, SHS/RHS/CHS, plate. Includes a parametric size catalog (parametric.json) with real section tables; apps render sections from the table at true size.",
+        "nl": "Doorsnede-symbolen voor Europese profielen (EN 10365): HEA/HEB/HEM, IPE, UPN, hoekstaal, T, kokers/buis, plaat. Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
+      },
       "standard": "EN 10365",
       "symbolCount": 17,
       "files": [
+        "parametric.json",
         "symbols/angle-elevation.svg",
         "symbols/channel-elevation.svg",
         "symbols/chs.svg",
@@ -2233,9 +2559,28 @@
         "symbols/shs.svg",
         "symbols/t-profile.svg",
         "symbols/tee-elevation.svg",
-        "symbols/upn.svg",
-        "parametric.json"
-      ]
+        "symbols/upn.svg"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-7dfe8c8ba311f17e9dc8c2d8a09ffc955f281ef2d0f2351926aad3689cdae22e",
+        "symbols/angle-elevation.svg": "sha256-6482587663b769892418dadca54a182e014c515864079bf149107f5957447160",
+        "symbols/channel-elevation.svg": "sha256-45a551ce1718bd8c0950909d59c3b4ce645654c6c8971cca98f15a0221268f04",
+        "symbols/chs.svg": "sha256-44c8ae5dd366a48d745727461f4e1f74def93133327df4293e767bf0869d65fd",
+        "symbols/hea.svg": "sha256-38c8a86b008868b6648ec40e1d666dbb1ec0309b5c95c9a790f37d24a4444dc2",
+        "symbols/heb.svg": "sha256-146860287fffa896164748ee0d85decbed03fd1d5b10eec7a6230caeefb78847",
+        "symbols/hem.svg": "sha256-b4ef62bfa809b13fd18f1943df8d30519b79bb67f8fc27e9815cc40a024f60be",
+        "symbols/hollow-section-elevation.svg": "sha256-7808091a891572dc2591d970364265059da8975fcce4fd0dc2c7cf8d350638ae",
+        "symbols/i-beam-elevation.svg": "sha256-effb310d4a431229d9cf7b8d4014d32323d787902d9feeaa16cb157fcad74ea7",
+        "symbols/ipe.svg": "sha256-397809e3b53c896a6d45baaacea634f041bd08703b59611f02808704c19e7705",
+        "symbols/l-equal.svg": "sha256-830bc67c363b6187d90e00ba99ec9d9fd2a94c7238c5a846eb01b03138aebc37",
+        "symbols/l-unequal.svg": "sha256-6ee502212ceafb301443ecf57a0777e3517fbba6b82a15fee7e3afa358309071",
+        "symbols/plate.svg": "sha256-e6978c4384a6b90100dff3e2bd91e79a6acb14c1ee3ebadbd11b4eae2eb8d1f5",
+        "symbols/rhs.svg": "sha256-4925f1d75a0dfb3ce6812df6783405376baf7a86f2d542da66bfeb34a6b1fce4",
+        "symbols/shs.svg": "sha256-98c34703858b9100feae993bc1119e710ba9680c06bf0b3ba7bbe701c70190e8",
+        "symbols/t-profile.svg": "sha256-61768a60ef6a1b7ea8ad7dae7cc7589c424e6bf2e738cda27c39c7448c7b0dc0",
+        "symbols/tee-elevation.svg": "sha256-11f1e20a2efc38011f59826b9f7a218ad07f0850e669c4275d321f4f86bad9c2",
+        "symbols/upn.svg": "sha256-a878978d8251c0486b90a8b62998145d0159d0518b72c85ab2cb27175ca25c59"
+      }
     },
     "es-fire-symbols": {
       "name": {
@@ -2250,6 +2595,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/es-fire-symbols/"
     },
     "es-stamps": {
@@ -2265,10 +2611,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/es-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-28bf97471cdfaa48bd27c50c17a2ef69015bb56f8ae6647f6df1eac6727e8463"
+      }
     },
     "fi-fire-symbols": {
       "name": {
@@ -2282,6 +2632,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/fi-fire-symbols/"
     },
     "fi-stamps": {
@@ -2297,10 +2648,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/fi-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-5804ac2da3504db91b67e2a37b58683f94233f4faf2c513256f66dec909d35a2"
+      }
     },
     "fr-fire-symbols": {
       "name": {
@@ -2315,6 +2670,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/fr-fire-symbols/"
     },
     "fr-stamps": {
@@ -2330,10 +2686,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/fr-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-c2769b54e4d15882b3e794ddb370c5d8441a9b9777259205d9db0eecf756a3ab"
+      }
     },
     "gb-steel-shapes": {
       "name": {
@@ -2348,11 +2708,87 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.1.0",
+      "version": "1.3.0",
+      "license": "repository",
       "path": "collections/gb-steel-shapes/",
+      "description": {
+        "en": "Cross-section and elevation symbols drawn from real section tables (fillets, centre lines). Includes a parametric size catalog (parametric.json) with real section tables; apps render sections from the table at true size.",
+        "nl": "Doorsnede- en aanzichtsymbolen op echte tabelmaten (fillets, hartlijnen). Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
+      },
       "standard": "GB/T 706",
+      "references": [
+        {
+          "title": "Hot-rolled H and T sections (from GB/T 11263-2017), table 1 (handbook extract)",
+          "url": "https://www.mechtool.cn/metalmaterial/metalmaterial_hbeamandtbeam.html"
+        },
+        {
+          "title": "Hot-rolled H and T sections, table 2 (older edition values; same publisher as a, counted as one source)",
+          "url": "https://www.mechtool.cn/metalmaterial/metalmaterial_hotrolledhbeamsandsometbeams.html"
+        },
+        {
+          "title": "GB/T 11263-2017 table",
+          "url": "https://www.164580.com/info_421481.html?pc=1"
+        },
+        {
+          "title": "H-section size table with r",
+          "url": "https://www.scjinshu.com/news/industry/327.html"
+        },
+        {
+          "title": "H-section mass table GB/T 11263-2024 (h, b, tw, tf; no r)",
+          "url": "https://metric-converter.com/zh/calc/h-beam-weight/"
+        },
+        {
+          "title": "H-section table (dimensions only used; its r column is the superseded one)",
+          "url": "https://tools.jinengtisheng.com/h-beam-chart/"
+        },
+        {
+          "title": "GB/T 706-2016 I-beams / channels / equal / unequal angles (4 pages)",
+          "url": "https://www.mechtool.cn/metalmaterial/metalmaterial_Ibeametc2016.html"
+        },
+        {
+          "title": "GB/T 706-2016 I-beams / channels / equal / unequal angles (4 pages)",
+          "url": "https://www.cultoo.net/data-sheet/1373.html"
+        },
+        {
+          "title": "I-beam, channel, angle charts GB/T 706-2016",
+          "url": "https://tools.jinengtisheng.com/i-beam-chart/"
+        },
+        {
+          "title": "I-beam product table",
+          "url": "https://www.langzoholding.com/product/i-beam/"
+        },
+        {
+          "title": "SHS and RHS charts GB/T 6728-2017",
+          "url": "https://tools.jinengtisheng.com/square-pipe-chart/"
+        },
+        {
+          "title": "Cold-drawn square and rectangular tubes GB/T 3094-2012",
+          "url": "https://www.mechtool.cn/metalmaterial/metalmaterial_colddrawnspecial-shapedsteelpipe3094-2012.html"
+        },
+        {
+          "title": "Cold-formed hollow sections GB/T 6728-2017",
+          "url": "https://www.awhouse.art/cold-formed-hollow-section-steel"
+        },
+        {
+          "title": "Square tube mass table",
+          "url": "http://www.wxxsygg.com/shownews.asp?id=886"
+        },
+        {
+          "title": "Square / rectangular tube mass tables",
+          "url": "https://www.gangxiaosuan.com.cn/knowledge/square-tube-weight.html"
+        },
+        {
+          "title": "Seamless tubes GB/T 17395-2008 table 1",
+          "url": "https://www.mechtool.cn/metalmaterial/metalmaterial_steeltube.html"
+        },
+        {
+          "title": "Seamless tube theoretical mass table",
+          "url": "https://www.osgeo.cn/post/0057g"
+        }
+      ],
       "symbolCount": 16,
       "files": [
+        "parametric.json",
         "symbols/angle-elevation.svg",
         "symbols/angle-equal.svg",
         "symbols/angle-unequal.svg",
@@ -2368,9 +2804,27 @@
         "symbols/plate.svg",
         "symbols/rhs.svg",
         "symbols/shs.svg",
-        "symbols/tee-elevation.svg",
-        "parametric.json"
-      ]
+        "symbols/tee-elevation.svg"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-d78a02a02d07f628c14a9953c06943c2640f5bd41a6f325a85c31f273a112d81",
+        "symbols/angle-elevation.svg": "sha256-9933878438ff4933872f267da6418f203e5980e14dadefefb1c05ed74b611b80",
+        "symbols/angle-equal.svg": "sha256-0fdabd00b833ac1f9ae02c69782b949e8aff8ca847876726f8cdd73b00b55862",
+        "symbols/angle-unequal.svg": "sha256-5617ef8ae42f671036df873815e30189875bf20a91b2ef2199d73d63dd39d85b",
+        "symbols/channel-elevation.svg": "sha256-c23d14c7171357fdcfcb651e7d3085ec729a8701333b98fdec16c64a59592ec1",
+        "symbols/channel.svg": "sha256-d4e33779f4fec66b39931bfd70546eaae502ebb67986f324198ff493781fb737",
+        "symbols/chs.svg": "sha256-b37d26647db2cbb960fe9977642110fdc476dcf5785e8cde4975e61ffe03eb02",
+        "symbols/hm-shape.svg": "sha256-4d659f7f725d3c5b012ef52cf383bd54bd917e12c3eef51d8b69c29f7ca8cfb3",
+        "symbols/hn-shape.svg": "sha256-9b57bf5ceef2901243d31d4d238753a1cfb49f8d1fc0e878877948dbbdd21672",
+        "symbols/hollow-section-elevation.svg": "sha256-b1738b52f3a9c062d892f22f9f2a05f792fab04c9b4c45f5245b4bdd8a8135e6",
+        "symbols/hw-shape.svg": "sha256-1653e9dcf8f8ee5cec5f5ca2dfebf7774ae6091cf83a42939ba23dba0a9a7278",
+        "symbols/i-beam-elevation.svg": "sha256-25f6503921ff43bbc5dc13f49eb58b592548b14c12871cbb91aa971a657c366f",
+        "symbols/i-beam.svg": "sha256-a7a7a6b329dea6f379176df2029daf68ce93f351a5a8d43085577d948f85592f",
+        "symbols/plate.svg": "sha256-659a6123017ee42c61e3995ca03ddb74b4157fc867098d916f41c4a7866989b1",
+        "symbols/rhs.svg": "sha256-d65906b0669f69ec71741671ab185563eaa27d6b59b81e9ad8f971fd0b792f76",
+        "symbols/shs.svg": "sha256-7e29f93e052c534683cb36d1d23db1327e818aef7324c229d1f311e4b9ee42fb",
+        "symbols/tee-elevation.svg": "sha256-3edcf40a98c43e1768b624942031d2c8a81a511818a6e45cd651eab5627a5509"
+      }
     },
     "gost-steel-shapes": {
       "name": {
@@ -2385,11 +2839,91 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.1.0",
+      "version": "1.3.0",
+      "license": "repository",
       "path": "collections/gost-steel-shapes/",
+      "description": {
+        "en": "Cross-section and elevation symbols drawn from real section tables (fillets, centre lines). Includes a parametric size catalog (parametric.json) with real section tables; apps render sections from the table at true size.",
+        "nl": "Doorsnede- en aanzichtsymbolen op echte tabelmaten (fillets, hartlijnen). Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
+      },
       "standard": "GOST 8239",
+      "references": [
+        {
+          "title": "GOST 35087-2024 Hot-rolled steel I-beams, table 1 (types B, Sh, K, U)",
+          "url": "https://meganorm.ru/mega_doc/norm_update_04112024/gost_gosudarstvennyj-standart/0/gost_35087-2024_mezhgosudarstvennyy_standart_dvutavry.html"
+        },
+        {
+          "title": "I-beam table GOST 35087-2024 (no r)",
+          "url": "https://romanfink.ru/reference/metalloprokat/dvutavr-gost-35087/"
+        },
+        {
+          "title": "STO ASChM 20-93 I-beam table",
+          "url": "https://engineerum.com/sortament/sto-aschm-20-93/"
+        },
+        {
+          "title": "GOST R 57837-2017 table 1 (same publisher as a, earlier edition)",
+          "url": "https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/2/gost_r_57837-2017_natsionalnyy_standart_rossiyskoy.html"
+        },
+        {
+          "title": "GOST 8239-89",
+          "url": "https://meganorm.ru/Data1/3/3961/index.htm"
+        },
+        {
+          "title": "I-beams GOST 8239-89 / channels GOST 8240-97 / angles GOST 8509-93, GOST 8510-86",
+          "url": "https://isopromat.ru/sopromat/kratkij-spravochnik/dvutavry-stalnye-goracekatanye-gost-8239-89"
+        },
+        {
+          "title": "GOST 8239-89 / 8240-97 / 8509-93 / 8510-86 / 30245 tables",
+          "url": "https://www.metalika.ua/books/spravochnik-po-metalloprokatu/balki-dvutavrovye-po-gost-8239-89-s-uklonom-vnutrennikh-granei-0"
+        },
+        {
+          "title": "GOST 8240-97, tables 2 and 3 (series U and P)",
+          "url": "https://meganorm.ru/Data2/1/4294847/4294847929.htm"
+        },
+        {
+          "title": "GOST 8509-93, table 1",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/5/gost_8509-93_ugolki_stalnye_goryachekatanye_ravnopolochnye.html"
+        },
+        {
+          "title": "Angles GOST 8509-93",
+          "url": "https://romanfink.ru/reference/metalloprokat/ugolok-ravnopolochny/"
+        },
+        {
+          "title": "GOST 8510-86, table 1",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/6/gost_8510-86_st_sev_255-76_gosudarstvennyy_standart_soyuza.html"
+        },
+        {
+          "title": "Angles GOST 8510-86",
+          "url": "https://romanfink.ru/reference/metalloprokat/ugolok-neravnopolochny/"
+        },
+        {
+          "title": "GOST 30245-2012, tables 1 and 2",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/9/gost_30245-2012_mezhgosudarstvennyy_standart_profili_stalnye.html"
+        },
+        {
+          "title": "Hollow section tables GOST 30245",
+          "url": "https://gk-sc.ru/baza-znanij/metalloprokat-spravochnik/sortament-trub/"
+        },
+        {
+          "title": "GOST 10704-91, table 1 (with amendments 1-3)",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_10704-91_mezhgosudarstvennyy_standart_truby_stalnye.html"
+        },
+        {
+          "title": "Round tubes GOST 10704-91, common sizes",
+          "url": "https://romanfink.ru/reference/metalloprokat/truba-kruglaya/"
+        },
+        {
+          "title": "Round tubes, common sizes",
+          "url": "https://gk-sc.ru/baza-znanij/metalloprokat-spravochnik/sortament-trub/"
+        },
+        {
+          "title": "Rolled section tables for students (I-beams GOST 8239-89, channels GOST 8240-89)",
+          "url": "https://www.kubsau.ru/upload/iblock/f56/f56d45200c93be63e57f37b18fe7a884.pdf"
+        }
+      ],
       "symbolCount": 15,
       "files": [
+        "parametric.json",
         "symbols/angle-elevation.svg",
         "symbols/channel-elevation.svg",
         "symbols/chs.svg",
@@ -2404,9 +2938,26 @@
         "symbols/shveller.svg",
         "symbols/tee-elevation.svg",
         "symbols/ugolok-equal.svg",
-        "symbols/ugolok-unequal.svg",
-        "parametric.json"
-      ]
+        "symbols/ugolok-unequal.svg"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-458df3f847f8a82b3445bc4888a98e0d3e7a0565fb6a5d8d27660af16a81c90d",
+        "symbols/angle-elevation.svg": "sha256-010cb144450475c35e0cb9ff745d141e15062003aebbcee067b9d709c97bbd33",
+        "symbols/channel-elevation.svg": "sha256-e1bbd98e8d19842b11f0d568592e90fc2deeb5de5bf6b8c47f2b8527ca4ef882",
+        "symbols/chs.svg": "sha256-b3da989157bbdc065870e106dcc7489d9cf9fe48d58e8fd6397988ac4750695d",
+        "symbols/dvutavr-b.svg": "sha256-0a725c7913115ee48d8b205e3df8c4775dbe565cd5615d0dc3915e2db7793e13",
+        "symbols/dvutavr-k.svg": "sha256-7a078e5ad949e954a172a9ee20934340fa976ef08d73b403a2d5c6f8d7a105d5",
+        "symbols/dvutavr-sh.svg": "sha256-babcf19b607dfdb89e392bd37e7c004ae4f703d3d889abcebc5f1364f8ebb5d2",
+        "symbols/hollow-section-elevation.svg": "sha256-b081753ac0dc3e7e7af02049b5dd751884ce50b5ac6f64a4f74b95057e9d2011",
+        "symbols/i-beam-elevation.svg": "sha256-7cb67fd26b363c1e751c074e5033e45b50f47afe40050b2039389b74e3438eba",
+        "symbols/plate.svg": "sha256-0f0aef69a1f7cb6031b28a09ec5fe768f71a27bb605d4b11d278d3da3d6d0733",
+        "symbols/rhs.svg": "sha256-208964f1016118aa86df2cc0c7c1aa3ab32471d4b44434150b55cb04e9454368",
+        "symbols/shs.svg": "sha256-43fef490fc75b2cf9527809f2cced8c294234a5fb4636717430323a81fe4d477",
+        "symbols/shveller.svg": "sha256-2b1f784bfd5b895948b6ca5ee191eadb2af3b5cc857ccec75fb3c8196b3ec76c",
+        "symbols/tee-elevation.svg": "sha256-27235947e6ff0643f58e82e9f7d31e83bafb1e86488b776bb88d8b354802c40e",
+        "symbols/ugolok-equal.svg": "sha256-bfe2b698083e7150bcf71e9f0abc22c6f5f43d0dd0e6e4b192db11881708cf43",
+        "symbols/ugolok-unequal.svg": "sha256-3e18a58c6a97a3be67292ca05f5ffd78cb734948351645c1a5b70b2fbd3d98e5"
+      }
     },
     "gr-fire-symbols": {
       "name": {
@@ -2420,6 +2971,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/gr-fire-symbols/"
     },
     "gr-stamps": {
@@ -2435,10 +2987,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/gr-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-5550279e5ed5c95f516115d256c3b8471900a102663e427a77b120585c34e4db"
+      }
     },
     "hr-fire-symbols": {
       "name": {
@@ -2452,6 +3008,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/hr-fire-symbols/"
     },
     "hr-stamps": {
@@ -2467,10 +3024,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/hr-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-bd76a7605041e17dc44380f41b02db37367317fcb2ce81a273a5d4f5ac33efb7"
+      }
     },
     "hu-fire-symbols": {
       "name": {
@@ -2484,6 +3045,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/hu-fire-symbols/"
     },
     "hu-stamps": {
@@ -2499,10 +3061,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/hu-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-52ef0dabfe5fbaadbb52bbca2741a749d8267f61712f883e73fb160c30e1a14b"
+      }
     },
     "iec60617-electrical": {
       "name": {
@@ -2515,21 +3081,47 @@
       ],
       "scope": "international",
       "status": "available",
-      "version": "1.0.0",
+      "version": "1.1.0",
+      "license": "repository",
       "path": "collections/iec60617-electrical/",
+      "description": {
+        "en": "Self-drawn curated electrical installation core aligned with IEC 60617 concepts: outlets, switches, lighting, distribution, protection, detection and machines. This is not a reproduction of the complete IEC database.",
+        "nl": "Zelf getekende kernset voor elektrische installaties, afgestemd op IEC 60617-concepten: wandcontactdozen, schakelaars, verlichting, verdeling, beveiliging, detectie en machines. Dit is geen reproductie van de volledige IEC-database."
+      },
       "standard": "IEC 60617",
-      "symbolCount": 20,
+      "standardEdition": "2026 DB",
+      "references": [
+        {
+          "title": "IEC 60617 Database — Graphical symbols for diagrams",
+          "url": "https://webstore.iec.ch/en/publication/2723"
+        }
+      ],
+      "symbolCount": 36,
       "files": [
+        "symbols/battery.svg",
+        "symbols/circuit-breaker.svg",
         "symbols/data-outlet.svg",
         "symbols/dimmer.svg",
         "symbols/distribution-board.svg",
         "symbols/doorbell.svg",
+        "symbols/earth.svg",
+        "symbols/emergency-light.svg",
+        "symbols/fire-alarm-call-point.svg",
         "symbols/fluorescent-luminaire.svg",
+        "symbols/fused-switch.svg",
+        "symbols/generator.svg",
+        "symbols/heat-detector.svg",
+        "symbols/isolator.svg",
         "symbols/junction-box.svg",
         "symbols/light-point.svg",
         "symbols/motion-detector.svg",
+        "symbols/motor-single-phase.svg",
+        "symbols/motor-three-phase.svg",
         "symbols/phone-outlet.svg",
         "symbols/push-button.svg",
+        "symbols/residual-current-device.svg",
+        "symbols/siren.svg",
+        "symbols/smoke-detector.svg",
         "symbols/socket-double.svg",
         "symbols/socket-earthed.svg",
         "symbols/socket-single.svg",
@@ -2538,9 +3130,49 @@
         "symbols/switch-single.svg",
         "symbols/switch-two-way.svg",
         "symbols/thermostat.svg",
+        "symbols/transformer.svg",
         "symbols/tv-outlet.svg",
+        "symbols/visual-alarm-device.svg",
         "symbols/wall-light.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/battery.svg": "sha256-a04e36d37092b86ea3c150a4804639bb3f40aa124ceabaac952e453d073dd486",
+        "symbols/circuit-breaker.svg": "sha256-bb2ae7c41ad2639e765d0ea35329de12f6b5849c2d89a731b7d05c4170a73a96",
+        "symbols/data-outlet.svg": "sha256-fe11900f10f22c0807e08726f1ab05279294f5f48ea7102b5b67be17ca3211bb",
+        "symbols/dimmer.svg": "sha256-6cb288f2e7464bed0682d54d2c55752697aa0d45e765514610ce250f90412f2c",
+        "symbols/distribution-board.svg": "sha256-0e0ab940c13e7401b2530197e17b542492ce424526a995488aafba7587417586",
+        "symbols/doorbell.svg": "sha256-624a707d1bcde669374968310940b56443128473f376b9161148dc2e3c2b9754",
+        "symbols/earth.svg": "sha256-ddbd0a438595722f74baefd9b4a7fc9f93a9b340da45f4d010f290bb0430cd18",
+        "symbols/emergency-light.svg": "sha256-50fa51f705fc6d012b06c15f46b927b0fecd787101c74285b2046a2886e64cdf",
+        "symbols/fire-alarm-call-point.svg": "sha256-fa3446613e64963652e749b4a78b38dc3bbaebca7616159d6777e73716a0ecee",
+        "symbols/fluorescent-luminaire.svg": "sha256-ee73b710ef3c1be4f1d503f46ba5a9e47a53378f7ddff016e02086f08f8c2e3a",
+        "symbols/fused-switch.svg": "sha256-c52afbbd3545ebe56def0ea5c542a66750ae05d4e87e537c2303b7f24128ad4d",
+        "symbols/generator.svg": "sha256-7f119610c2b06343703637ed0d8a7d498a1cbe97076af33c382673b4a4a6b029",
+        "symbols/heat-detector.svg": "sha256-07221041cb3aed801dfa1c7fdbe16afc2f6c5a7ab072c9ab59c3ae3b6223d1c5",
+        "symbols/isolator.svg": "sha256-cdcaaa3e21cb42d224e49d45f1321a496e0c25dfef02f2e19612978e2a49afc4",
+        "symbols/junction-box.svg": "sha256-d5676fecb7cc3e64d541a64b86df7600b5e26a036016b1b84da13def34a93b18",
+        "symbols/light-point.svg": "sha256-7f90dca0c40ea8808f90802906acbcd3f4b9fdead265c3d2910c945d363e18e7",
+        "symbols/motion-detector.svg": "sha256-b33fd779729da5fdfb85d43a2677d780af63038d03b91c7cd8907d2e70875d8e",
+        "symbols/motor-single-phase.svg": "sha256-e02798085d2b59d3a4d63cf6081a6b797bf26faa921d1f8973c18f480d99adc1",
+        "symbols/motor-three-phase.svg": "sha256-8088641b3528411c8bf3051d14257c55fd4009015e2a8c52d5eaaf68f6321c4f",
+        "symbols/phone-outlet.svg": "sha256-a040cde7f23a9f4fa7eb48f7fccc0c14ae098a917d870e27e0e38c7bcb177407",
+        "symbols/push-button.svg": "sha256-ff4269d9fc6d3d9f5c54ed27fc8f305f1f9b892156444cb508812df6e55e5c4f",
+        "symbols/residual-current-device.svg": "sha256-b774677bf340d513c275151313fec056e3c0ebefdc6e938dcbd631e39cab2a5f",
+        "symbols/siren.svg": "sha256-30f029ff7af6d1438076ce723833c38daac8f75a568c019cc9e77382deb012b2",
+        "symbols/smoke-detector.svg": "sha256-072ae2b632879487ca97daf5efa829d7a625075b69d04054f7296c6ea77e8468",
+        "symbols/socket-double.svg": "sha256-3c86f10a6873664e8e6c75c347e0d4904ce7e6d8198495578504812bf2a91917",
+        "symbols/socket-earthed.svg": "sha256-a93b1a112c008a23a2f4a15a61af9edf5a8624e85af2e8ebe65571d026c7673f",
+        "symbols/socket-single.svg": "sha256-ee54f337ea8d5f3d0a80f2cdc6117820049f66a3c4102c786f7c8346b07daa4b",
+        "symbols/spotlight.svg": "sha256-58ab1d3009fc2f0952fc773f81b30113fcb6e47cac3377f02eee18791ee3534c",
+        "symbols/switch-double.svg": "sha256-c2b57c76c72e067d7e3c9309c416edbf90aa04b7342bb0d887205d18eefa0dfd",
+        "symbols/switch-single.svg": "sha256-216bce3218e058afeef68a9cce87c9a03e029fd3c1ca1fa79de45857b5f590e7",
+        "symbols/switch-two-way.svg": "sha256-fb632768ac02fa486d028b480cf20391b49111a26e0681f14d4fd4e550aaba87",
+        "symbols/thermostat.svg": "sha256-a8d44a647be938d12f9fca2bcad9d5481c2ecef6ec6688c83defa0e47d5b256a",
+        "symbols/transformer.svg": "sha256-f5b3ca3c8aa56cec9a3fe17f6ad2c2e323dd65a83af828ce270c43a5f922c80a",
+        "symbols/tv-outlet.svg": "sha256-2e3a78faf2ba7c7dd5c96e3f53d8711822ec0f466788938b15c52113015a74cc",
+        "symbols/visual-alarm-device.svg": "sha256-933312d9e0855d2a4242af50f834e7d9ecccba6a26b8dfcbeb1b2c1317adbea0",
+        "symbols/wall-light.svg": "sha256-d24ec385d46d7bcbc4a29113486766dec250c1a80da89371911a1aaf07e6bdb8"
+      }
     },
     "il-fire-symbols": {
       "name": {
@@ -2555,6 +3187,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/il-fire-symbols/"
     },
     "il-stamps": {
@@ -2570,10 +3203,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/il-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-916269bbd545ad9bfab4cab4063e5f4eb9bcb962ffbccd1ee7d8ab5e4cfd34fa"
+      }
     },
     "in-fire-symbols": {
       "name": {
@@ -2587,7 +3224,11 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/in-fire-symbols/",
+      "description": {
+        "en": "Symbols per the National Building Code of India and common Indian drawing practice."
+      },
       "standard": "National Building Code of India"
     },
     "in-stamps": {
@@ -2602,10 +3243,17 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/in-stamps/",
+      "description": {
+        "en": "English-language stamps as used on Indian drawings, including GOOD FOR CONSTRUCTION (GFC)."
+      },
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-577c471822c2c54591ad8551149cf6ba687040e54979f523ed3ea5c77b23cf05"
+      }
     },
     "is-steel-shapes": {
       "name": {
@@ -2619,11 +3267,79 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.1.0",
+      "version": "1.3.0",
+      "license": "repository",
       "path": "collections/is-steel-shapes/",
+      "description": {
+        "en": "Cross-section and elevation symbols drawn from real section tables (fillets, centre lines). Includes a parametric size catalog (parametric.json) with real section tables; apps render sections from the table at true size.",
+        "nl": "Doorsnede- en aanzichtsymbolen op echte tabelmaten (fillets, hartlijnen). Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
+      },
       "standard": "IS 808",
+      "references": [
+        {
+          "title": "IS 808:1989 (third revision) incl. Amendment 1 (1992), dimension tables",
+          "url": "https://law.resource.org/pub/in/bis/S03/is.808.1989.pdf"
+        },
+        {
+          "title": "Open steel section database (rows labelled IS808_Rev: fourth revision, with IS 12778 merged in)",
+          "url": "https://raw.githubusercontent.com/osdag-admin/Osdag/master/src/osdag/data/ResourceFiles/Database/Intg_osdag.sql"
+        },
+        {
+          "title": "RINL/Vizag mill tables: channels, equal angles",
+          "url": "https://www.steel-insdag.org/SteelSubsections/PDF/RINL/Channel.pdf"
+        },
+        {
+          "title": "JSPL product range beams, columns, channels",
+          "url": "https://www.steel-insdag.org/SteelSubsections/PDF/JSPL/range-hbeams.pdf"
+        },
+        {
+          "title": "IS 12778:2004 parallel flange sections, tables 1 and 2",
+          "url": "https://law.resource.org/pub/in/bis/S03/is.12778.2004.pdf"
+        },
+        {
+          "title": "SAIL parallel flange beams (NPB/WPB) sectional properties",
+          "url": "https://www.steel-insdag.org/InFocusDocs/SAIL-NPB-WPB.pdf"
+        },
+        {
+          "title": "European HE sections datasheet (WPB = HE equivalents)",
+          "url": "https://www.britishsteel.co.uk/wp-content/uploads/2026/02/british-steel-european-he-sections-datasheet.pdf"
+        },
+        {
+          "title": "SAIL equal angles (IISCO and DSP mills)",
+          "url": "https://www.steel-insdag.org/SteelSubsections/PDF/SAIL/IISCO/Equal_Angle.pdf"
+        },
+        {
+          "title": "IS 4923:1997 incl. Amendment 2 (2005), tables 1 and 2",
+          "url": "https://law.resource.org/pub/in/bis/S10/is.4923.1997.pdf"
+        },
+        {
+          "title": "Tata Structura brochure, SHS/RHS/CHS",
+          "url": "https://www.tatasteel.com/media/23759/tata-steel-structura-brochure.pdf"
+        },
+        {
+          "title": "APL Apollo structural product profile Dec 2020 (IS 4923:2017, IS 1161:2014)",
+          "url": "https://aplapollo.com/wp-content/uploads/2020/11/Structural_Product-Profile_Dec_2020.pdf"
+        },
+        {
+          "title": "IS 1161:1998 incl. Amendments 3 (2008) and 4 (2011), table 1",
+          "url": "https://law.resource.org/pub/in/bis/S10/is.1161.1998.pdf"
+        },
+        {
+          "title": "Open section database, tubes (rows labelled IS 1161:2014)",
+          "url": "https://raw.githubusercontent.com/osdag-admin/Osdag/master/src/osdag/data/ResourceFiles/Database/Intg_osdag.sql"
+        },
+        {
+          "title": "SP 6(1):1964 structural steel sections handbook (superseded values, used only to explain old library values and LB 500)",
+          "url": "https://law.resource.org/pub/in/bis/S03/is.sp.6.1.1964.pdf"
+        },
+        {
+          "title": "Tata Structura SHS table (later issue)",
+          "url": "https://www.steel-insdag.org/SteelSubsections/PDF/TATA/Tata_4923.pdf"
+        }
+      ],
       "symbolCount": 15,
       "files": [
+        "parametric.json",
         "symbols/angle-elevation.svg",
         "symbols/channel-elevation.svg",
         "symbols/chs.svg",
@@ -2638,9 +3354,26 @@
         "symbols/plate.svg",
         "symbols/rhs.svg",
         "symbols/shs.svg",
-        "symbols/tee-elevation.svg",
-        "parametric.json"
-      ]
+        "symbols/tee-elevation.svg"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-395646f4121c9c0a93a021cb0c5bea0fd69c53ebca10d33eacb8c97d21e494f6",
+        "symbols/angle-elevation.svg": "sha256-346e735d39d484cef32abd66e545a65bc69d7276e6efaa84609627aa98db6ef8",
+        "symbols/channel-elevation.svg": "sha256-5af9e20c0a752b4414c118cc61b0b6c6fa4cc45c3c1c7cc9c3d957fa94bdc7fb",
+        "symbols/chs.svg": "sha256-885545cde66928a04e96411975ae64f9796af63b601ab58d8c76201f71a0f695",
+        "symbols/hollow-section-elevation.svg": "sha256-e7b1b5e7423535e0de9cc11c61f0b6afb5a997820734c0dcad59e299cfe838bf",
+        "symbols/i-beam-elevation.svg": "sha256-feae2c473becd060555729b0d59cc71cfcc7e81e62f0c4ccfdbf89acbaf2ad54",
+        "symbols/isa-equal.svg": "sha256-550f95616e7d595e072045cc0634b58618fe5970a7fab3dc6d6a7ae8430beaed",
+        "symbols/isa-unequal.svg": "sha256-0542e775cecef73609207aa66e0ed9cdc7b54235d56060df9af8beb0f4b0fdba",
+        "symbols/ishb.svg": "sha256-e4ed5d640c34aaabb1d786b4776e20ca4b6b3f2b4b84124f442635831112c42b",
+        "symbols/ismb.svg": "sha256-7f449b5140a1110d70a85b5faa25a4ab34181215662540fd4dfe0dd6b7fb542a",
+        "symbols/ismc.svg": "sha256-ff88230048004efcabe426a06965b383d9fa48a53df7f75f496ecefe07e87e91",
+        "symbols/isnt-tee.svg": "sha256-bdf60c613094747995bfa365fb0f99c5526a82f16567f553fffda5a51437562c",
+        "symbols/plate.svg": "sha256-ed8d85e0a3a6e3061a56cee6b0a4d831b16b0c2707c018cf3eb95e69c29abfd5",
+        "symbols/rhs.svg": "sha256-6d167664445b9dbc9c0e2c1ca93a47bbbde0be69cb92ac0d4de2a03977780af0",
+        "symbols/shs.svg": "sha256-89c706e69c869bc966c6035bfbf398cf1cc9d2ed91f5428eef44a045544a98a8",
+        "symbols/tee-elevation.svg": "sha256-a173915867f503d494947ade57c68b12d3d3f6a93b51ed86033baa2f762843eb"
+      }
     },
     "iso10628-pid": {
       "name": {
@@ -2654,7 +3387,12 @@
       "scope": "international",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/iso10628-pid/",
+      "description": {
+        "en": "Process flow and P&ID symbols following ISO 10628 conventions: pumps, valves, vessels, exchangers, instruments.",
+        "nl": "Processchema/P&ID-symbolen volgens ISO 10628-conventies: pompen, afsluiters, vaten, warmtewisselaars, instrumenten."
+      },
       "standard": "ISO 10628",
       "symbolCount": 14,
       "files": [
@@ -2672,7 +3410,23 @@
         "symbols/valve-gate.svg",
         "symbols/valve-globe.svg",
         "symbols/vessel-horizontal.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/centrifugal-pump.svg": "sha256-5cd213fb2ef9f5cdb4ca9550f7eab60dbead406c0fb85de50a2881cbcb0e0987",
+        "symbols/column.svg": "sha256-aec4c91aef8ed0e1e8fb23415eb5e4a0e836c5eba59842c8acb57afd0c1fb4aa",
+        "symbols/compressor.svg": "sha256-3b98c7621775422bf300d08d2b591d0f4914096c1d15946df2acf1190de022fe",
+        "symbols/control-valve.svg": "sha256-b57ae709ef6dae2efd474e3454f6389f79d9a658c70111ed0cf2fc61cdf7b034",
+        "symbols/filter.svg": "sha256-171706ac4e623d841729b6e9d92f5b4f7e3f5609f8118cc2fc54a92ff1f46a08",
+        "symbols/heat-exchanger.svg": "sha256-1dcc67b8ac52e9f22ab047cf1f81c5ca3939696731387f1bfafa31359dba5617",
+        "symbols/instrument-indicator.svg": "sha256-2bbe9f6d8896fef94186b53667af0fa8a462ba11fd0e23fad981f16dcfc2ed90",
+        "symbols/tank-vertical.svg": "sha256-489630599ec870cc60ea566f9d13158fb4261318217a207b0edfb2bbac33b1a9",
+        "symbols/valve-ball.svg": "sha256-4986fc30dab40b6bc9267bb3ba914cd156b521d72bff18583dc8d514665082cb",
+        "symbols/valve-butterfly.svg": "sha256-4f19f3e7927d6dd0bf65a01fa5e29cc0c4644380489e056fc7c8e1332a68f920",
+        "symbols/valve-check.svg": "sha256-167901c23e6b91e572f09dfb4ba76201132dce8d58bda08aeca31d177d3534f0",
+        "symbols/valve-gate.svg": "sha256-2da2b90c10f741b8038a2760fe89d56c5e072fd1ece5a5fb82250d964c6a3bc6",
+        "symbols/valve-globe.svg": "sha256-bd0d524c5c62fa23ae504dcb899c4b0a25d1aa258b29227623532184284a2ce2",
+        "symbols/vessel-horizontal.svg": "sha256-d13027b68f3dcc7d438cd5cb8f78b3036d1c840397adccf05fbcb33312e446c6"
+      }
     },
     "iso7010-safety": {
       "name": {
@@ -2686,6 +3440,7 @@
       "scope": "international",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/iso7010-safety/",
       "standard": "ISO 7010",
       "symbolCount": 59,
@@ -2749,7 +3504,68 @@
         "symbols/warning-suspended-load.svg",
         "symbols/warning-toxic.svg",
         "symbols/warning-trip-hazard.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/escape-aed.svg": "sha256-b556a09f9c90ad1c2e91643661e829a1fca4a51bfcf515ff95c00236898045f8",
+        "symbols/escape-assembly-point.svg": "sha256-004b7c84c13b0cb80f6069747f506ea04cbd3a2297a538121056be1970ae7860",
+        "symbols/escape-direction-arrow-45.svg": "sha256-56825c06761712a997cce35d1178e6d3f13c4827f48583bace04dd493b561920",
+        "symbols/escape-direction-arrow.svg": "sha256-7c1913ca619e203a48c7f5b2fd158a8e842868226bb6b2fed188bbb2903d6b8b",
+        "symbols/escape-emergency-phone.svg": "sha256-d94a100eb9ba017a5d6fb09d08ee2d82d9e1b2bf50234d515e50aed17e2d0c51",
+        "symbols/escape-exit-left.svg": "sha256-492b3ab083de7985713337bec718009b13eded5c18504bae6941870bf0a80bdb",
+        "symbols/escape-exit-right.svg": "sha256-760b78e96bd3198e64ca25d414a59b6356ca3f0b09763ed767d0af2744bc11fd",
+        "symbols/escape-eyewash.svg": "sha256-1cfc7a401a7e5ae153c95e066080216f38bcaee8c9000a32b060c33d75f7fce0",
+        "symbols/escape-first-aid.svg": "sha256-af09b80a65fc1a1adf7d9b30a0cbf63e0aaefc9ab060630ed5d6d2a848ceacf2",
+        "symbols/escape-safety-shower.svg": "sha256-1e012667fd814326def5f19d6a7df8298fc433d7b448a964dedd42d1c4072a81",
+        "symbols/escape-stretcher.svg": "sha256-23bbb4ae9c1189e638d58a0d67b6c4b0eaafbf8cab1d25be14018bc7097f78fb",
+        "symbols/fire-alarm-call-point.svg": "sha256-71c8c172d4dc2c5b20bfcbb738e31e262f601c9a7d6faa6ef9a699c781272285",
+        "symbols/fire-direction-arrow.svg": "sha256-aadf4ca7b5e39350811ec702c4a4379b07180df1fa134160c1ce0f6417bdb23a",
+        "symbols/fire-emergency-phone.svg": "sha256-a305cd78b81535f36dc60e70299a3aeaab31b233d685e6fc627eed83ae06c841",
+        "symbols/fire-equipment.svg": "sha256-1790c553bf594bd0f2e7af76bd3434fa8ff97737383829f0e9426973453c2972",
+        "symbols/fire-extinguisher.svg": "sha256-81873e91203bc16e7ed0017d0d57be54bb75e05aac9e29f5d364fb1582e13704",
+        "symbols/fire-hose-reel.svg": "sha256-c8f547ccf14cb103541fe6384e694cf3de25e64a265586bf5d717a9c49f5c776",
+        "symbols/fire-ladder.svg": "sha256-fc9a128a6a7171b3ddb9f54aadb0e4f30eb11b92ca1a68de20df66e0eae3d3cf",
+        "symbols/mandatory-disconnect-power.svg": "sha256-11046c5c299ad063d8027b981c82c78fac1d0adfb282d2c8f1da43b4e4dab73f",
+        "symbols/mandatory-ear-protection.svg": "sha256-114c16530a5b6a09c23980f013766559cdbd7283eabde5ce77fd349eec0e30b6",
+        "symbols/mandatory-eye-protection.svg": "sha256-406f0432d4686e444ee7b37ddc76d9f0e86ba4b0a44cb89d73412358cdc0338e",
+        "symbols/mandatory-face-mask.svg": "sha256-536a4382315374f0a5faf4ff7bba35ac74d1edd0f5f9b25c881b9ad55ca788e5",
+        "symbols/mandatory-general.svg": "sha256-c88a2f648a96d2ffa2cffc7cfc40eb5a1b2db6f93051908ad0a0b58256cb8003",
+        "symbols/mandatory-head-protection.svg": "sha256-721a3371504874f2b2332e63f7388c27b6cf8f633e993b167c2863224a933c09",
+        "symbols/mandatory-high-visibility.svg": "sha256-8cc1e93ff5aaf433e72c4169df9ecad15c3e6d43a86c9ed3cd1177258bdce12e",
+        "symbols/mandatory-protective-clothing.svg": "sha256-65b185a47b6f9cba41828543e64925e71c3a00c580749ec5b11b2461414dd2ac",
+        "symbols/mandatory-protective-gloves.svg": "sha256-280c1d0cf20fe45052dbc72c7df2ed5eb033dcd3b82bb957acbb7a38da35a8c5",
+        "symbols/mandatory-refer-to-manual.svg": "sha256-11558471bac597248493dcdcb2b95e4cd7489a77470362db73ac8086c20f9316",
+        "symbols/mandatory-safety-footwear.svg": "sha256-e686eb12cbaf9935cf3d4935e36e97a0e6aca2401a3affca72839bf20f199667",
+        "symbols/mandatory-safety-harness.svg": "sha256-64a65f770af41b06c7d02992bbf952c53f4aa2a489afd85952f5c667f1dfb220",
+        "symbols/mandatory-wash-hands.svg": "sha256-e1de06bdb0762fa78b57e77be842580306e6cb6ba933ed377331779032bc463e",
+        "symbols/prohibition-do-not-touch.svg": "sha256-5550def99892a3deaabc55dc5a77b3f86066d02fec2836ff2fb6b8770bea7936",
+        "symbols/prohibition-no-dogs.svg": "sha256-5a7f7beb6e84df85c1222f9d20cc26320f92560c3f25e7c88790e11b88e9cc4b",
+        "symbols/prohibition-no-eating-drinking.svg": "sha256-ac0e6468f4a24936efeebcff33226a1f614ece4ed9ca180e7ba65c84b5982f3c",
+        "symbols/prohibition-no-forklifts.svg": "sha256-35d69a8f832699fdfad27f7287769f0fd87cb2a9525e77cbcd9dbef9d3765737",
+        "symbols/prohibition-no-mobile-phones.svg": "sha256-905e2faed24f18f824116058cca9f988273945cea374007a9ba42f8eba90e3ca",
+        "symbols/prohibition-no-open-flame.svg": "sha256-2680abf7ccf5f945ae3c08d0fc3076b768442681f3079433a96d443c67857f6f",
+        "symbols/prohibition-no-pedestrians.svg": "sha256-2b7c75f01ebe6ddbad6fa51569df131cfe8d7d62de3a9f740421289f20e8730d",
+        "symbols/prohibition-no-photography.svg": "sha256-925596d18d7ea2b0dec5b7e7c38dd4af79d12654489027e25fed6c5539331853",
+        "symbols/prohibition-no-smoking.svg": "sha256-1769ad0cadfcef22da71346aa9c3268c46ae19f39d5009cc355e7254b9229991",
+        "symbols/prohibition-no-water-extinguishing.svg": "sha256-70b8e8cff2a6108d481a37885f848a3cb12d71584651774fa262fc096a2de0e2",
+        "symbols/warning-biohazard.svg": "sha256-f028d0ec870ef55f78bbf115acf5b48245214f7bf35d21bf26d0629200771263",
+        "symbols/warning-corrosive.svg": "sha256-bac4eced2776e940fe636ae507cb03aa9cac68cf0300cd4845b9e81d05ef5a5c",
+        "symbols/warning-electricity.svg": "sha256-ff970907a9de763ce5a728909dfd82949f0419352de8c8ad7898559828826ed2",
+        "symbols/warning-explosive.svg": "sha256-b9bd834a908d907c657f36d31106e37e5a261bb9cd692c2f0828bfdddade16ff",
+        "symbols/warning-fall-hazard.svg": "sha256-77104a169a34ef4d3827ae852341e0e53d778fd00a6d8fade5a1884ce2c7b513",
+        "symbols/warning-flammable.svg": "sha256-3155eba7a7b5fa723f0a3ec7f734da3f6677aece38d8015d831107666bca369b",
+        "symbols/warning-forklifts.svg": "sha256-ab71d3e5111490dd5ccbf0a4c5a81741786dbcaae515bf5e9bfd070c03a4cfbe",
+        "symbols/warning-general.svg": "sha256-4713464abee3b2c552048b8a181e8b741ca3c5c963a1a7010255354fd2413bf7",
+        "symbols/warning-hot-surface.svg": "sha256-fb0c2d5d22947acfc02bb94bdc5431866f237587552fdc73f4215cf9cc2bece7",
+        "symbols/warning-laser.svg": "sha256-dc8110e79af5c5479d68831be85a927adaf210b6060d0061095ee3e09b924639",
+        "symbols/warning-low-temperature.svg": "sha256-fea258ec1892f58ddbfbe23ff80f583d65c8cd94278d3f07f8f15a1353777120",
+        "symbols/warning-magnetic-field.svg": "sha256-3d6511498d52ccce2269c77f20753bbec3fcc254d776bf14014ccac74e40ab5f",
+        "symbols/warning-non-ionising-radiation.svg": "sha256-48dc88522ec054231583b841ff1a719ea814b72a692ac63e4858f7671e23a298",
+        "symbols/warning-radioactive.svg": "sha256-6b3e878a73a623307f549ce84bd065548931ed547917efc0dd63c81a516f0478",
+        "symbols/warning-slippery.svg": "sha256-93b6e1b92f37261a2c17ed14176aca45694c7489e871518e7feb6c465fa5d151",
+        "symbols/warning-suspended-load.svg": "sha256-9bf2f7082253b44fe726f04a1c605a3c797842c646853906d03c0f283f008799",
+        "symbols/warning-toxic.svg": "sha256-49e4827b4218c4041aa6ac8a7e0618001f2635efddbd779fbd4157e5a0350635",
+        "symbols/warning-trip-hazard.svg": "sha256-ba36c5c9867a98ef303fd0b4e9666be1399b13d024058a28f77f3b4b631027fc"
+      }
     },
     "it-fire-symbols": {
       "name": {
@@ -2764,6 +3580,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/it-fire-symbols/"
     },
     "it-stamps": {
@@ -2779,10 +3596,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/it-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-d6d4788af8c1db7290652fed52de9731151f082777dab5324f24d6a0d371eeed"
+      }
     },
     "jis-steel-shapes": {
       "name": {
@@ -2797,11 +3618,17 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.1.0",
+      "version": "1.2.0",
+      "license": "repository",
       "path": "collections/jis-steel-shapes/",
+      "description": {
+        "en": "Cross-section and elevation symbols drawn from real section tables (fillets, centre lines). Includes a parametric size catalog (parametric.json) with real section tables; apps render sections from the table at true size.",
+        "nl": "Doorsnede- en aanzichtsymbolen op echte tabelmaten (fillets, hartlijnen). Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
+      },
       "standard": "JIS G 3192",
       "symbolCount": 16,
       "files": [
+        "parametric.json",
         "symbols/angle-elevation.svg",
         "symbols/angle-equal.svg",
         "symbols/angle-unequal.svg",
@@ -2817,9 +3644,27 @@
         "symbols/plate.svg",
         "symbols/rhs.svg",
         "symbols/shs.svg",
-        "symbols/tee-elevation.svg",
-        "parametric.json"
-      ]
+        "symbols/tee-elevation.svg"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-70636deb49376c74e6d0f47ba621e6a547b526ef2bcd8c85c63077da41079d4f",
+        "symbols/angle-elevation.svg": "sha256-2a9bf22ca68c05abf9ec86b97f08916fe3b8cc1da9481fec42aca38c945619b7",
+        "symbols/angle-equal.svg": "sha256-67b99933aa8575c7f7ada4eaa3ded758e1f7e89c6bb114476355844c38c80b68",
+        "symbols/angle-unequal.svg": "sha256-a179e197400b3c0a5bcf3939842655e019da88af2d2a11c4cde648ba7654121a",
+        "symbols/channel-elevation.svg": "sha256-717f10effcc25b34c56b354416c466f6479a31a771d2a3dd9b6bb5e1b80b9330",
+        "symbols/channel.svg": "sha256-6b25ba6d1fdc4b9e7d6d704ae9bdd7111fe9a56af61fb27ac08ebbd72f6130a7",
+        "symbols/chs.svg": "sha256-88ce3c9dfbd814acb40432aa5ee90bea93972e48b4a946e8406034398eed9ffa",
+        "symbols/ct-tee.svg": "sha256-edfdcc7ee7edf36bb2b1ca324b07c4751b4ec825539d9d9f759c5fd5045442e9",
+        "symbols/h-shape-narrow.svg": "sha256-54c19de2da17461c07ff471851f35686ce2b46b3bd283ff91391caf208b9ba35",
+        "symbols/h-shape-wide.svg": "sha256-9822bcf3c4b470c19a41dc2b7f8996376dfbd0b04f8f60658ec82bb21366a977",
+        "symbols/hollow-section-elevation.svg": "sha256-f897db5ee825547270a8c312750fef1d2b1193b491a02e4a7bde351f40d0a4c3",
+        "symbols/i-beam-elevation.svg": "sha256-e8fc7e63287a77d05fa79339481d426cd2ebd9cbe73e039c926f7ff00316db21",
+        "symbols/i-beam.svg": "sha256-220830ff5dd1ac97c6574b5faf68c08cf87227f658b34ec577e874ec4adf42ce",
+        "symbols/plate.svg": "sha256-6d099d0111cb9d84b6a86cae61b10110ee97e94ed7f6efad683372a0b45e4809",
+        "symbols/rhs.svg": "sha256-d76d0d1e7788e61934a7968c19c4a61d9381801b25fc33ecd7696295b668ead7",
+        "symbols/shs.svg": "sha256-5e64ab30851ef5522532cf11034255a317cfe98f5555fb1fd9b9c125d94124c5",
+        "symbols/tee-elevation.svg": "sha256-183938a6852182608a48d26d2f2e96fa660edfee8e05d2bc0a37861ada00a889"
+      }
     },
     "jp-electrical": {
       "name": {
@@ -2833,8 +3678,13 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.0.0",
+      "version": "1.1.0",
+      "license": "repository",
       "path": "collections/jp-electrical/",
+      "description": {
+        "en": "Japanese electrical floor-plan symbols: filled-dot switches, outlets, distribution boards.",
+        "nl": "Japanse elektra-plattegrondsymbolen: gevulde-punt-schakelaars, outlets, verdeelborden."
+      },
       "standard": "JIS C 0303",
       "symbolCount": 14,
       "files": [
@@ -2852,7 +3702,23 @@
         "symbols/switch-3way.svg",
         "symbols/switch.svg",
         "symbols/tv-outlet.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/aircon-outlet.svg": "sha256-31fdbdb9e3f0cc580a22005bd215e376f14c4cea07eda78ab32df6c6984c8c25",
+        "symbols/ceiling-light.svg": "sha256-cf4e5fa8f74cd6e7c40eba3e0cd1b3674e32acb23c461c038685c0bcc71a77a3",
+        "symbols/distribution-board.svg": "sha256-22abed9502b73a9f4b49b0a2304d16dadf9f30e56f12aa4cd88111dfc8d50470",
+        "symbols/doorbell.svg": "sha256-f9e55366af81b0d0f95011eda9e273edbaa39517951d824b98f2f021ef0b97ed",
+        "symbols/downlight.svg": "sha256-daed8d162e56fe30b0e47197dddebe08bfdae9625d4f11e9334797db479b2106",
+        "symbols/fluorescent.svg": "sha256-ca13af5eae264b2989568ecd63c961b1435edd2cf755e96c93fab33446010edb",
+        "symbols/junction-box.svg": "sha256-6ca6f48de6544c049c2aec060311804e1dba267c368a560a387739c5882fc399",
+        "symbols/outlet-double.svg": "sha256-d5c0a8991694c74925735e125907bde682b094a866da5af10829c9128f6c24c6",
+        "symbols/outlet-earthed.svg": "sha256-f04832cb48379763dd8f04bab5522a923ab6e59f9cdb387d133909f0f0d8f80e",
+        "symbols/outlet.svg": "sha256-261efdb38cc84235559e35c7df9255108012d75a35b94c9646fb1ef574322daa",
+        "symbols/phone-outlet.svg": "sha256-c265aa20ae485c4bdbfa289d533bc36b2d33537443dc1afeb7983be9d99a2cf0",
+        "symbols/switch-3way.svg": "sha256-898d45fda55348a4fba4727c1e77164ceec035827dab958ebc048081113f9111",
+        "symbols/switch.svg": "sha256-0cd9f13671e78d2bbf493b9e401adb63742da18f8f7940ebed640d18ad4d219f",
+        "symbols/tv-outlet.svg": "sha256-8e1932574e888f2af8ed51a014523fa49aa7d53321eaa8fdff79aeb3cddf5f01"
+      }
     },
     "jp-fire-symbols": {
       "name": {
@@ -2867,6 +3733,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/jp-fire-symbols/"
     },
     "jp-stamps": {
@@ -2882,10 +3749,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/jp-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-7d3b1cb528b29430e2a3c3c0b1ececf4d890a419c63a6adea72ddf95287928a1"
+      }
     },
     "kr-fire-symbols": {
       "name": {
@@ -2900,6 +3771,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/kr-fire-symbols/"
     },
     "kr-stamps": {
@@ -2915,10 +3787,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/kr-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-460994344181e3d0f54ff4eb0c341e270db7229344c36bd0aaffa752e4fda283"
+      }
     },
     "ks-steel-shapes": {
       "name": {
@@ -2933,11 +3809,17 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.1.0",
+      "version": "1.2.0",
+      "license": "repository",
       "path": "collections/ks-steel-shapes/",
+      "description": {
+        "en": "Cross-section and elevation symbols drawn from real section tables (fillets, centre lines). Includes a parametric size catalog (parametric.json) with real section tables; apps render sections from the table at true size.",
+        "nl": "Doorsnede- en aanzichtsymbolen op echte tabelmaten (fillets, hartlijnen). Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
+      },
       "standard": "KS D 3502",
       "symbolCount": 15,
       "files": [
+        "parametric.json",
         "symbols/angle-elevation.svg",
         "symbols/angle-equal.svg",
         "symbols/angle-unequal.svg",
@@ -2952,9 +3834,26 @@
         "symbols/plate.svg",
         "symbols/rhs.svg",
         "symbols/shs.svg",
-        "symbols/tee-elevation.svg",
-        "parametric.json"
-      ]
+        "symbols/tee-elevation.svg"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-589cde94e53983eb940fcba20a59c5122bad536ee028577bbfe40c0cdff07232",
+        "symbols/angle-elevation.svg": "sha256-c75898c37ef00f8ab10ed62403fa7be9392c176a27a3723c4e246d9f5d523eb2",
+        "symbols/angle-equal.svg": "sha256-53a070925bee99eb17cad3f28776eff264ee22a607e1a75c9205e0dcad14253e",
+        "symbols/angle-unequal.svg": "sha256-cdba72ca415abb8623000afeb33b4393c4bcf83f417e5acb0fd0e8dd32031178",
+        "symbols/channel-elevation.svg": "sha256-91c6aa5a8fa839d10f507f4e803303a8d4520eca9e1e31a8f1d86886e79a7785",
+        "symbols/channel.svg": "sha256-0f1e2da01bb0737ec0cc495d7b95bf6a676d4c98200c08ae34c280145d7f34d0",
+        "symbols/chs.svg": "sha256-529e6f8c1a7462ec873bfafce6e86ee83998bb8e9376e2cc144a17e420d32aef",
+        "symbols/h-shape-narrow.svg": "sha256-78337d72bd3c316c7524d61c3e1e31eaeaf5867b08c4f79c8157d24232a0d72a",
+        "symbols/h-shape-wide.svg": "sha256-20a04ceaeb8fa8638c4211bb21dcb7059b0a560b981cb49ddbf15a24dc77f510",
+        "symbols/hollow-section-elevation.svg": "sha256-e595c005a21b9e2eae029a9269d0aa2b61f92659f82997bdeac15b21bebdba32",
+        "symbols/i-beam-elevation.svg": "sha256-b871c42cfea887c6f0993e91133589329c5d3c78eb5c74d9288bfafad0b4b050",
+        "symbols/i-beam.svg": "sha256-4ecb14283f31c7f95e4cf5d5366bc56594d065477a9086a0cf1461f93916e695",
+        "symbols/plate.svg": "sha256-72554f0332d5a24d1ff763fc2f46cc4668d60f5939debc541642b3c6003ca01b",
+        "symbols/rhs.svg": "sha256-7c7f63a6af07f1f60eb51877e79a3bb69a9274a7083bed676661ad0bf2e35ed0",
+        "symbols/shs.svg": "sha256-9c2b28775cefe91306d4a23c2133e32e181883e358dac10a22af166fade72b6d",
+        "symbols/tee-elevation.svg": "sha256-c4d726ed69984a6d0463c9541281c75201807d51e15e6991c87322f416ca36d1"
+      }
     },
     "lt-fire-symbols": {
       "name": {
@@ -2968,6 +3867,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/lt-fire-symbols/"
     },
     "lt-stamps": {
@@ -2983,10 +3883,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/lt-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-8fddb04ffb3cfdfefd21f3de6e75e901718782f53489b1ab141c60e50fe33c13"
+      }
     },
     "lv-fire-symbols": {
       "name": {
@@ -3000,6 +3904,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/lv-fire-symbols/"
     },
     "lv-stamps": {
@@ -3015,10 +3920,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/lv-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-fcdfd7497a9822ee2582b33be5a8473eaf88c3f17f63690720873340a48e6770"
+      }
     },
     "nen1414-fire": {
       "name": {
@@ -3032,7 +3941,12 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/nen1414-fire/",
+      "description": {
+        "en": "Core set of Dutch fire safety drawing symbols (NEN 1414 terminology), drawn from scratch. The full legacy set from the app migrates here incrementally.",
+        "nl": "Kernset Nederlandse brandveiligheidssymbolen (NEN 1414-terminologie), zelf getekend. De volledige set uit de app migreert hier stapsgewijs naartoe."
+      },
       "standard": "NEN 1414",
       "symbolCount": 32,
       "files": [
@@ -3068,7 +3982,41 @@
         "symbols/vlammelder.svg",
         "symbols/vluchtwegaanduiding.svg",
         "symbols/wandhydrant.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/aed.svg": "sha256-023b96eea54e414050e4149e6fdc6cbd9f4ff0d573a2662d048ff82fe43ee4b9",
+        "symbols/anti-paniekverlichting.svg": "sha256-bb50b3418fd79935372e2c6b373545b3144175c0a2eed8bd2676dd218a3b6b48",
+        "symbols/blustoestel.svg": "sha256-83f42b435c1aaa52d4d128f0c854a37c055a794467cd5dc9dd5bfee2ccfd99ce",
+        "symbols/brandklep.svg": "sha256-89af12ad5b494795475943ece34f96bfe1a5c7da496ca356a72f778d4277b1ab",
+        "symbols/brandmeldcentrale.svg": "sha256-a45f956b5ac6dcf6b01271a461a638b68bcd3c2aefc102d3676ca839bbc207eb",
+        "symbols/brandslanghaspel.svg": "sha256-7ed962d383ec6fa4ed9f072b1e1635260e83241e375a8e80bc886a86c59e3d95",
+        "symbols/brandweeringang.svg": "sha256-a9fcfe8f6b8a08d5208b7cea6884e299518277ac83ccaab3a796f20586665e20",
+        "symbols/brandweerpaneel.svg": "sha256-05907a65bf21724f0db3666236945f308e2adf75ca060d3924103e10725db17e",
+        "symbols/co2-blusinstallatie.svg": "sha256-f90744930d4a9ea0605b063cb470a147377350d888a101d6b41f9c3e18db2cda",
+        "symbols/deurdranger.svg": "sha256-dced38673f517fdedd81e5903f21ba0409d2f842ee304bab6271bd3bccc29445",
+        "symbols/droge-blusleiding.svg": "sha256-16c743c6eb1c5fde679768e8a584fb22be1bb4d31f2885ba0706f9f82ad9536f",
+        "symbols/ehbo-post.svg": "sha256-e8b0749c10d38b075358dfd6690c64347d78211903c890239238f81b45f8092d",
+        "symbols/flitslicht.svg": "sha256-7fbbec2472f638c366670f0bf3c616049dc1034510feae44ca79a35d836537a0",
+        "symbols/handbrandmelder.svg": "sha256-b6df738665e832c1b6d566938aa9bd07c6f757730298d90bdcbe0e24cfb096f1",
+        "symbols/multisensormelder.svg": "sha256-cfadda5ee7c527db96b3fa7f0d7fb56ec8cb861aadc05c81a9318fc214e6ed6c",
+        "symbols/nooddeur.svg": "sha256-dc11f641e8e20c90cd908e01048854fb50ef22b60d0a75e2fe028e3c0105ccf9",
+        "symbols/noodverlichting.svg": "sha256-2b5fdffb0834958b277a3eceb5a948d943cc47efa824836adb9b28d75c29d28f",
+        "symbols/ontruimingsalarm.svg": "sha256-8e63007f81c59872ddebfedbd24a75a8039bd2913a0c5ecb5b5613f518f191b5",
+        "symbols/overdrukinstallatie.svg": "sha256-4eaa4efd3b5266e28249d1ca2c463d97ffe6b536193283887a66f6749ab932fc",
+        "symbols/rookklep.svg": "sha256-6728015b7e5ee08e099fa1c40ddd3ab0534364dcc8e18c9d485b426f9efe921d",
+        "symbols/rookluik.svg": "sha256-bd2d09415b86cd852611c3ec91bd12bc7ccf9ea1d034fcf6688cd14dddd2d827",
+        "symbols/rookmelder.svg": "sha256-0c49195f6ad65f595211d0def4f5d9433a883cba82035852759fed1b736edfeb",
+        "symbols/rwa-bediening.svg": "sha256-382dca28ce4e1e4a49edeb229bd86c75ce3205327283cbd22f03d5b7e1b607ef",
+        "symbols/schuimblusinstallatie.svg": "sha256-4da09ac853dd957402eccbb7e6aead83149e4f25ace29f3caddbec7d4139096c",
+        "symbols/sirene.svg": "sha256-777f4ff375adcfbe6eac3366ed55cb64331754bce6b27f52bfb3bc86e4d3d9e7",
+        "symbols/sprinklerinstallatie.svg": "sha256-9288ed8f825986635fe29b279487d61cb9799c1262153dddde377017ae1c6ceb",
+        "symbols/sprinklerkop-hangend.svg": "sha256-ff7c010699636abcdc080967e420cd165ed28258b43089a2a84179c877e1b739",
+        "symbols/thermische-melder.svg": "sha256-7782c6ec1746d115017517246a6d8cd91ebf199b580370c1ca43d8b0ffab8b16",
+        "symbols/verzamelplaats.svg": "sha256-c83f58d56ba1cd6cc141cc3a9bdf90d7c2cacc419c7c83019ea6f125fffa1083",
+        "symbols/vlammelder.svg": "sha256-7bf1b77a5a501adb2ab76b2d49eed631c1799466b941a4f250093aec77c01837",
+        "symbols/vluchtwegaanduiding.svg": "sha256-c28d6115e5723187fb5b838aef28f108b195ebbf550d4b93a15acc11af185f39",
+        "symbols/wandhydrant.svg": "sha256-b6977a0b5d5964327728dc908ac1e1e2396a4e6938a06f9420772f0b61eb0684"
+      }
     },
     "nfpa170-fire": {
       "name": {
@@ -3082,6 +4030,7 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/nfpa170-fire/",
       "standard": "NFPA 170",
       "symbolCount": 31,
@@ -3117,7 +4066,40 @@
         "symbols/sprinkler-upright.svg",
         "symbols/standpipe-connection.svg",
         "symbols/strobe.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/area-of-refuge.svg": "sha256-ebe3af4ba50f68784aaad981c989629288bff152af29b3ba3bba56c7b1ca6089",
+        "symbols/backflow-preventer.svg": "sha256-c9da782ff5883c9df1c090e0cee5db29414adbe7158db7e8b820c904faf0a8f4",
+        "symbols/beam-detector.svg": "sha256-99341e1147af90a4947d7e4b58ab5acffd3e2adedba940b54bffa9ad8538bc80",
+        "symbols/duct-smoke-detector.svg": "sha256-61d9cb76617b6235485d07a3ea89cd4c96742ff749d9a49fe7241be5dac93bd7",
+        "symbols/emergency-light.svg": "sha256-25e2d6cf5de3b4492005e7d5f03b187cafa302712608c9d4f4bd8813f952af5c",
+        "symbols/exit-sign.svg": "sha256-d499c816fa4391a0f0f7e87b14f2b656af11bfa2368a4a056652ff7926ac4889",
+        "symbols/fire-alarm-bell.svg": "sha256-16a9eded882e9516c28551ed64c7f8d21be91b82f5316c27c6084a5443c644dc",
+        "symbols/fire-alarm-control-panel.svg": "sha256-20a31b1b977f9005975c508c8d895fae3cb4e24c02bad12a2db09987e7a221ce",
+        "symbols/fire-alarm-horn.svg": "sha256-d9df3046e2c44fbf1bf95e609378c646d979d161d078afdab876a246c5c363a2",
+        "symbols/fire-alarm-speaker.svg": "sha256-dbaf8e8c81cd7f49357ffec8db3fadedee6221abaf2565656ec65a349c1da709",
+        "symbols/fire-department-connection.svg": "sha256-91eb04e2de44aec8405cb70d9339a780e595ad4ebfb435c6d8adb8d87146a6c2",
+        "symbols/fire-extinguisher-cabinet.svg": "sha256-902332a20ed1e6298432b121bdd0338584500125daae7e6e1af2c9dcac9040e0",
+        "symbols/fire-extinguisher.svg": "sha256-0a172d4a2933fcc53c1dbd4732f1347c2e2903ecc1b49d8c9a29d0194a2bea1d",
+        "symbols/fire-hose-valve.svg": "sha256-35ac555c5b233abd597c0116c8833b95c9f0a06d1e9d03a122ba9a72d873b238",
+        "symbols/fire-hydrant.svg": "sha256-0aa9a70b038d869fe36982667b3776513686bfb6956655b9865df39c44e2c11d",
+        "symbols/fire-rated-door.svg": "sha256-1f8fb89091e11085ae721571d78e6e6feb9818f4c6030a74d8b1cd6e3d5c9672",
+        "symbols/fire-smoke-damper.svg": "sha256-236ad1d384e97b1d7cd6a4fedfb03729795741a87a22237ece942db06e8c9779",
+        "symbols/gas-shutoff-valve.svg": "sha256-3359253dcc82f2272fe941eccb22f73a7369692969041a943e6712146c24ee84",
+        "symbols/heat-detector.svg": "sha256-2a71807bb54ea6fe6d9749e70f7b823fd4b298878a81960a115a49e3e7b7feea",
+        "symbols/horn-strobe.svg": "sha256-e69b62a28f2fcbdc5087273a70f3d0b364c148305be6110cb78ee6e5f0671d8f",
+        "symbols/key-box.svg": "sha256-afe3131eb89359c246c529bd68b829f638f528a2c2bc37ec6c102da5de32a195",
+        "symbols/manual-pull-station.svg": "sha256-d65f0a6ba8bdf21cac16bfee29955de2a33cd4b68dda09ff37d5503df6e30669",
+        "symbols/post-indicator-valve.svg": "sha256-bb3662f8c9c33b7fcc2e2ef0b84a3f71d568ae4548b60e0c8406d89c185ad568",
+        "symbols/remote-annunciator.svg": "sha256-305a907de22dcc2995cbdcef73238237c3e84f376dab9cbfcdf8e05add7f193d",
+        "symbols/smoke-detector.svg": "sha256-1df47463b63f32dd96e9104ea80a83713bfa36eb9413b2eeeff70b959e9482a0",
+        "symbols/sprinkler-pendent.svg": "sha256-ff7c010699636abcdc080967e420cd165ed28258b43089a2a84179c877e1b739",
+        "symbols/sprinkler-riser.svg": "sha256-518d29cce7649d07c649e5e02e895c3465c0a4ae02f677b33132969e8ecf3854",
+        "symbols/sprinkler-sidewall.svg": "sha256-cce6f5efdde68b27958e014f36d284996f4d9508e7356c315280c55093c5f3a4",
+        "symbols/sprinkler-upright.svg": "sha256-4f33419c6d96b6f2bc90f5c94ead8ebe9b59b56da64f8604de200dc43d048405",
+        "symbols/standpipe-connection.svg": "sha256-073a409b892df22f72fb5ef60a0c16e73b95f777af1d6be889ebf3c27656f04f",
+        "symbols/strobe.svg": "sha256-57adf85e43e8c9747777f82f39d0045e6f7b529ff5737a89e0c2b2f9f1097f58"
+      }
     },
     "nl-drafting-parametric": {
       "name": {
@@ -3131,6 +4113,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/nl-drafting-parametric/"
     },
     "nl-electrical": {
@@ -3144,8 +4127,13 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.0.0",
+      "version": "1.1.0",
+      "license": "repository",
       "path": "collections/nl-electrical/",
+      "description": {
+        "en": "Dutch installation-drawing legend symbols, including loze leiding, meterkast and CAI.",
+        "nl": "Nederlandse renvooi-symbolen voor installatietekeningen, incl. loze leiding, meterkast en CAI."
+      },
       "symbolCount": 19,
       "files": [
         "symbols/beldrukker.svg",
@@ -3167,7 +4155,28 @@
         "symbols/wcd-randaarde.svg",
         "symbols/wcd-spatwaterdicht.svg",
         "symbols/wisselschakelaar.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/beldrukker.svg": "sha256-6b3708bc536f9013930b72af901215dfe189bd1ef279eae3d04c2025ad721cb9",
+        "symbols/cai-aansluiting.svg": "sha256-0be0d5ed2a91d2d8e1aa2c3571bf329d50061d47077c30a95b2e71005d00db4d",
+        "symbols/data-aansluiting.svg": "sha256-d6959b9b0f76fdd7c12bd0f7e4d39bb4f0819e1c7312598347986bea625033b4",
+        "symbols/dimmer.svg": "sha256-f4b2c1012fb790079401ee21638adb5fbe69f907a2d91b9da6d7c9083bf39135",
+        "symbols/krachtaansluiting.svg": "sha256-b3edefe925018e6d7ea8bba20838279fc3fd13211204503c87ebeb80dd452bd2",
+        "symbols/kruisschakelaar.svg": "sha256-d33a3e137aa73bf46bb2fd35dde6d90591e83bd5249da2c5289ac2a918dbc4e0",
+        "symbols/lichtpunt-plafond.svg": "sha256-773aaf56332b98bb71537dabc96810dd817e6a157c205065423d0e96050cd4d9",
+        "symbols/lichtpunt-wand.svg": "sha256-21cd449137d01a2f7fabaf1f4dd441d5ab3d69d81490e88e9e69cd513adc7e28",
+        "symbols/loze-leiding.svg": "sha256-222c829cf1a5dcbd87170b0938e4d6ab958e625a258f54b682c77f7a626041c3",
+        "symbols/meterkast.svg": "sha256-c2495b26333a7d17e3c4d575c760dc19a5b754e8d02193143c17bdee5c02063d",
+        "symbols/schakelaar-enkelpolig.svg": "sha256-cd066220e7f2ba501666a3a45329424b632a70b0219276e0118f97d90306666b",
+        "symbols/schel.svg": "sha256-89673b14e231238217727e0716485628297cc27304cf85494f2a379c86a01d4e",
+        "symbols/serieschakelaar.svg": "sha256-fd159e2ee46567370a50191ac5fd8fab2846acd43964e8730db58b2bf464894a",
+        "symbols/tl-armatuur.svg": "sha256-8e62e7239627145b2fa7952943260fa5d0eada464b7a4f146efa74e9af39b777",
+        "symbols/wcd-dubbel.svg": "sha256-28b33861828f41ca22e5388a5a47afbda62c30688178f36e8c6ede2fbfe93e41",
+        "symbols/wcd-enkel.svg": "sha256-6fa9c226289bb30dba6ec8e9e7c566944f289a26dd72c06e650b1d6c9769bf89",
+        "symbols/wcd-randaarde.svg": "sha256-ce0e7def5d70d23509fb132168bd0e7ae0d7d640771147a4c2f528b25c6e4548",
+        "symbols/wcd-spatwaterdicht.svg": "sha256-ee6bb1b2abe5a81b98c351d3a67de451bdb4af4b4d99e8810ad9e00112de2ac8",
+        "symbols/wisselschakelaar.svg": "sha256-8e06a9f1357ff765d0a7904da66cc293c3d3aa455afdc5018e7e83f2b880a670"
+      }
     },
     "nl-stamps": {
       "name": {
@@ -3181,10 +4190,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/nl-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-f2399961687bc4e1e6c8d22ad453c84c7d58f034a36bbeeb6a39cd615a2e4450"
+      }
     },
     "nl-wall-types": {
       "name": {
@@ -3197,8 +4210,13 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.0.0",
+      "version": "1.1.0",
+      "license": "repository",
       "path": "collections/nl-wall-types/",
+      "description": {
+        "en": "Plan-view wall segments per Dutch drawing practice: metselwerk, kalkzandsteen, beton, cellenbeton, HSB, metal stud, fire-rated separations.",
+        "nl": "Wandsegmenten in plattegrond volgens Nederlandse tekenpraktijk: metselwerk, kalkzandsteen, beton, cellenbeton, HSB, metal stud, brandwerende scheidingen (WBDBO)."
+      },
       "symbolCount": 10,
       "files": [
         "symbols/beton.svg",
@@ -3211,7 +4229,19 @@
         "symbols/leidingschacht.svg",
         "symbols/metal-stud.svg",
         "symbols/metselwerk.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/beton.svg": "sha256-29553daadff57955fe0bdce682f53de53be4714b16a31620b297a67dbf5d3310",
+        "symbols/brandwand-30.svg": "sha256-d6ff7bad760ab4a0d56df1b8e459849efc9d009770b3bf46478d311f4050bdcc",
+        "symbols/brandwand-60.svg": "sha256-83e13aa8985eae1cea1e43ff49c2f10dacf994b95b35474a0d625d2218eb8c58",
+        "symbols/cellenbeton.svg": "sha256-dbe0919487f8854d192f74a64a39dc76ee560f45151097d1711ef166a88ad587",
+        "symbols/gewapend-beton.svg": "sha256-8aa9dd6ae427ba3efd87191a6ab76d92a5443f1cf97fd6b9bdda389a608f90b4",
+        "symbols/hsb-wand.svg": "sha256-a1d5698c6b614580b6ce2e4faf7f0db26861ec0810033e0d3d49656ea4eeaa52",
+        "symbols/kalkzandsteen.svg": "sha256-7c3d77f5e1caa9dc0a0e34887ad5daaf568ca97acf5abdbe157a4d59b7a30998",
+        "symbols/leidingschacht.svg": "sha256-0437b0ade4b45fb4a2f0182f6b50e1328e68677487289726eb1a0298c8fd72d5",
+        "symbols/metal-stud.svg": "sha256-003547b6923045b4b797e62b9f8e5cbd1f15b7eeabfa0826e70bb896538a50dd",
+        "symbols/metselwerk.svg": "sha256-4cb959a2e504dd2703a35c70d7e88a6c0be2854f589770de144ee68bfc6470c1"
+      }
     },
     "no-fire-symbols": {
       "name": {
@@ -3225,6 +4255,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/no-fire-symbols/"
     },
     "no-stamps": {
@@ -3240,10 +4271,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/no-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-41d620b288bf8ed84885336673d41901c4b60c4dd038e131cd80fed6b11c5d53"
+      }
     },
     "pl-fire-symbols": {
       "name": {
@@ -3257,6 +4292,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/pl-fire-symbols/"
     },
     "pl-stamps": {
@@ -3272,10 +4308,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/pl-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-93f43a831907f1280428c3ba1b948d0bab710e11a0b723c3a4752a0388667a5d"
+      }
     },
     "pt-fire-symbols": {
       "name": {
@@ -3290,6 +4330,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/pt-fire-symbols/"
     },
     "pt-stamps": {
@@ -3305,10 +4346,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/pt-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-8a8231688d2fd33c0cb1696afa11da5edc33f20611a381b27370e862c602b12d"
+      }
     },
     "ro-fire-symbols": {
       "name": {
@@ -3322,6 +4367,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/ro-fire-symbols/"
     },
     "ro-stamps": {
@@ -3337,10 +4383,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/ro-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-3d4e6668ae1425ed43f157cc2281229ddf57ce36973e70f75e6163435c9b6eb5"
+      }
     },
     "ru-fire-symbols": {
       "name": {
@@ -3355,7 +4405,11 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
-      "path": "collections/ru-fire-symbols/"
+      "license": "repository",
+      "path": "collections/ru-fire-symbols/",
+      "description": {
+        "en": "Fire protection symbols per GOST drawing practice."
+      }
     },
     "ru-stamps": {
       "name": {
@@ -3370,10 +4424,17 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/ru-stamps/",
+      "description": {
+        "en": "Stamps following GOST/SPDS documentation practice."
+      },
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-8348675a6bb21c2c18614f58f5ca4bb2b0e38d3f34149bca80a766b758239987"
+      }
     },
     "se-fire-symbols": {
       "name": {
@@ -3387,6 +4448,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/se-fire-symbols/"
     },
     "se-stamps": {
@@ -3402,10 +4464,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/se-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-6b5ba4f1aec4e91bae6b0b9b26788e984451d3a2ca8598fa27721e494b43c911"
+      }
     },
     "si-fire-symbols": {
       "name": {
@@ -3419,6 +4485,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/si-fire-symbols/"
     },
     "si-stamps": {
@@ -3434,10 +4501,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/si-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-c1b44ec193ac1100e4a695c1cbc5abb47e5c2061237287a6a7cb4928f797acaa"
+      }
     },
     "sk-fire-symbols": {
       "name": {
@@ -3451,6 +4522,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/sk-fire-symbols/"
     },
     "sk-stamps": {
@@ -3466,10 +4538,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/sk-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-ef4da020558f0cf719ee57afb815e4a4364526fe0692ca835e40e422daf0d726"
+      }
     },
     "tr-fire-symbols": {
       "name": {
@@ -3484,6 +4560,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/tr-fire-symbols/"
     },
     "tr-stamps": {
@@ -3499,10 +4576,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/tr-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-6db2724f833ba318480c8e60c1e4db68c07099ae2de8dc79cfbf8d838f02072e"
+      }
     },
     "uk-drafting-parametric": {
       "name": {
@@ -3516,6 +4597,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/uk-drafting-parametric/"
     },
     "uk-electrical": {
@@ -3529,8 +4611,13 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.0.0",
+      "version": "1.1.0",
+      "license": "repository",
       "path": "collections/uk-electrical/",
+      "description": {
+        "en": "UK electrical floor-plan conventions: 13A sockets, cooker points, consumer units.",
+        "nl": "Britse elektra-plattegrondconventies: 13A-sockets, cooker points, consumer units."
+      },
       "symbolCount": 13,
       "files": [
         "symbols/consumer-unit.svg",
@@ -3546,7 +4633,22 @@
         "symbols/switch-intermediate.svg",
         "symbols/switched-socket.svg",
         "symbols/tv-outlet.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/consumer-unit.svg": "sha256-b3942a68e2cb7b4353b55a75e30201bd4ff767d3dce96a2a37e6d38f73b62ed8",
+        "symbols/cooker-point.svg": "sha256-dbe1a6cd6733edeb09121441f58182b6283981e0969fe1a18903a49f5b1e1670",
+        "symbols/data-outlet.svg": "sha256-308717dba2ccf7c0209520a491a460825d904327a7b1020f19a6e5d9fa08ecf9",
+        "symbols/fused-connection-unit.svg": "sha256-f855fc49d74d222dd0ffcd0a013325a094f857deb296ac9ab8fcb4cb13f66314",
+        "symbols/pendant-light.svg": "sha256-745178a21cd0ea8d57d461c6cdf7467a6bc505901a59e9be7592a3e6da15a45a",
+        "symbols/shaver-socket.svg": "sha256-7dc8ecaecd926a822df8807163d20665a799d60c50281b116d1cf87f5cf5cf0d",
+        "symbols/socket-13a-double.svg": "sha256-355440d3b46f1b0ef876739637e895f23c355391359b60ca96912156270cae2c",
+        "symbols/socket-13a-single.svg": "sha256-e9bcd258052c28523ec525d3f86388b4b3b3efda4dc5d579b56e610cda4c716e",
+        "symbols/switch-1way.svg": "sha256-c89348167a1be06748fcc7a894285e3a2c36a5d8f46609da61b6c2793c955679",
+        "symbols/switch-2way.svg": "sha256-d5244f120aeb7f1752222f1f5be4737e84d8456e51134d40bac988b61285e08b",
+        "symbols/switch-intermediate.svg": "sha256-d8de483f413ec79276f65943fc261ff532823b3563b913cfd2b270594e5a7d6b",
+        "symbols/switched-socket.svg": "sha256-0031922b4ee171b6a03074135648d87284d495070ad4b5a7daeb1882c4207844",
+        "symbols/tv-outlet.svg": "sha256-0d31bc261af1a76b522c747159984693a35dde0905e3928ed2a0328ebe0c8893"
+      }
     },
     "uk-fire-symbols": {
       "name": {
@@ -3560,7 +4662,11 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/uk-fire-symbols/",
+      "description": {
+        "en": "Symbols commonly used on UK fire safety and fire alarm drawings (BS 1635 conventions)."
+      },
       "standard": "BS 1635",
       "symbolCount": 26,
       "files": [
@@ -3590,7 +4696,35 @@
         "symbols/sprinkler-head.svg",
         "symbols/sprinkler-stop-valve.svg",
         "symbols/wet-riser-outlet.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/aov.svg": "sha256-dee8facb77df0145515b1d6e9cecd1d2a206c4ccc21dd5f2d22a4a6287ecdcd7",
+        "symbols/beacon.svg": "sha256-06e75c84381e132a61f4b6e0f5fcff0290aef0c45b149241a58a8e30b384dade",
+        "symbols/beam-detector.svg": "sha256-99341e1147af90a4947d7e4b58ab5acffd3e2adedba940b54bffa9ad8538bc80",
+        "symbols/dry-riser-inlet.svg": "sha256-f1f00f8e3fe122bc7b0f2f1b6fe3b1d3903da7494e85f83656f9e5c7d3f85704",
+        "symbols/dry-riser-outlet.svg": "sha256-f98df5fd5d34f4dc11f5ab492599147b881a1ef2b48c6a3bf3ecd862e9aa07ab",
+        "symbols/emergency-luminaire.svg": "sha256-25e2d6cf5de3b4492005e7d5f03b187cafa302712608c9d4f4bd8813f952af5c",
+        "symbols/exit-sign.svg": "sha256-d499c816fa4391a0f0f7e87b14f2b656af11bfa2368a4a056652ff7926ac4889",
+        "symbols/fire-alarm-panel.svg": "sha256-6264bb6c84b9acfbca5bf9d42d4633e50cb9daebaeb4f345fdc7ed4b857afd69",
+        "symbols/fire-blanket.svg": "sha256-863e51fcad00c7809ba5f933dfcc00b3adb375191352ce3085f0d83df304fd62",
+        "symbols/fire-door-fd30.svg": "sha256-2ee3c66a316232967c99625c8b3a55935fdc9e072adf9ea2d1abd3649320a81b",
+        "symbols/fire-door-fd60.svg": "sha256-8f6a0c4e89544812956120618d622c7702c7c83f4af41e7ca292be112b201877",
+        "symbols/fire-extinguisher.svg": "sha256-0a172d4a2933fcc53c1dbd4732f1347c2e2903ecc1b49d8c9a29d0194a2bea1d",
+        "symbols/fire-hydrant.svg": "sha256-7656c6bfa6f636677803eeac7b6953a5b9901a735b819bb0a9364128c4105b37",
+        "symbols/foam-inlet.svg": "sha256-67a5810f59776d4de7365220aee03a27f21ce78ad48ac2f36546b87d640283e6",
+        "symbols/heat-detector.svg": "sha256-2a71807bb54ea6fe6d9749e70f7b823fd4b298878a81960a115a49e3e7b7feea",
+        "symbols/hose-reel.svg": "sha256-10bf33a41e5d49b3814d24002bcefc5b285b17c83d863debc6f46232a4e8593d",
+        "symbols/manual-call-point.svg": "sha256-04941131975065a3565858e40473b1ef65b139a547639543890fa352f1c1542e",
+        "symbols/multi-sensor-detector.svg": "sha256-cfadda5ee7c527db96b3fa7f0d7fb56ec8cb861aadc05c81a9318fc214e6ed6c",
+        "symbols/refuge-point.svg": "sha256-dcebd7ba0943d8bd7f460470113602a8464490ea92b95135500bd0ab8039825f",
+        "symbols/repeater-panel.svg": "sha256-2e6bab74b8f86312d44623e423b66727561125c84a71e23782c74919f3aaaef1",
+        "symbols/smoke-detector.svg": "sha256-1df47463b63f32dd96e9104ea80a83713bfa36eb9413b2eeeff70b959e9482a0",
+        "symbols/sounder-beacon.svg": "sha256-6683cfd8af1133f9c835f4545a78c3805cf52de49f9884f3404e9999f0b94417",
+        "symbols/sounder.svg": "sha256-ef54bdcbadb65f209d63d1d4b19af9f9e3679190b114649fe15b98ca1c7972da",
+        "symbols/sprinkler-head.svg": "sha256-ff7c010699636abcdc080967e420cd165ed28258b43089a2a84179c877e1b739",
+        "symbols/sprinkler-stop-valve.svg": "sha256-10d0b336fbf083f1307f6c95df3060812f43421d2b34f418e99070f5ee4b5852",
+        "symbols/wet-riser-outlet.svg": "sha256-fd3d53e77a59f0bdd3ce51d1158d11013d2d144fa27466190a9acd077d9721be"
+      }
     },
     "uk-stamps": {
       "name": {
@@ -3604,10 +4738,17 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/uk-stamps/",
+      "description": {
+        "en": "Classic approval stamps plus ISO 19650 suitability codes as used on UK drawings."
+      },
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-bd0c9eb69df4cabe1996f965faf8e9b6ee05af6b76853379ad80a4148f0d62aa"
+      }
     },
     "uk-steel-sections": {
       "name": {
@@ -3621,10 +4762,16 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.4.0",
+      "version": "1.5.0",
+      "license": "repository",
       "path": "collections/uk-steel-sections/",
+      "description": {
+        "en": "Cross-section symbols for UK sections: UB, UC, PFC, RSA angles, tees, SHS/RHS/CHS, flat. Includes a parametric size catalog (parametric.json) with real section tables; apps render sections from the table at true size.",
+        "nl": "Doorsnede-symbolen voor Britse profielen: UB, UC, PFC, RSA-hoekstaal, T, kokers/buis, strip. Inclusief parametrische maatcatalogus (parametric.json) met echte tabelmaten; apps renderen doorsneden op ware grootte uit de tabel."
+      },
       "symbolCount": 15,
       "files": [
+        "parametric.json",
         "symbols/angle-elevation.svg",
         "symbols/channel-elevation.svg",
         "symbols/chs.svg",
@@ -3639,9 +4786,26 @@
         "symbols/tee-elevation.svg",
         "symbols/tee.svg",
         "symbols/ub.svg",
-        "symbols/uc.svg",
-        "parametric.json"
-      ]
+        "symbols/uc.svg"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-59dea398f61c1d93bc9042752a5a12afa3ce27dfdb02c8e2c1078e230fb8f7f0",
+        "symbols/angle-elevation.svg": "sha256-de2a894fb5cfc7fb2022df56c38f3290ec688110a2406534432ac3c913a85296",
+        "symbols/channel-elevation.svg": "sha256-0f8a8f90a5eac5b76bfefd7144fca1a931635b389674f25b9049c681c5ea74f8",
+        "symbols/chs.svg": "sha256-2b0d6935e398279cf9fc4418aedbc44251e70edec1642ba542ea15192e0995f3",
+        "symbols/flat.svg": "sha256-417135c464819921104f33fe20f398bd0477576657112d4cf844bb6cf5097e6a",
+        "symbols/hollow-section-elevation.svg": "sha256-63756a4e976ae371f27f5227fd8afe05d021da1a7aa713e40518beccd26e40da",
+        "symbols/i-beam-elevation.svg": "sha256-264633e2875c017c8fc8f0ae094eaad9dd2eb44e005065d3691f5f4dacf62928",
+        "symbols/pfc.svg": "sha256-4dcc6775ad4ca9df800b9f839605875f1d31ac4140c75910b991788591320471",
+        "symbols/rhs.svg": "sha256-8f62298cb92fc420de3f3572b20197ceacb00f3b0a5d0ff0cdd167398d441991",
+        "symbols/rsa-equal.svg": "sha256-deca53238e2c4e673d5038f7e9e20caee743b15fac682a3c144a9bcde342e107",
+        "symbols/rsa-unequal.svg": "sha256-5165813bd54074fba9ea5f79d575bb6dd6ce355faba1c78b4a8c6bd31b79e6b6",
+        "symbols/shs.svg": "sha256-34bee0770f4a4cdbb3b9bfed2b0a365d369b5a288858e61e9945caa54c58aff3",
+        "symbols/tee-elevation.svg": "sha256-269bd4962c34533e8d57d74548a32a09e751bf4c477e6e86fb2170b8136bba41",
+        "symbols/tee.svg": "sha256-eed52d4ced87280b2f8c6f0b21f3feeb090aaec932fbfb95541ab84941008e58",
+        "symbols/ub.svg": "sha256-098725c7a16f710620e9b89d6cf4b63dbad90e191802d71c6d46e1e82cea5105",
+        "symbols/uc.svg": "sha256-58f9f6ca28b66a309cecc79c058fefc0163d60ab70fca68c1ff0b0f385796a8c"
+      }
     },
     "uk-wall-types": {
       "name": {
@@ -3654,8 +4818,13 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.0.0",
+      "version": "1.1.0",
+      "license": "repository",
       "path": "collections/uk-wall-types/",
+      "description": {
+        "en": "Plan-view wall segments per UK drawing practice: brickwork, blockwork, cavity wall, timber/metal stud, fire-rated partitions (30/60 min).",
+        "nl": "Wandsegmenten in plattegrond volgens Britse tekenpraktijk: brickwork, blockwork, spouwmuur, houten/metalen stijlwerk, brandwerende scheidingen (30/60 min)."
+      },
       "symbolCount": 8,
       "files": [
         "symbols/blockwork.svg",
@@ -3666,7 +4835,17 @@
         "symbols/fire-wall-60min.svg",
         "symbols/metal-stud-wall.svg",
         "symbols/timber-stud-wall.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/blockwork.svg": "sha256-496d9394d2b8b2ce6e2729730f2bd10a8cb79c541d376e726b8600cbc4b84dfe",
+        "symbols/brickwork.svg": "sha256-14341a69995b0c793477f156db63a1d39c7eba789a2fb8282fc94b4f51757fc0",
+        "symbols/cavity-wall.svg": "sha256-dbde3073ddccbbd0428a6a0f7b1ed166e41a27d6286ede413b64cf87e8d6e5ef",
+        "symbols/concrete-wall.svg": "sha256-88cfe5f580d3958e55fd38afa6cd7f2f8430aa26142ad22770b7efdc9da956d4",
+        "symbols/fire-wall-30min.svg": "sha256-7b2f95e0e922bc77209f40c4194f41515f71a22879fc7a35bf624a6a95cb6887",
+        "symbols/fire-wall-60min.svg": "sha256-cdfff91d674c3d597e4266c7ddd5def0d06b1e1fe7a4d1a0129649f5c171c0e4",
+        "symbols/metal-stud-wall.svg": "sha256-5af992389164f13833b8836d7d6638a78cf83f18fa54d04f791bd6bd7e9c5296",
+        "symbols/timber-stud-wall.svg": "sha256-37f7dd2f85d9c7b12d5cfbe5463699822c322417ea1c857503a35bbbccb95947"
+      }
     },
     "us-drafting-parametric": {
       "name": {
@@ -3680,6 +4859,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/us-drafting-parametric/"
     },
     "us-electrical": {
@@ -3693,9 +4873,21 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.0.0",
+      "version": "1.1.0",
+      "license": "repository",
       "path": "collections/us-electrical/",
+      "description": {
+        "en": "US electrical floor-plan conventions: duplex receptacles, geometrically qualified multi-way switches and panelboards. IEEE 315-1975 is retained as a legacy diagram-symbol reference, not presented as a current floor-plan standard.",
+        "nl": "Amerikaanse elektra-plattegrondconventies: duplex receptacles, geometrisch onderscheiden meerwegschakelaars en panelboards. IEEE 315-1975 blijft alleen als historische diagramsymboolreferentie vermeld en wordt niet als actuele plattegrondnorm gepresenteerd."
+      },
       "standard": "IEEE 315",
+      "standardEdition": "1975 (inactive-reserved since 2019)",
+      "references": [
+        {
+          "title": "IEEE/ANSI 315-1975 — Graphic Symbols for Electrical and Electronics Diagrams",
+          "url": "https://standards.ieee.org/ieee/315/515/"
+        }
+      ],
       "symbolCount": 19,
       "files": [
         "symbols/ceiling-light.svg",
@@ -3717,7 +4909,28 @@
         "symbols/thermostat.svg",
         "symbols/tv-outlet.svg",
         "symbols/wall-sconce.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/ceiling-light.svg": "sha256-c25b954ca83399509efe5c3e097aeed1dc53895c73be690ee2aaa533b44097a9",
+        "symbols/data-outlet.svg": "sha256-d9d0fef6731a203f64da48adfa7d5a0c365416110b4e9a74fee4466c49648f02",
+        "symbols/duplex-receptacle.svg": "sha256-0563cdce88a38264435c41c403ff22c9b1bd3f7b458390354040ce64e6441c8b",
+        "symbols/floor-receptacle.svg": "sha256-bb4577f4133e80b3b0b73e8fcb496f0228e5da34743bd7bf2a3a08c4052ba44c",
+        "symbols/fluorescent-fixture.svg": "sha256-25d34ce557fc7f8da393d52920e061693585c04fa3ab7a30270031b7959cacf7",
+        "symbols/gfci-receptacle.svg": "sha256-5daf8ade22ff7ef493722b731c9c192c1a9b49a5c312333cebb1c4c1f0dfd7d6",
+        "symbols/junction-box.svg": "sha256-15f64ce9482440170717103fb27eda559f6627b79348c98551347c400ee06448",
+        "symbols/panelboard.svg": "sha256-f1bc78512420507515b0ae81ae3ef9aec83bffa5553990c7c9be6099f5c9232f",
+        "symbols/phone-outlet.svg": "sha256-0877ea1510f26c4e1b63e6ba1c27b8867bf1e4e13090bc00f86210a6b7a274ba",
+        "symbols/quadplex-receptacle.svg": "sha256-2963cfd8fe2a9752eaddee7714f455194141d6b5f6ee31f46f2a5c32785f0186",
+        "symbols/receptacle-240v.svg": "sha256-797e4a8e6ffaa244288b7321b8d3610712e9490750079375e9b4842008b923e1",
+        "symbols/recessed-downlight.svg": "sha256-59391ecfdb2f22b5d2d12e36a8eea4377bcd3e739eba05654bd5920705c62c65",
+        "symbols/switch-dimmer.svg": "sha256-fe55c50073f72b1052fba3d58013a3d03badecc08e685f4278ea5e09459d2ba6",
+        "symbols/switch-four-way.svg": "sha256-bd8d9133f9e02b132e33bf2ff1002cb0eaa2564521c05d1c72d758cddc5fb405",
+        "symbols/switch-three-way.svg": "sha256-61a4427cc1c2cfa5059391d74ac265cfd5c2a0df80a9c89e9cda31b777e4fd3c",
+        "symbols/switch.svg": "sha256-d222ac18be0daafd984b417a94b9ba33fab519b7d3665066f02a5648c0d2e166",
+        "symbols/thermostat.svg": "sha256-c1831578debc379c5445d43981c89d730f1d5fdfdfc88042ad89eae13809a5d4",
+        "symbols/tv-outlet.svg": "sha256-bc4fdeb89887e64adc459684278490bf8086fafc07bb64ca05fa4a4eba332a68",
+        "symbols/wall-sconce.svg": "sha256-926b22adc844fcb762421745510b070b9b3a45ab52c2224ae7794b4678486cf6"
+      }
     },
     "us-stamps": {
       "name": {
@@ -3731,10 +4944,14 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/us-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-fcd78c8b20b3517fcdd2980c676da8ba9c188f4374b786a5011dc167e15fc71e"
+      }
     },
     "us-wall-types": {
       "name": {
@@ -3747,8 +4964,13 @@
       ],
       "scope": "national",
       "status": "available",
-      "version": "1.0.0",
+      "version": "1.1.0",
+      "license": "repository",
       "path": "collections/us-wall-types/",
+      "description": {
+        "en": "Plan-view wall segment symbols per US drawing practice: stud walls, CMU, brick veneer, concrete, fire-rated partitions.",
+        "nl": "Wandsegmenten in plattegrond volgens Amerikaanse tekenpraktijk: stud walls, CMU, brick veneer, beton, brandwerende scheidingen."
+      },
       "symbolCount": 8,
       "files": [
         "symbols/brick-veneer-wall.svg",
@@ -3759,7 +4981,17 @@
         "symbols/metal-stud-wall.svg",
         "symbols/shaft-wall.svg",
         "symbols/wood-stud-wall.svg"
-      ]
+      ],
+      "integrity": {
+        "symbols/brick-veneer-wall.svg": "sha256-6e152597cd571bbda25a8b9ddbb61bb0c6c9c1f7a8b2651ac96f8df3d6e82625",
+        "symbols/cmu-wall.svg": "sha256-772ef2fec5ca017b01307d7f45787ed60d94b059baeffc388bf19af32602057f",
+        "symbols/concrete-wall.svg": "sha256-030d89f88254b0dabd47ac5a56e184f619b2d921f2c4711cfbdcbfa0ac8548a8",
+        "symbols/fire-wall-1hr.svg": "sha256-d8e59d8830c232c32ecf4211e9fc6ae696c6cccbb0addefd7a19a1965a1a0efd",
+        "symbols/fire-wall-2hr.svg": "sha256-aa5375ef25887cf95549861f59662946eac38e470fa5715cf05c0f4416c4b443",
+        "symbols/metal-stud-wall.svg": "sha256-b6e0487079da96e224da0e72a189d3afa4781cbdef164398d67e89f11f4a1119",
+        "symbols/shaft-wall.svg": "sha256-c2dcf19f94951e2333ba2e7295d7de3bb7e4ee290e2cb2ec0b4f39f1a4a93ef4",
+        "symbols/wood-stud-wall.svg": "sha256-a85192410fa36a0ee6d7d6df3003fc4ed47edd640a94feaeca328f66dcb94965"
+      }
     },
     "za-fire-symbols": {
       "name": {
@@ -3773,6 +5005,7 @@
       "scope": "national",
       "status": "planned",
       "version": "0.1.0",
+      "license": "repository",
       "path": "collections/za-fire-symbols/"
     },
     "za-stamps": {
@@ -3787,10 +5020,57 @@
       "scope": "national",
       "status": "available",
       "version": "1.0.0",
+      "license": "repository",
       "path": "collections/za-stamps/",
       "files": [
         "stamps.json"
-      ]
+      ],
+      "integrity": {
+        "stamps.json": "sha256-e2babf38ac5821d2f9e22361120c6eb77b989297ee7a640c13b6b5d56c22fbfc"
+      }
+    },
+    "za-steel-sections": {
+      "name": {
+        "en": "South African steel sections (SANS)",
+        "nl": "Zuid-Afrikaanse staalprofielen (SANS)"
+      },
+      "sector": "aec",
+      "types": [
+        "parametric"
+      ],
+      "scope": "national",
+      "status": "available",
+      "version": "1.0.0",
+      "license": "repository",
+      "path": "collections/za-steel-sections/",
+      "description": {
+        "en": "Parametric size catalogue of the steel sections stocked in South Africa: IPE, IPE-AA, I- and H-sections, channels, angles and hollow sections with real section dimensions.",
+        "nl": "Parametrische maatcatalogus van de in Zuid-Afrika verkrijgbare staalprofielen: IPE, IPE-AA, I- en H-profielen, U-profielen, hoeklijnen, kokers en buizen met echte profielmaten."
+      },
+      "standard": "SANS 50025 / SANS 657-1",
+      "jurisdiction": [
+        "ZA"
+      ],
+      "references": [
+        {
+          "title": "Steel section properties (database of structural steel sections)",
+          "url": "https://www.saisc.co.za/wp-content/uploads/2022/08/section-properties-steel-profiles.xls"
+        },
+        {
+          "title": "Macsteel Trading Catalogue 2026, pages 4-6, 8 and 10-13",
+          "url": "https://macsteel.co.za/wp-content/uploads/2023/06/macsteel-trading-catalogue-2026.pdf"
+        },
+        {
+          "title": "UK sections datasheets, July 2026 (deciding third source for sizes of British origin)",
+          "url": "https://www.britishsteel.co.uk/wp-content/uploads/2026/07/UK-sections-datasheets-20.07.26.pdf"
+        }
+      ],
+      "files": [
+        "parametric.json"
+      ],
+      "integrity": {
+        "parametric.json": "sha256-0580abcaadad050a42a729ea8bd7e9a6e12fcb241745b5e1b6501dc67b91b240"
+      }
     }
   }
 }

@@ -1,0 +1,37 @@
+{
+  "id": "za-steel-sections",
+  "name": {
+    "en": "South African steel sections (SANS)",
+    "nl": "Zuid-Afrikaanse staalprofielen (SANS)"
+  },
+  "description": {
+    "en": "Parametric size catalogue of the steel sections stocked in South Africa: IPE, IPE-AA, I- and H-sections, channels, angles and hollow sections with real section dimensions.",
+    "nl": "Parametrische maatcatalogus van de in Zuid-Afrika verkrijgbare staalprofielen: IPE, IPE-AA, I- en H-profielen, U-profielen, hoeklijnen, kokers en buizen met echte profielmaten."
+  },
+  "sector": "aec",
+  "types": [
+    "parametric"
+  ],
+  "standard": "SANS 50025 / SANS 657-1",
+  "jurisdiction": [
+    "ZA"
+  ],
+  "scope": "national",
+  "status": "available",
+  "version": "1.0.0",
+  "license": "repository",
+  "references": [
+    {
+      "title": "Steel section properties (database of structural steel sections)",
+      "url": "https://www.saisc.co.za/wp-content/uploads/2022/08/section-properties-steel-profiles.xls"
+    },
+    {
+      "title": "Macsteel Trading Catalogue 2026, pages 4-6, 8 and 10-13",
+      "url": "https://macsteel.co.za/wp-content/uploads/2023/06/macsteel-trading-catalogue-2026.pdf"
+    },
+    {
+      "title": "UK sections datasheets, July 2026 (deciding third source for sizes of British origin)",
+      "url": "https://www.britishsteel.co.uk/wp-content/uploads/2026/07/UK-sections-datasheets-20.07.26.pdf"
+    }
+  ]
+}

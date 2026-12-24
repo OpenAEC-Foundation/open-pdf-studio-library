@@ -17,6 +17,76 @@
   "standard": "GB/T 706",
   "scope": "national",
   "status": "available",
-  "version": "1.1.0",
-  "license": "repository"
+  "version": "1.3.0",
+  "license": "repository",
+  "references": [
+    {
+      "title": "Hot-rolled H and T sections (from GB/T 11263-2017), table 1 (handbook extract)",
+      "url": "https://www.mechtool.cn/metalmaterial/metalmaterial_hbeamandtbeam.html"
+    },
+    {
+      "title": "Hot-rolled H and T sections, table 2 (older edition values; same publisher as a, counted as one source)",
+      "url": "https://www.mechtool.cn/metalmaterial/metalmaterial_hotrolledhbeamsandsometbeams.html"
+    },
+    {
+      "title": "GB/T 11263-2017 table",
+      "url": "https://www.164580.com/info_421481.html?pc=1"
+    },
+    {
+      "title": "H-section size table with r",
+      "url": "https://www.scjinshu.com/news/industry/327.html"
+    },
+    {
+      "title": "H-section mass table GB/T 11263-2024 (h, b, tw, tf; no r)",
+      "url": "https://metric-converter.com/zh/calc/h-beam-weight/"
+    },
+    {
+      "title": "H-section table (dimensions only used; its r column is the superseded one)",
+      "url": "https://tools.jinengtisheng.com/h-beam-chart/"
+    },
+    {
+      "title": "GB/T 706-2016 I-beams / channels / equal / unequal angles (4 pages)",
+      "url": "https://www.mechtool.cn/metalmaterial/metalmaterial_Ibeametc2016.html"
+    },
+    {
+      "title": "GB/T 706-2016 I-beams / channels / equal / unequal angles (4 pages)",
+      "url": "https://www.cultoo.net/data-sheet/1373.html"
+    },
+    {
+      "title": "I-beam, channel, angle charts GB/T 706-2016",
+      "url": "https://tools.jinengtisheng.com/i-beam-chart/"
+    },
+    {
+      "title": "I-beam product table",
+      "url": "https://www.langzoholding.com/product/i-beam/"
+    },
+    {
+      "title": "SHS and RHS charts GB/T 6728-2017",
+      "url": "https://tools.jinengtisheng.com/square-pipe-chart/"
+    },
+    {
+      "title": "Cold-drawn square and rectangular tubes GB/T 3094-2012",
+      "url": "https://www.mechtool.cn/metalmaterial/metalmaterial_colddrawnspecial-shapedsteelpipe3094-2012.html"
+    },
+    {
+      "title": "Cold-formed hollow sections GB/T 6728-2017",
+      "url": "https://www.awhouse.art/cold-formed-hollow-section-steel"
+    },
+    {
+      "title": "Square tube mass table",
+      "url": "http://www.wxxsygg.com/shownews.asp?id=886"
+    },
+    {
+      "title": "Square / rectangular tube mass tables",
+      "url": "https://www.gangxiaosuan.com.cn/knowledge/square-tube-weight.html"
+    },
+    {
+      "title": "Seamless tubes GB/T 17395-2008 table 1",
+      "url": "https://www.mechtool.cn/metalmaterial/metalmaterial_steeltube.html"
+    },
+    {
+      "title": "Seamless tube theoretical mass table",
+      "url": "https://www.osgeo.cn/post/0057g"
+    }
+  ]
 }

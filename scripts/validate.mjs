@@ -4,6 +4,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
+import { validateSvgPolicy } from './svg-policy.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -20,9 +21,29 @@ function loadJson(path) {
 }
 
 const ajv = new Ajv({ allErrors: true });
+ajv.addFormat('uri', {
+  type: 'string',
+  validate(value) {
+    try {
+      const url = new URL(value);
+      return url.protocol === 'https:' || url.protocol === 'http:';
+    } catch {
+      return false;
+    }
+  }
+});
+ajv.addFormat('date', {
+  type: 'string',
+  validate(value) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+    const date = new Date(`${value}T00:00:00.000Z`);
+    return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
+  }
+});
 const collectionSchema = ajv.compile(loadJson(join(ROOT, 'schema', 'collection.schema.json')));
 const countrySchema = ajv.compile(loadJson(join(ROOT, 'schema', 'country.schema.json')));
 const parametricSteelSchema = ajv.compile(loadJson(join(ROOT, 'schema', 'parametric-steel.schema.json')));
+const indexSchema = ajv.compile(loadJson(join(ROOT, 'schema', 'index.schema.json')));
 
 function schemaErrors(validate, data, label) {
   if (validate(data)) return [];
@@ -33,6 +54,10 @@ export function validateCollectionJson(data, dirName) {
   const errors = schemaErrors(collectionSchema, data, dirName);
   if (!errors.length && data.id !== dirName) {
     errors.push(`${dirName}: id "${data.id}" komt niet overeen met de mapnaam`);
+  }
+  if (data.review?.status === 'market-verified') {
+    if (!data.review.verifiedAt) errors.push(`${dirName}: review.verifiedAt ontbreekt`);
+    if (!data.review.verifiedBy?.length) errors.push(`${dirName}: review.verifiedBy ontbreekt`);
   }
   return errors;
 }
@@ -53,16 +78,25 @@ export function validateCountryJson(data, fileBase, collectionIds) {
   return errors;
 }
 
+export function validateIndexJson(data, label = 'index.json') {
+  const errors = schemaErrors(indexSchema, data, label);
+  if (errors.length) return errors;
+
+  for (const [id, collection] of Object.entries(data.collections)) {
+    const files = collection.files || [];
+    const integrityKeys = Object.keys(collection.integrity || {});
+    if (JSON.stringify(files) !== JSON.stringify(integrityKeys)) {
+      errors.push(`${label}: collectie "${id}" heeft geen 1:1 files/integrity-koppeling`);
+    }
+  }
+  return errors;
+}
+
 export function validateSvg(svg, label) {
   const errors = [];
   if (!svg.includes('<svg')) errors.push(`${label}: geen <svg>-element`);
   if (!/viewBox="0 0 64 64"/.test(svg)) errors.push(`${label}: viewBox moet "0 0 64 64" zijn`);
-  // Externe verwijzingen: href/src-attributen of css url() naar http(s).
-  // Het xmlns-attribuut bevat legitiem "http://www.w3.org/..." en blijft toegestaan.
-  if (/(href|src)\s*=\s*["']https?:/i.test(svg) || /url\(\s*["']?https?:/i.test(svg)) {
-    errors.push(`${label}: externe verwijzing niet toegestaan`);
-  }
-  if (/<script/i.test(svg)) errors.push(`${label}: <script> niet toegestaan`);
+  errors.push(...validateSvgPolicy(svg, label));
   return errors;
 }
 
@@ -284,6 +318,15 @@ export function runAll(root = ROOT) {
         continue;
       }
       errors.push(...validateCountryJson(data, fileBase, collectionIds));
+    }
+  }
+
+  const indexPath = join(root, 'index.json');
+  if (existsSync(indexPath)) {
+    try {
+      errors.push(...validateIndexJson(loadJson(indexPath), 'index.json'));
+    } catch (e) {
+      errors.push(`index.json: ongeldige JSON — ${e.message}`);
     }
   }
 

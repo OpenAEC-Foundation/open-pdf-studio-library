@@ -17,6 +17,80 @@
   "standard": "GOST 8239",
   "scope": "national",
   "status": "available",
-  "version": "1.1.0",
-  "license": "repository"
+  "version": "1.3.0",
+  "license": "repository",
+  "references": [
+    {
+      "title": "GOST 35087-2024 Hot-rolled steel I-beams, table 1 (types B, Sh, K, U)",
+      "url": "https://meganorm.ru/mega_doc/norm_update_04112024/gost_gosudarstvennyj-standart/0/gost_35087-2024_mezhgosudarstvennyy_standart_dvutavry.html"
+    },
+    {
+      "title": "I-beam table GOST 35087-2024 (no r)",
+      "url": "https://romanfink.ru/reference/metalloprokat/dvutavr-gost-35087/"
+    },
+    {
+      "title": "STO ASChM 20-93 I-beam table",
+      "url": "https://engineerum.com/sortament/sto-aschm-20-93/"
+    },
+    {
+      "title": "GOST R 57837-2017 table 1 (same publisher as a, earlier edition)",
+      "url": "https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/2/gost_r_57837-2017_natsionalnyy_standart_rossiyskoy.html"
+    },
+    {
+      "title": "GOST 8239-89",
+      "url": "https://meganorm.ru/Data1/3/3961/index.htm"
+    },
+    {
+      "title": "I-beams GOST 8239-89 / channels GOST 8240-97 / angles GOST 8509-93, GOST 8510-86",
+      "url": "https://isopromat.ru/sopromat/kratkij-spravochnik/dvutavry-stalnye-goracekatanye-gost-8239-89"
+    },
+    {
+      "title": "GOST 8239-89 / 8240-97 / 8509-93 / 8510-86 / 30245 tables",
+      "url": "https://www.metalika.ua/books/spravochnik-po-metalloprokatu/balki-dvutavrovye-po-gost-8239-89-s-uklonom-vnutrennikh-granei-0"
+    },
+    {
+      "title": "GOST 8240-97, tables 2 and 3 (series U and P)",
+      "url": "https://meganorm.ru/Data2/1/4294847/4294847929.htm"
+    },
+    {
+      "title": "GOST 8509-93, table 1",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/5/gost_8509-93_ugolki_stalnye_goryachekatanye_ravnopolochnye.html"
+    },
+    {
+      "title": "Angles GOST 8509-93",
+      "url": "https://romanfink.ru/reference/metalloprokat/ugolok-ravnopolochny/"
+    },
+    {
+      "title": "GOST 8510-86, table 1",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/6/gost_8510-86_st_sev_255-76_gosudarstvennyy_standart_soyuza.html"
+    },
+    {
+      "title": "Angles GOST 8510-86",
+      "url": "https://romanfink.ru/reference/metalloprokat/ugolok-neravnopolochny/"
+    },
+    {
+      "title": "GOST 30245-2012, tables 1 and 2",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/9/gost_30245-2012_mezhgosudarstvennyy_standart_profili_stalnye.html"
+    },
+    {
+      "title": "Hollow section tables GOST 30245",
+      "url": "https://gk-sc.ru/baza-znanij/metalloprokat-spravochnik/sortament-trub/"
+    },
+    {
+      "title": "GOST 10704-91, table 1 (with amendments 1-3)",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_10704-91_mezhgosudarstvennyy_standart_truby_stalnye.html"
+    },
+    {
+      "title": "Round tubes GOST 10704-91, common sizes",
+      "url": "https://romanfink.ru/reference/metalloprokat/truba-kruglaya/"
+    },
+    {
+      "title": "Round tubes, common sizes",
+      "url": "https://gk-sc.ru/baza-znanij/metalloprokat-spravochnik/sortament-trub/"
+    },
+    {
+      "title": "Rolled section tables for students (I-beams GOST 8239-89, channels GOST 8240-89)",
+      "url": "https://www.kubsau.ru/upload/iblock/f56/f56d45200c93be63e57f37b18fe7a884.pdf"
+    }
+  ]
 }
